@@ -44,7 +44,7 @@ The crew are small-time licensed hunters who take Ministry contracts and quietly
 
 | Secret | Who knows | When players can learn it | Cheapest way to find it |
 |---|---|---|---|
-| Thorne is the Understudied | The Understudied; (Emmerich knows the *name*, not the face) | Session 15 (mid-season finale; S14 is the staged exposure) | Catch 3 of the 9 tells (6 canonical + 3 optional) |
+| Thorne is the Understudied | The Understudied; (Emmerich knows the *name*, not the face) | Session 15 (mid-season finale; S14 is the staged exposure) | Catch 3 of the 9 tells (all nine are planted) |
 | The Understudied's true name | Emmerich | Only with real trust | Warn Emmerich in Session 2, return later; or Corvin Pryce's files (S17) |
 | Why Emmerich was targeted in S2 | The Understudied (it routed the contract as Thorne) | Session 11+ (the Whisperer can *hint* from S3 but **cannot prove it** until the crew holds Kress's form) | Whisperer: "which bounties are manufactured" |
 | Vantage & Lowe contract chain | Kress (signed), Apex (profited), Understudied (supplied routing exploit) | Session 8–11 | Kress's name on the originating form |
@@ -72,12 +72,12 @@ These make the world move between sessions without railroading.
 - **IF** a PC reads the red-ink Journal entry (Long-Term Project) → Architect thread +1 clue: the page reads **"ASK THE ARCHITECT BEFORE YOU SIGN."**; Harlan reacts ("Where'd you hear that name?"). This page (shown to Harlan or studied) is the only way the word reaches the table at S4.
 - **IF** the crew carelessly leaves the Journal exposed → **Mara Halliday** stage 3.
 - **IF** three incidents cluster in one district → Nesting clock (4-seg); see `Urban-Legends.md`.
-- **IF** the crew has caught 3+ Thorne tells *and* told someone → the Understudied accelerates (it knows they know; it feeds a manufactured disaster).
+- **IF** the crew has caught 3+ Thorne tells *and* told someone → **before S12:** the Understudied does not accelerate; it sows doubt instead (Thorne passes an Apex Resonance scan cleanly, because the Casting Mask is a Relic, not a Twice-Born Anchor, and hands the crew one genuine anti-Apex tip). **From S12:** it accelerates (it knows they know; it feeds a manufactured disaster). Never unmask before S14–S15. *(GM decision 2026-11-28.)*
 - **IF** the Omen reaches 3 → AM Host fragments become *specific*.
 
 ---
 
-## 5. The Thorne Tells (six canonical + three optional)
+## 5. The Thorne Tells (nine; all are planted — GM decision 2026-11-28)
 
 | # | Session | Tell | What it means |
 |---|---|---|---|
@@ -87,9 +87,9 @@ These make the world move between sessions without railroading.
 | 4 | S2 follow-up | "Thanks for dropping by my office last Tuesday" (a visit that never happened) | Memory bleed from a prior face |
 | 5 | S3 debrief | Mentions "the pier" the crew surfaced on — a place no one told him about | The Ministry doesn't know the Subway exists; **he does** |
 | 6 | Ongoing | The ring, right hand, too loose | Tamsin Solano's grandmother's ring |
-| 7 *(optional)* | S9–11 | Uses Dasha Lowe's private filing shorthand from the Vantage & Lowe files — something only she and the file know | It has read the file; it has been in the Docks records |
-| 8 *(optional)* | S12–13 | Greta notices his signature changes hand between his early forms and his later ones | There are two Thornes on paper |
-| 9 *(optional)* | S13–14 | Reyes denies ever sending the "source" Thorne cited for the S14 job | The intel that sinks S14 was his |
+| 7 | S9–11 | Uses Dasha Lowe's private filing shorthand from the Vantage & Lowe files — something only she and the file know | It has read the file; it has been in the Docks records |
+| 8 | S12–13 | Greta notices his signature changes hand between his early forms and his later ones | There are two Thornes on paper |
+| 9 | S13–14 | Reyes denies ever sending the "source" Thorne cited for the S14 job | The intel that sinks S14 was his |
 
 *(Fixes the old drift: Session 2's "found the collar on the table" and Session 3's "south entrance" are retired.)*
 

@@ -13,6 +13,7 @@ This page ranks **second** in the priority order, right after `Session-Boot.md` 
 | Rule | What we do | SRD says |
 |---|---|---|
 | Crew start | **Weak hold, 0 Coin** | Strong hold, 2 Coin |
+| Lair Coin storage | **8 Coin**: the old bank vault counts as one Vault upgrade box (the second box, 16 Coin, is a normal upgrade) (GM decision 2026-11-28) | 4 Coin; Vault upgrade 8, then 16 |
 | Gerald | Counts as the crew's **cohort** (a "house rule" in the same sense) | n/a |
 | Resistance | The Co-GM **offers it after every consequence through Session 3** ("You can resist that: want to?"); after that the players call for it themselves | player's choice |
 | Twice-Born Favor | Earned by protecting Twice-Born; **max 3 held**; spend on Safe Harbor, Rare Items or Lore | n/a |

@@ -44,3 +44,7 @@ No payout\. No credit\. :: the mend earns Rep +2; "no payout" only
 Detection \+1; cover story needed :: returning Gerald costs Heat +1, not Detection
 third-floor light :: the theater window is a cyan basement glow
 Gerald stays on his stool until then :: Gerald stays with the crew until after Mara
+six canonical + three optional
+tells 7–9 \(optional\)
+lair's 4-Coin cap
+default to \*\*The Subway Walks\*\*

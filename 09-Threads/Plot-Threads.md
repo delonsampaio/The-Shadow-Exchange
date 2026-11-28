@@ -48,7 +48,7 @@ Open mysteries and unresolved beats. Update after every session. Mark threads CL
 ---
 
 ## Foreshadowing — Planted but not yet landed
-*(See `09-Threads/Foreshadowing.md` for full list. Six canonical Mimic tells plus three optional (7–9) (see `Campaign-Arc.md` §5).)*
+*(See `09-Threads/Foreshadowing.md` for full list. Nine Mimic tells, all planted (7–9 since 2026-11-28) (see `Campaign-Arc.md` §5).)*
 
 ---
 

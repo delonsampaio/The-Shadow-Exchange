@@ -29,6 +29,11 @@ The rainy season has settled over Old City. The shop is open, the "Twenty-Dollar
 * Player 3 (what they do when nobody is watching): 
 * The whole table (what they want the GM to make sure happens): 
 
+## Climax anchor rotation *(fill in after Session 0; see Season-1-Plan)*
+* PC A (S7, S19): 
+* PC B (S11, S23): 
+* PC C (S15, S28): 
+
 ## AI Co-GM Instructions
 * **Re-Sync Protocol:** At the start of every session, read this file to establish the "Starting Room."
 * Check `Campaign-Arc.md` triggers before building the session.

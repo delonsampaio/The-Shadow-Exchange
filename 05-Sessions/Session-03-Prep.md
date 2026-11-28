@@ -10,7 +10,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 # Session 3 — Tea and Consequences
 
 > **Tone for tonight:** the funniest session in the arc — 🟢 FULL SCOOBY (Mabel's fake-out haunt, Agnes and the tureen, the Grief Jar hum) pivoting to 🔴 ZERO at "I know." **Laugh, then land.** See `00-Canon/Comedy-Playbook.md`.
-> **Runtime ~3 h.** Free play may open with the *second Subway visit* if Session 2's Beat 4–5 were cut (Aldric, the Job Board, a Broker nod — ~15 min; also Dev's café).
+> **Runtime ~3 h (one or two sittings; nothing is cut).** Free play may open with a *Subway visit* (~15 min) if the crew goes looking for Line 0 (Aldric, the Job Board, a Broker nod; also Dev's café).
 
 ---
 
@@ -24,14 +24,14 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 | 0 | Cold open | start | `music-bookshop-loop` *(inline)* | — | — | — |
 | 0b | *(optional)* Subway second visit | free play | `music-subway-loop` | `location-subway-main-hall` | the visit's gags | — |
 | 1 | The briefing | "go" | `music-bookshop-loop` *(continues)* | `location-curios-exterior` · `npc-renwick-stalls` ✅ *(optional)* | Greta's extra pages | **Acquire Assets** |
-| 2 | Approach | "go" | `music-ashby-approach` ✅ | `map-city-s03` ✅ *(living map)* | — | — |
-| 3 | The house | "go" | *(continues: `music-ashby-approach`)* | `location-ashby-exterior` ✅ *(the image shows only the amber window; the 11:47 clocks and teacup are revealed by "Watch first")* | The door that opens itself | Position choices; **Push Yourself** |
+| 2 | Approach | "go" | `music-ashby-approach` ✅ *(**once**: a one-shot that "arrives outside a door and stops"; the quiet street holds until the interior track)* | `map-city-s03` ✅ *(living map)* | — | — |
+| 3 | The house | "go" | *(continues: `music-ashby-approach`, or the quiet street once it has ended)* | `location-ashby-exterior` ✅ *(the image shows only the amber window; the 11:47 clocks and teacup are revealed by "Watch first")* | The door that opens itself | Position choices; **Push Yourself** |
 | 4 | First contact | "go" | `music-ashby-interior` ✅ *(no sting: stings are dropped; use the banner and the read-aloud at the fake-out)* | `location-ashby-interior` ✅ *(optional)* → `npc-mabel-ashby-alive` ✅ | **The fake-out haunt** | Devil's Bargains |
 | 5 | The Grief Jars | inline | *(continues: `music-ashby-interior`)* | `item-grief-jars` ✅ | The hum | Flashback / Resist |
 | 6 | Agnes | "go" | `music-comic-interlude` | `npc-agnes-pell` ✅ | The tureen | — |
-| 7 | **The Moral Pivot** | "go" | `music-s01-the-choice` | `npc-mabel-ashby-alive` ✅ *(clears Agnes)* → `npc-mabel-ashby-wraith` ✅ *(as she thins)* → `item-mabel-knitting-needle` ✅ *(optional, at the Extraction)* | 🔴 none | **Anchor Ledger** |
+| 7 | **The Moral Pivot** | "go" | `music-s01-the-choice` *(**once**; silence holds the decision after it)* | `npc-mabel-ashby-alive` ✅ *(clears Agnes)* → `npc-mabel-ashby-wraith` ✅ *(as she thins)* → `item-mabel-knitting-needle` ✅ *(optional, at the Extraction)* | 🔴 none | **Anchor Ledger** |
 | 8 | The Return | "go" | `music-bookshop-loop` | `location-curios-exterior` *(clears Mabel)* | — | — |
-| 8b | Downtime + Omen + Thorne's call | after the Return | `music-bookshop-loop` *(continues)* | `location-curios-exterior` → caption "Thorne's call" | Greta's forms | Downtime, **Heat** *(Tell 5)* |
+| 8b | Downtime + Omen + Thorne's call | after the Return | `music-bookshop-loop` *(continues)* | `location-curios-exterior` → `npc-greta-fenn` ✅ *(when she arrives)* → caption "Thorne's call" | Greta's forms | Downtime, **Heat** *(Tell 5)* |
 | 9 | Close | end | `music-bookshop-loop` *(continues; no sting, no voice)* | `location-curios-exterior` + Zoltar card | Zoltar | **XP tally** |
 
 **Asset status:** ❌ = prompt exists in `11-Visuals/` but not yet generated (see `ASSET-TODO.md`). **Optional extra:** `npc-drennick-foss` ✅ for the Apex Aegis beat, only if a noise complication brings them to the door.
@@ -90,6 +90,8 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 
 *(Each of these is a read-aloud or a ready line — pick what fits; comedy is allowed now.)*
 
+🔒 **If the crew refused the stairs in Session 2:** tonight is their **first** Subway visit: **no jokes and no regulars' gags**; run Session 2's Subway Beats 2–5 instead of the second-visit lines below.
+
 **How they get back in (canon: the Subway appears, it has no fixed address):** when the crew goes somewhere quiet and out of sight and wants the Subway, a green railing is there — an alley, a stairwell, the lair's loading door. It never appears while Apex or the Ministry are watching, and never for anyone it hasn't chosen. No roll. 🗣 **SAY** *"Find somewhere quiet. Where do you go?"* ⏸ **REACTION STOP.** The exit is never the same place twice (the turnstile line below).
 
 - 🔒 **If the crew seized the thimble (Enmity):** 🔊 **READ ALOUD** *"The Quiet Platform goes quiet in a ring around you."* Cosma does not appear and her coat gag is skipped; PTOLEMY's second charge is doubled. If they try to board a train: 🔊 *"The red platform is empty. The departure board ticks."* Aldric and the Job Board: use the S2 lines. At the exit, re-cue `location-curios-exterior`.
@@ -118,11 +120,11 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 > 🎭 **COMEDY BEAT — Greta Is Already Here (🟢):**
 > 🔊 **READ ALOUD:** "Greta Fenn is already in the building. She is sitting in the reading chair with the shop's half-knitted sweater in her lap — knitting it. She was waiting."
 > 🗣 **SAY** *(Greta — dry, unhurried)*: *"I have a copy of Form 88-D with two additional pages the envelope version doesn't have. I need initials on the additional pages."*
-> 🗣 **SAY** *(Greta — mild)*: *"Also: was the form from the last job ever filed? I have a copy of that too. I always have a copy."* *(She means whichever form she handed them in Session 2 — Form 22-A if they took the thimble, Form 31 if they warned Emmerich and left it.)*
+> 🗣 **SAY** *(Greta — mild)*: *"Also: you left 'approximate square footage of premises' blank on last week's form. I brought a fresh copy so you can fill that box in."*
 > 🔊 **READ ALOUD:** "The sweater is longer than it was. Nobody comments."
 > ❓ **ASK THE TABLE:** *"Who is going to be the one to tell her about that form?"* ⏸ **REACTION STOP.**
 >
-> 🔒 **GM ONLY — THE CLUE:** the two extra pages are an **assignment of proceeds** — the property sale value goes to **STALLS HOLDINGS LLC** (an Apex Aegis shell). A PC who reads them (Study, Insight) sees the name; nobody recognizes it *yet.* It pays off in Session 4.
+> 🔒 **GM ONLY — THE CLUE:** the two extra pages are an **assignment of proceeds** — the property sale value goes to **STALLS HOLDINGS LLC** (an Apex Aegis shell). Any PC who reads them sees the name; nobody recognizes it *yet* (a Study roll also notices the sale contract is dated before the haunting complaint). It pays off in Session 4.
 
 🗣 **SAY** *(set it up)*: *"Renwick Stalls is available to meet this afternoon if you want the pitch in person. The form covers extraction only — what you do with the needle after is your business."*
 ❓ **ASK THE TABLE:** *"What are you doing before you go in?"* ⏸ **REACTION STOP — next part depends on:** whether they take the meeting.
@@ -133,7 +135,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 > "A nervous man in an expensive coat a size too large is already at the table, two cups in front of him, one of which he has taken a sip from and put back, as if he'd forgotten whose it was. He stands, sits, stands again."
 > 🗣 **SAY** *(Stalls — eager, nervous)*: *"Mr. Stalls. It's a **wonderful** opportunity. A truly wonderful **investment opportunity.**"*
 > 🗣 **SAY** *(Stalls — a little too fast)*: *"I'm not saying clear it today. I'm saying clear it **soon.** For the opportunity."*
-> 🗣 **SAY** *(Stalls — defensive)*: *"The property is — it's not haunted. It's **encumbered.**"* ⏸ **REACTION STOP — next part depends on:** whether they ask about his investor.
+> 🗣 **SAY** *(Stalls — defensive)*: *"The property is — it's not haunted. It's **encumbered.**"* ❓ **ASK THE TABLE:** *"What do you say to Mr. Stalls?"* ⏸ **REACTION STOP — next part depends on:** whether they ask about his investor.
 > → **If they ask who his investor is:** 🗣 **SAY** *(Stalls — lowering his voice, then sweating)*: *"A holding structure. A very professional holding structure. Don't write that down."* *If they ask for the investor's name:* 🗣 **SAY** *(Stalls — sweating)*: *"Stalls Holdings."*
 > 🔒 **GM ONLY:** tally his "investment opportunity"s on the dashboard (target: 4+). He does not know what Apex does; he knows it pays. File: `03-NPCs/Active/Renwick-Stalls.md`.
 
@@ -154,7 +156,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 
 🗣 **SAY** *(explain it first; examples: "borrowed salt and a dampener", "the parish records on the house", "a photograph from the archive")*: *"Before you head in, one of you can **Acquire an Asset** — borrowed gear, a service, or records for this job. Tonight it's a free practice run; normally it costs a Downtime activity."*
 🗣 **SAY** *(how it works — short)*: *"Roll your crew's Tier — at Tier 0, roll two dice and take the lower. A 1 to 3 gives you something a level below your Tier, a 4 or 5 matches your Tier, and a 6 is a level above. You can spend 1 Coin after the roll to raise the result a step, and a friend or contact who helps gives you +1 die."*
-🗣 **SAY** *(quality, one line)*: *"Quality is how good it is; I'll tell you the minimum first. A 1 to 3 at Tier 0 gets you something shoddy."* 🔒 *(The free practice roll before the score is a table choice; see House-Rules A2.)*
+🗣 **SAY** *(quality, one line)*: *"Quality is how good it is; I'll tell you the minimum first. A 1 to 3 at Tier 0 gets you something shoddy."* 🔒 *(The free practice roll before the score is a table choice; see House-Rules A2. Crew picks from Session 0: **Pack Rats** gives +1d to this roll; the **Quality** upgrade adds +1 quality to the kind of gear the crew chose.)*
 ❓ **ASK THE TABLE:** *"Does anyone want to acquire something for this job?"* ⏸ **REACTION STOP — next part depends on:** what they ask for.
 
 > 🔒 **GM ONLY — suggested assets for this score:**
@@ -171,8 +173,8 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 
 > ⏸ **PAUSE — Say "go" when the crew sets out.**
 
-**[MUSIC CUE: music-ashby-approach.mp3]** ✅ *(made 2026-11-24, 2:31; plays on the approach and at the house; the interior track takes over at first contact; for a fight keep the interior track, do not reuse the S1 fight track; `music-approach.mp3` is the spare)*
-**[IMAGE CUE: map-city-s03.png]** ✅ *(living map — show with the approach music. Shows the new Ashby House and Eastern Pier pins. If the crew did not use the pier exit in S2, the Eastern Pier pin does not exist for them: show `map-city-s02` instead)*
+**[MUSIC CUE: music-ashby-approach.mp3]** ✅ *(made 2026-11-24, 2:31, **once**: it "arrives outside a door and stops", and the quiet street holds until the interior track; plays on the approach and at the house; the interior track takes over at first contact; for a fight keep the interior track, do not reuse the S1 fight track; `music-approach.mp3` is the spare)*
+**[IMAGE CUE: map-city-s03.png]** ✅ *(living map — show with the approach music; clear any card, `card:null`. Shows the new Ashby House and Eastern Pier pins. If the crew did not use the pier exit in S2, the Eastern Pier pin does not exist for them: show `map-city-s02` instead)*
 
 > ⏸ **PAUSE — Say "go" on arrival. Then show the image.**
 
@@ -182,7 +184,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 > 🔊 **READ ALOUD:**
 > "The Ashby house is on a street that has mostly kept up with the century. The Ashby house has not. The ivy is managed — someone trims it. There is a light on in the upper right room. The front path has been swept recently."
 
-**[PLAYER SCREEN: clocks Detection 0/4]** *(show it the first time the Overhang ticks it; Agnes as a witness ticks it 1; full: Drennick & Foss knock; first-time one-line SAY: "Detection again: four segments; fill it and Apex knocks.")*
+🔒 **[PLAYER SCREEN: clocks Detection]** *(not shown at 0/4; put it on the TV at the first tick; Agnes as a witness ticks it 1; full: Drennick & Foss knock; first-time one-line SAY: "Detection again: four segments; fill it and Apex knocks.")*
 
 ### Approaches to Entry
 🗣 **SAY** *(the menu — one per line)*:
@@ -191,10 +193,10 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 > **Watch first** — from outside; good if you want to know what you are walking into."
 > 🔒 **GM ONLY — IF THEY STALL:** at 2 minutes 🗣 **SAY** *"Steal one or give me your own."* **Walk in:** *"knock first anyway"* · *"let the friendliest one lead"* · *"leave the kit in the van"*. **Breach and clear:** *"the back door while one of you distracts the front"* · *"cut the porch light"* · *"the kit stays under the coats"*. **Watch first:** *"one of you around the back"* · *"photograph the clocks"* · *"listen at the mail slot"*. **A Friend or a weak-point detail: +1 die; a tangled plan: −1.** Still stuck: *walk in* (Controlled / Standard). Load: *"same as before: Light, Normal or Heavy?"*
 
-❓ **ASK THE TABLE:** *"How do you go in?"* ⏸ **REACTION STOP — next part depends on:** their choice.
+❓ **ASK THE TABLE:** *"How do you go in — and what's the one detail?"* ⏸ **REACTION STOP — next part depends on:** their choice and detail (a good detail is +1 die on the engagement roll).
 ❓ **ASK EACH PLAYER** *(after the plan, SRD; one at a time)*: *"Light, Normal or Heavy?"* ⏸ **REACTION STOP.**
 🗣 **SAY** *(the engagement roll)*: *"I'll tell you how many dice. Roll them, and tell me the highest."* ❓ **ASK A PLAYER:** *"Roll [N] dice. What's the highest?"* ⏸ **REACTION STOP.** *(6 Controlled · 4–5 Risky · 1–3 Desperate: say the starting Position out loud.)*
-> → **If they watch first (and the roll succeeds):** 🔊 **READ ALOUD** *"Through the front window you can see a mantel clock; it reads 11:47. So does the wall clock behind it, and so does the one on the stove. The curtains move when you look at them directly, but not when you look at the window. A teacup sits on the porch railing — dry, and it was not there this morning."* *(🔒 Only if a PC asks the neighbor across the street: she is not surprised, and says so.)*
+> → **If they watch first:** one **Survey or Study** roll at the engagement position, Standard effect. **4–5:** read the line below, and a curtain twitches across the street (Detection +1). **1–3:** before you see the clocks, the front door swings open on its own (go to the door). **6:** 🔊 **READ ALOUD** *"Through the front window you can see a mantel clock; it reads 11:47. So does the wall clock behind it, and so does the one on the stove. The curtains move when you look at them directly, but not when you look at the window. A teacup sits on the porch railing — dry, and it was not there this morning."* *(🔒 Only if a PC asks the neighbor across the street: she is not surprised, and says so.)*
 > 🔒 **GM ONLY:** *if they attack on sight, use the IF THEY FIGHT block at the Moral Pivot (Beat 7).*
 > 🔒 **GM ONLY — Position / Effect (say them out loud every roll):**
 > 1. **Walk in:** Effect Standard (the engagement roll sets the Position). Complication: she has already decided what the crew is there for and has set out biscuits.
@@ -219,7 +221,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 > 🔊 **READ ALOUD:**
 > "She comes downstairs. Seventyish, cardigan, hair pinned with a thin silver needle. She moves like someone who has been in this house a long time and knows every step. She looks at the three of you with the expression of a schoolteacher who has seen worse."
 > 🗣 **SAY** *(Mabel — brisk, dry, a schoolteacher's authority)*: *"You're younger than I expected. The last ones they sent were older. Terrible posture. Sit down."*
-> ❓ **ASK THE TABLE:** *"Do you sit?"* ⏸ **REACTION STOP — next part depends on:** who sits.
+> ❓ **ASK THE TABLE:** *"Do you sit?"* ⏸ **REACTION STOP — next part depends on:** who sits. 🔒 *(If they attack her instead, skip the comedy beats in the house and go to IF THEY FIGHT at the Moral Pivot: Menace Rule.)*
 > → **If anyone sits:** 🔊 **READ ALOUD** *"Mabel nods, once, as if a small test has been passed."*
 > → **If everyone stays standing:** 🔊 **READ ALOUD** *"Mabel looks at your shoulders and sighs, the sigh of a woman who has been disappointed by better."*
 
@@ -266,6 +268,14 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 >
 > 🔒 **GM ONLY:** If a PC panics, she apologizes and offers biscuits.
 
+### Exploring the house
+🔊 **READ ALOUD:** "Mabel settles back into her knitting. The needles click. You have the run of the parlour, the hall clocks, and the kitchen."
+❓ **ASK THE TABLE:** *"What does each of you do?"* ⏸ **REACTION STOP — next part depends on:** where each PC goes. *(One player at a time; this is where Push Yourself is taught, at the first Risky roll, and where one Devil's Bargain is offered.)*
+> 🔒 **GM ONLY — results (Risky / Standard unless the fiction says otherwise):**
+> - **Slip into the kitchen, or search upstairs** (Prowl / Finesse): **6:** 🔊 *"In the kitchen, a cabinet labelled PRIVATE, undisturbed."* (go to The Grief Jars) · **4–5:** you find it, and your elbow knocks a jar loose: one opens (read its memory) · **1–3:** 🔊 *"Mabel is already standing in the kitchen doorway."* 🗣 **SAY** *(Mabel)*: *"Looking for the spoons?"* — and a jar opens.
+> - **Keep her talking** (Consort / Sway): **6:** she mentions that Thomas hasn't come down for his tea lately (+1d toward Option B) · **4–5:** she pours you tea (a social contract) · **1–3:** your voice carries to the porch: Detection +1.
+> - **Study the clocks, the needle in her hair, or the photographs** (Study / Attune): **critical:** opens Option B (as at the Moral Pivot) · **6:** 🔊 *"Every clock in the house stopped at the same minute, and the needle in her hair is the one cold thing in the room."* · **4–5:** 🔊 *"The needle in her hair is warmer than anything else here."* · **1–3:** she walks through you on her way past. 🗣 **SAY** *(Mabel)*: *"Excuse me."* (1 Stress unless resisted).
+
 ---
 
 ## The Grief Jars
@@ -306,8 +316,8 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 
 > 🎭 **COMEDY BEAT — Agnes Arrives (🟢)** — *right after someone opens a Grief Jar, and before the Moral Pivot:*
 > 🔊 **READ ALOUD:** "Someone knocks at the front door."
-> 🔒 **GM ONLY:** if the crew hides or intercepts Agnes, Mabel opens the door herself: 🗣 **SAY** *(Mabel)*: *"Don't be silly, Agnes, come in."*
 > 🗣 **SAY** *(Mabel — without breaking her conversation)*: *"That'll be Agnes."* ❓ **ASK THE TABLE:** *"What do you do about the door?"* ⏸ **REACTION STOP — next part depends on:** what the crew does about the door.
+> → **If the crew hides or tries to intercept her:** 🔊 **READ ALOUD:** *"Mabel opens the front door herself."* 🗣 **SAY** *(Mabel — brisk)*: *"Don't be silly, Agnes, come in."*
 > 🔊 **READ ALOUD:** "Agnes Pell comes in with a large tureen of leek and potato soup. It is still hot. She has brought her own ladle. She sets it on the counter without asking permission, and announces she is staying twenty minutes."
 > 🗣 **SAY** *(Agnes — warm, cheerful, quite oblivious)*: *"I've read about you, you know. In the **Brass Lantern Irregulars.** One of you has — what is it — 'a jaw like a butcher's slab.' I won't say which."*
 > 🎭 **COMEDY BEAT — Agnes's Serial (🟢):** 🗣 **SAY** *(Agnes — rapt, quoting at length with total confidence and every detail wrong)*: *"…and the **one with the beard** wields a sword made of **moonlight**…"*
@@ -331,7 +341,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 
 > ⏸ **PAUSE — Say "go" when the crew faces the decision.**
 
-**[MUSIC CUE: music-s01-the-choice.mp3]** *(fire on "go")*
+**[MUSIC CUE: music-s01-the-choice.mp3]** *(fire on "go", **once**: it plays one time, then silence holds the decision)*
 **[IMAGE CUE: npc-mabel-ashby-alive.png]** ✅ *(on "go"; this clears the Agnes image so the 🔴 pivot never plays under her)*
 **[IMAGE CUE: npc-mabel-ashby-wraith.png]** ✅ *(show when she drops the living appearance: she forgets herself, or on Option A as she thins)*
 
@@ -357,9 +367,8 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 > * **C — Leave her alone:** this is not a joke. Renwick Stalls has seventeen follow-up questions; Greta has a form for incomplete extraction. Partial Coin and one complication of the GM's choice.
 
 ### Choice-Specific Read Alouds
-**[IMAGE CUE: item-mabel-knitting-needle.png]** ✅ *(optional — show with The Extraction read-aloud only, after the table has chosen to take the needle)*
 * **The Extraction:** 🔊 **READ ALOUD:** "She stands beside the chair by the window and folds her hands in front of her. The needle comes out of her hair easily — warmer than it should be, much warmer. The knitting falls off the basket needles. She does not look at it. The light goes through her. She is thinner each time you look."
-* **The Telling** *(then `image:null`, caption "The Ashby House")*: 🔊 **READ ALOUD:** "'I know,' she says. Very quietly. 'I've known for a long time.' A pause. 'He was terrible at curtains, you know. Completely wrong about curtains.' She smiles. Then she isn't there anymore. The needle on the table is cold now. It is just a needle."
+* **The Telling** *(then `image:null`, caption "The Ashby House")*: 🔊 **READ ALOUD:** "'I know,' she says. Very quietly. 'I've known for a long time.' A pause. 'He was terrible at curtains, you know. Completely wrong about curtains.' She smiles. Then she isn't there anymore. The needle on the table is cold now. It is just a needle." **[IMAGE CUE: item-mabel-knitting-needle.png]** ✅ *(optional, here: the needle on the table)*
 * **The Withdrawal:** 🔊 **READ ALOUD:** "She sees you to the door. She offers biscuits for the road. She has already wrapped them."
 
 ---
@@ -399,11 +408,11 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 
 ### Downtime — After the Ashby House *(run after the Return read-aloud, ~20 min)*
 🗣 **SAY** *(Payoff, Step 0)*: *"First the score pays: Coin and Rep."*
-> 🔒 **GM ONLY — PAYOFF:** **A (extract):** 4 Coin (+2 if cleared before month end) · **B (tell her):** 0 Coin (the jars are the pay: they sell for 4 in Downtime) · **C (leave her):** 2 Coin and a complication (Stalls's seventeen questions, as Questioning) · **Rep +2 for every option** (the job was attempted, not kept quiet).
+> 🔒 **GM ONLY — PAYOFF:** **A (extract):** 4 Coin (+2 if cleared before month end) · **B (tell her):** 0 Coin (the jars are the pay: they sell for 4 in Downtime) · **C (leave her):** 2 Coin, and Stalls rings the shop with seventeen questions (his complaint is the +1 Heat below and carries into S4; it is not a second Entanglement) · **Rep +2 for every option** (the job was attempted, not kept quiet).
 
-> 🔒 **GM ONLY — HEAT (the single rule; ignore any other Heat remark in this file):** quiet resolution **0** · Agnes or a neighbour saw you **2** · Drennick & Foss came to the door **4**; **+1** the Overhang (hostile turf); **+2** if anyone died; Option C (left her alone) **+1** (Stalls complains to the Ministry). If Heat reaches **9**: Wanted +1, Heat clears, the excess rolls over, and the Entanglement dice follow the new Wanted level.
+> 🔒 **GM ONLY — HEAT (the single rule; ignore any other Heat remark in this file):** quiet resolution **0** · Agnes or a neighbour saw you **2** · Drennick & Foss came to the door **4**; **+1** the Overhang (hostile turf); **+2** if anyone died (**0 with Death Veil**); Option C (left her alone) **+1** (Stalls complains to the Ministry). If Heat reaches **9**: Wanted +1, Heat clears, the excess rolls over, and the Entanglement dice follow the new Wanted level.
 
-> **ENTANGLEMENT (after Heat; the GM rolls):** ❓ **ASK THE GM TO ROLL:** *"Roll the Entanglement for the crew."* *(dice = Wanted level; at Wanted 0 two dice, keep the lowest; column for current Heat; cues in `10-Generators/Entanglement-and-Complication-Cues.md` §A.)* ⏸ **REACTION STOP — next part depends on:** the result. Play it **before Greta and before the activities.** **Picks inside the rolled cell:** *Heat 0–3:* 1–3 Usual Suspects (a non-canon Friend/Purveyor the player volunteers) · 4–5 Rivals · 6 a quiet night. *Heat 4–5:* 1–3 Questioning (Agnes is asked about the visitors) · 4–5 Reprisals (Agnes's street "inspected"; Unquiet Dead only after a violent Option A) · 6 Show of Force (an Apex van on Calloway Street). *Heat 6+:* 1–3 Interrogation (pay 3 of the crew's Coin) · 4–5 Show of Force · 6 Arrest. **Never Demonic Notice from this table in S3, and never bring Mabel back as a scary ghost.** Ministry rows tick the Audit silently (before S4 never past 3).
+> **ENTANGLEMENT (after Heat; the GM rolls):** ❓ **ASK THE GM TO ROLL:** *"Roll the Entanglement for the crew."* *(dice = Wanted level; at Wanted 0 two dice, keep the lowest; column for current Heat; cues in `10-Generators/Entanglement-and-Complication-Cues.md` §A.)* ⏸ **REACTION STOP — next part depends on:** the result. Play it **before Greta and before the activities.** **Picks inside the rolled cell:** *Heat 0–3:* 1–3 Gang Trouble (if Gerald was kept) or Usual Suspects (a non-canon Friend/Purveyor the player volunteers) · 4–5 Rivals · 6 Cooperation if any faction is at +3 (e.g. the Twice-Born: Cosma sends a quiet favour request), otherwise a quiet night. *Heat 4–5:* 1–3 Questioning (Agnes is asked about the visitors) · 4–5 Reprisals (Agnes's street "inspected"; Unquiet Dead only after a violent Option A) · 6 Show of Force (an Apex van on Calloway Street). *Heat 6+:* 1–3 Interrogation (pay 3 of the crew's Coin) · 4–5 Show of Force · 6 Arrest. **Never Demonic Notice from this table in S3, and never bring Mabel back as a scary ghost.** Ministry rows tick the Audit silently (before S4 never past 3).
 
 🗣 **SAY:** *"You're back in the shop. Each of you gets two Downtime activities, any two: Indulge Vice (a good pick if you're carrying Stress), Recover, Reduce Heat, a Long-Term Project, Train, or Acquire Asset. Extras cost 1 Coin or 1 Rep."*
 ❓ **ASK EACH PLAYER** *(one at a time)*: *"What does your character do?"* ⏸ **REACTION STOP.**
@@ -432,7 +441,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 > ⏸ **REACTION STOP — next part depends on:** whether the player questions how he knows about the pier.
 > → **If they don't challenge it:** 🗣 **SAY** *(Thorne — warm)*: *"Good night, then."* 🔊 **READ ALOUD** *"The line clicks off."*
 > → **If they challenge it:** 🗣 **SAY** *(Thorne — smooth)*: *"It was in the Meridian report."* 🔊 **READ ALOUD** *"The line clicks off."*
-> 🔒 **GM ONLY:** no one told him about the pier. It wasn't in any report. Dashboard: Tell 5 *Planted* (or **CAUGHT**). *(If a PC already told him about the pier on the S2 call, swap in: "Nothing down there but the old drainage tunnels"; nobody mentioned tunnels.)*
+> 🔒 **GM ONLY:** no one told him about the pier. It wasn't in any report. Dashboard: Tell 5 *Planted* (or **CAUGHT**). *(If a PC already told him about the pier on the S2 call, swap in: "Nothing down there but the old drainage tunnels"; nobody mentioned tunnels. If the crew never went down the stairs in S2 and so never surfaced at the pier, swap in: "Funny how Drennick and Foss lost you in a brick dead end off the Meridian": nobody told him which alley.)*
 
 ### The close
 🗣 **SAY** *(set it up)*: *"The night is over. Either way, you're back in the shop."*

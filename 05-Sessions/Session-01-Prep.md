@@ -31,7 +31,7 @@ mechanical_focus: "TEACH (four lessons): gear = Load + Flashback; Devil's Bargai
 | 4b | Gerald in the basement | — | *(continues: `music-theater-loop`; no sting)* | caption "The basement stairs" for the build-up, then `npc-gerald-dog` ✅ with the flip | 🟢 GERALD | **Devil's Bargain + the Detection clock** |
 | 5 | Merton's locker 🔴 | "go" | `music-s01-mertons-locker` | `location-merton-locker` ✅ *(on "go"; clears the Gerald image)* → `npc-merton-corridor` ✅ *(when Merton steps into the corridor behind them; **only if nobody has touched the collar**, otherwise `image: null`, caption "The corridor")* | 🔴 none | Study; Anchor weight |
 | 6 | True form & The Surge | "go" | `music-s01-true-form-reveal` → `music-s01-merton-fight` → `music-aftermath` *(when the Surge is over, before the aftermath gags)* | `npc-merton-reveal` ✅ *(the reveal, on "go", if a PC holds the collar: his hands open and empty)* or `npc-merton-reveal-collar` ✅ *(if nobody took it or it was handed back: the collar in his hands)* → `npc-merton-surge` ✅ *(with the collar flare: fully changed and loose; the Surge clock appears)*; `npc-merton-true-form` ✅ *(crouched and chained in the pump room, collar on, the same half-man creature further into the change)* only once he is chained at the pump-room ring (the picture shows the ring and the chain) **and no PC is holding the collar** (otherwise caption "Merton", no image) | 🔴/🔵 during the Surge; the Lever & stage-prop gags only after it resolves (aftermath) | **Resistance** *(reinforce)*, **Desperate = XP**; Harm *(just in time)* |
-| 7 | The Choice 🔴 | "go" | `music-s01-the-choice` | *(caption "The collar", no picture: `item-leather-collar` shows the shop's Post-Op table, so it is for Downtime only)* | 🔴 none | **Anchor Ledger** |
+| 7 | The Choice 🔴 | "go" | `music-s01-the-choice` *(**once**; silence holds the decision after it)* | *(caption "The collar", no picture: `item-leather-collar` shows the shop's Post-Op table, so it is for Downtime only)* | 🔴 none | **Anchor Ledger** |
 | 8 | Thorne arrives | "go" | `music-s01-elias-thorne` | `npc-elias-thorne` *(caption "The stage door" until he gives his name, then "Elias Thorne")* | — | *(Tells 1 & 2; the ring, Tell 6, is worn, never pointed out)* |
 | 9 | Outside — Mara | inline | *(deliberate silence — stop the music; it cuts at once)* | *(TV: title card, caption "The alley"; clears Thorne)* | — | *(plant)* |
 | D | Downtime | "go" | `music-bookshop-loop` | `location-curios-interior` → `npc-greta-fenn` | Greta in person | **Heat → Entanglement → Vice**; Double Bookkeeping *(if used)* |
@@ -408,7 +408,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 
 > ⏸ **PAUSE — "go" when the Surge is over (resolved, held, soothed, or Merton is down).** *(On "go": clear the clocks, `clocks: []`, so they do not sit over the Choice.)*
 
-**[MUSIC CUE: music-s01-the-choice.mp3]** *(on "go")*
+**[MUSIC CUE: music-s01-the-choice.mp3]** *(on "go", **once**: a 2-minute one-shot; when it ends, silence holds the decision)*
 *(TV: caption "The collar", no picture. `item-leather-collar.png` shows the shop's Post-Op table, so it is for Downtime only.)*
 
 > 🔒 **GM ONLY — ALREADY MENDED:** if the collar was mended **during** the Surge ("Mend now" succeeded), skip both menus. 🗣 **SAY** *"The collar is mended and back where it belongs. It's his again."* ❓ **ASK THE TABLE:** *"Does anyone want to say anything to him before you go?"* ⏸ **REACTION STOP.** Then apply the **Returned** results below (no roll) and go to Gerald's fate.

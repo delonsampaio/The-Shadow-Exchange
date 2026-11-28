@@ -46,7 +46,7 @@ purpose: "Track narrative seeds planted but not yet resolved."
 
 ### Plants 7–9 — Optional tells (S9–S14)
 * **Seed:** (7) Thorne uses Dasha Lowe's private filing shorthand from the Vantage & Lowe files; (8) Greta notices his signature changes hand between early and later forms; (9) Reyes denies ever sending the "source" Thorne cited for the S14 job.
-* **Planted:** Sessions 9–14 (all optional; any one is enough to point at the truth).
+* **Planted:** Sessions 9–14 (always planted; any one is enough to point at the truth).
 * **Target Payoff:** the Session 15 unmasking — three independent routes to the same truth.
 * **Status:** Dormant
 

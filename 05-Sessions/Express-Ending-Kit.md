@@ -26,7 +26,7 @@ The Co-GM then:
 | **F4** *(wrap it 4)* | *The Morning After* | Read the **Anchor Ledger** aloud ("These are the people you decided about"). One playable scene per PC (~15 min each). The epilogue montage. Zoltar's last card. Consequence's last resting spot. |
 
 ## 3. State → ending
-**How to read the table:** check the rows top to bottom; the first row whose conditions are all met wins. **If no row matches** (common when called early, e.g. at S12 or S26), take the row with the most conditions met and let F1's score target the missing one. If that still fails, default to **The Subway Walks**.
+**How to read the table:** check the rows top to bottom; the first row whose conditions are all met wins. **If no row matches** (common when called early, e.g. at S12 or S26), take the row with the most conditions met and let F1's score target the missing one. If that still fails, branch by the Anchor Ledger: if half or more of the recorded Anchors were **Returned or Refused**, default to **The Quiet Compact** (its cost: the firm's Ministry licence burns); if more than half were **Seized or Destroyed**, F1–F2 push Decay toward **The Cover Breaks**, with **The Cover Holds (Suppression)** under Kress and Apex as the grim alternative. *(GM decision 2026-11-28; replaces the old "default to The Subway Walks".)*
 
 Check the live state at the start of F3 and offer the table **two real paths** (the primary and the alternative, each with a cost). Ending definitions are in `Campaign-Arc.md` §6.
 
