@@ -37,17 +37,16 @@ In D&D, the players plan exhaustively before going through the door. **In Blades
 
 1. **The crew picks a plan type** (assault, deception, infiltration, occult, social, transport).
 2. **They state a detail** — the *one* thing they need to fill in to make the plan concrete. *("We're walking in pretending to be Ministry inspectors, the detail is that we forged a recent inspection notice.")*
-3. **You set the position** based on how exposed the plan is.
-4. **You set the dice pool** based on factors:
-   - +1d if their plan exploits a weakness.
-   - +1d if they have a major advantage of surprise / preparation / scale.
-   - −1d if it's bold or daring.
-   - −1d if a faction is actively interfering.
-5. **They roll the pool. Highest die determines starting position:**
+3. **You build the dice pool (SRD), starting at 1d for sheer luck:**
+   - +1d if the plan is bold or daring; −1d if it is overly complex.
+   - +1d if the detail hits the target where it is weakest; −1d if the target is strongest against this approach.
+   - +1d if a friend or contact helps; −1d if an enemy or rival is interfering.
+   (0d = roll two dice and keep the lowest.) You do **not** set the position: the roll does.
+4. **They roll the pool. Highest die determines starting position:**
    - **6:** start in **Controlled** position.
    - **4–5:** start in **Risky** position.
    - **1–3:** start in **Desperate** position. *(Often: a complication opens the score — a guard sees them, an alarm trips, the plan fails before it starts.)*
-   - **Crit:** start with bonus effect or a free advantage.
+   - **Crit:** the action starts past the first obstacle, deeper into the score.
 
 Then **cut to the action.** Skip the entry. The crew is *already* inside the building, *already* in the alley, *already* talking to the guard. Whatever planning was needed, they did during downtime. If they need something specific, they flash back to having prepared it.
 
@@ -248,7 +247,7 @@ After every score, every PC takes:
    - **Reduce Heat** — fictional cleanup, roll to reduce.
    - **Train** — XP advance.
    - **Recover** — a healer rolls (Tinker for a PC) and ticks the healing clock.
-4. **Entanglements** — roll if Heat is high enough. Often nothing in the early game.
+4. **Entanglements** — rolled after **every** score from Session 1, even at Heat 0 (dice = Wanted level, 0 = two dice keep the lowest; Heat picks the column). `07-Clocks/Heat-and-Entanglements.md`.
 
 **Tutorial walkthrough for Session 1's downtime:**
 

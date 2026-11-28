@@ -14,11 +14,11 @@ Generate images for the TV screen when the GM pastes a prompt, or when the Co-GM
 > **Master style (changed 2026-11-23): painted storybook noir.** Start every image prompt with the style block in `11-Visuals/Image-Style-Guide.md`: *Stylised painted illustration, gouache and ink, visible brushwork, thick dark outlines, slightly exaggerated faces and hands, moody amber and blue light, like a modern dark-fantasy comic. No photographic detail.* End with: *No readable text except the exact words given. No watermark.*
 
 **Five rules for every image prompt:**
-1. **Structural order:** Subject & Composition → Lighting & Environmental Atmosphere → Texture, Color & Subtext → Exclusion
+1. **Structural order:** the style block from `11-Visuals/Image-Style-Guide.md` first → Subject & Composition → Lighting & Environmental Atmosphere → Texture, Color & Subtext → the ending line
 2. **No buzzwords:** Do not use "photorealistic," "hyperrealistic," or "8K." Describe physical tactile details instead — *visible wood grain, dust motes, micro-scratched metal*
 3. **Cinematic lighting:** Describe how light *behaves* — *fractured neon reflections on wet asphalt, volumetric fog diffusing a streetlamp, cold blue light bleeding under a door*
 4. **Narrative subtext:** One emotional directive — *quiet domestic loneliness, gritty institutional coldness, grief worn smooth*
-5. **Exact negative anchor:** End every prompt with exactly: `Clean composition, no text, no watermarks, no signatures.`
+5. **Exact ending:** End every prompt with `Full-bleed, no border. No readable text except the exact words given. No watermark.` (as in `Image-Style-Guide.md`).
 
 **After generating:** save to `11-Visuals/_Saved-Images/` using the filename from the prompt file, or suggest a filename if generating on the fly. Log new images in `11-Visuals/Session-Image-Log.md`.
 
@@ -58,22 +58,9 @@ Always start with `[Instrumental]` for background music to prevent vocals.
 
 ---
 
-### Format from Claude During Sessions
+### During sessions
 
-When Claude generates a music cue during a session, it will output:
-
-```
-GM ONLY — MUSIC FOR TV SCREEN
-Paste into Gemini music chat:
-
-[prompt text]
-```
-
-Paste it into your Gemini music chat (separate from the session runner chat with Claude).
-
-**On-the-fly two-prompt option:** Ask Claude for "two music prompts for [scene]":
-- **Prompt A — Full Track (text only):** 2–3 minute structured track with Intro/Verse/Outro timing. Start with `[Instrumental]` for background music.
-- **Prompt B — Image-Guided Clip:** Short prompt to send alongside an image from `11-Visuals/_Saved-Images/`. Include `[Instrumental]` unless you want vocals.
+**No live music** (`00-Canon/Session-Boot.md` §2c): a track takes a minute or more and the Co-GM cannot hear it. If no saved track fits, the Co-GM uses the backup-track table in Boot §2a. New tracks are made in prep with `docs/tools/gemini_music.py` (one full-length track per cue).
 
 ---
 

@@ -25,9 +25,9 @@ runtime: "~2.5–3 hours"
 | 1 | The Pitch | start | `music-s00-the-pitch` *(inline, before read-aloud; loops until Beat 2's song replaces it)* | — | — | Tone |
 | 2 | Introductions | pitch ends | `music-bookshop-loop` | — | Banter seeds | Voices |
 | 3a | Crew basics + the shop | "go" | `music-bookshop-loop` | `map-city-s00` ✅ *(city map)* → `location-curios-exterior` → `location-curios-interior` ✅ *(with the ATM read-aloud)* | **The ATM** | Cover |
-| 3b | Zoltar opens | inline | `music-s00-zoltar-opens` *(inline — fire at "Zoltar" description)* | `location-zoltar-machine` ✅ *(on TV **during** the read-aloud — the closed machine)* → `location-containment-suite` *(the moment the wall slides open)* | **The Coin Code**; Zoltar judges | Reveal |
+| 3b | Zoltar opens | inline | `music-bookshop-loop` *(keeps playing through the Coin Code)* → `music-s00-zoltar-opens` *(inline, **once** — fire as Part 2b begins: it opens on the door's pneumatic hiss)* | `location-zoltar-machine` ✅ *(on TV **during** the read-aloud — the closed machine)* → `location-containment-suite` *(the moment the wall slides open)* | **The Coin Code**; Zoltar judges | Reveal |
 | 3c | Lair tour | wall opens | `music-containment-suite-loop` | — | **The Wall of Rules** | Onboarding |
-| 3d | Scanner Station | "STOP HERE" | `music-vocal-scanner-station` *(vocal — GM OK'd firing it **inline, during** the read-aloud; it opens with ~10 s of static)* | `location-scanner-station` ✅ | — | Lore |
+| 3d | Scanner Station | "STOP HERE" | `music-vocal-scanner-station` *(vocal, **once** — GM OK'd firing it **inline, during** the read-aloud; it opens with ~10 s of static)* | `location-scanner-station` ✅ | — | Lore |
 | 3e | Corkboard + Journal | switch back | `music-containment-suite-loop` → `music-bookshop-loop` *(switch on the closing "Upstairs: the Annex" line)* | `location-corkboard-wall` ✅ *(on TV for the read-aloud)* → `item-hunters-journal` ✅ *(the close-up, with the Journal paragraph)* → `location-annex` ✅ *(on "Upstairs: the Annex")* | — | Hooks |
 | 3f | Upstairs: rep, abilities | return | `music-bookshop-loop` *(already playing)* | `location-annex` ✅ *(already on screen)* | — | Crew sheet |
 | 4 | Friends, Rivals, Heirlooms | — | `music-bookshop-loop` | `location-annex` ✅ *(stays on screen)* | — | Seeds |
@@ -37,8 +37,8 @@ runtime: "~2.5–3 hours"
 **Asset status:** all required music and images exist ✅. No sting is used (the card needs no sound; the Zoltar voice was dropped, GM 2026-11-22). **Tonight the comedy runs on read-aloud text plus banners** (ATM, wrong Coin Code, Consequence).
 
 ### Tech checklist (before players arrive)
-- [ ] Open `11-Visuals/GM-Dashboard.html` on the GM screen (F11). *(The Co-GM fills PC names, nicknames and table canon in live through the dashboard feed — see `Session-Boot.md` §2b.)*
-- [ ] Open `11-Visuals/Player-Screen.html` on the shared TV (F11). It should show the title card. *(Co-GM updates `player-screen/scene.js` — see Core Instructions.)*
+- [ ] Open `11-Visuals/GM-Dashboard.html` on the GM screen (full screen: Ctrl+Cmd+F). *(The Co-GM fills PC names, nicknames and table canon in live through the dashboard feed — see `Session-Boot.md` §2b.)*
+- [ ] Open `11-Visuals/Player-Screen.html` on the shared TV (full screen: Ctrl+Cmd+F). It should show the title card. *(Co-GM updates `player-screen/scene.js` — see Core Instructions.)*
 - [ ] Test `fade-switch.sh` with one track; confirm QuickTime Player is allowed to be controlled.
 - [ ] Printed `Player-Reference.md` ×3 and `01-Crew/Hunter-Kit.md` ×3 (the kit list taught in Session 1); **Table Card** (`11-Visuals/handouts/Table-Card.pdf`) one per player + a spare — Position, Effect, Stress and Harm on one page; `GM-Cheat-Sheet.md` at your elbow.
 
@@ -81,7 +81,7 @@ runtime: "~2.5–3 hours"
 
 🗣 **SAY** *(set it up):* *"Let's meet the crew. I'll ask each of you a few quick questions about your character, one player at a time. The other two: listen, react, and steal anything good."*
 
-❓ **ASK PLAYER 1:** *"What's your character's name, and what do they look like — in one sentence?"* ⏸ **REACTION STOP.**
+❓ **ASK PLAYER 1:** *"What's your character's name and playbook, and what do they look like — in one sentence?"* ⏸ **REACTION STOP.**
 ❓ **ASK THE SAME PLAYER:** *"What do you do in the bookshop on a normal day?"* ⏸ **REACTION STOP.**
 ❓ **ASK THE SAME PLAYER:** *"What is one thing your character carries that they wouldn't lend to anyone here?"* ⏸ **REACTION STOP.**
 ❓ **ASK THE SAME PLAYER:** *"What's your Vice, and who supplies it?"* ⏸ **REACTION STOP.** *(Stall menu once: a night-market cook · a bookie · a retired lighthouse keeper with a still. Write it down; Downtime uses it.)*
@@ -91,7 +91,7 @@ runtime: "~2.5–3 hours"
 🎭 **COMEDY SEED (🟡) — after EACH introduction, one nickname question.** Ask the next player about the one who just introduced themselves: Player 2 names Player 1's nickname, Player 3 names Player 2's, and **Player 1 names Player 3's** (don't skip this last one). Use a different lead-in each time:
 ❓ **ASK THE NEXT PLAYER:** *(a)* "What does the crew call [Name] behind their back, the nickname they pretend not to hear?" · *(b)* "[Name] has been called something in this shop for two years that they hate. What is it?" · *(c)* "What name does the crew use for [Name] when something goes wrong?" ⏸ **REACTION STOP.** Log it on the dashboard (Gags → PC nicknames); it comes back all campaign.
 
-> 🔒 **GM ONLY:** Write down each PC's "thing they wouldn't lend" (often the Heirloom) and one unexpected detail they invented. Also read each player's **playbook** off the sheet they hold and log it with a `pc` op (action dots are asked at the Trial Run).
+> 🔒 **GM ONLY:** Write down each PC's "thing they wouldn't lend" (often the Heirloom) and one unexpected detail they invented. Log each player's **playbook** (asked with their name) with a `pc` op (action dots are asked at the Trial Run).
 
 **→ GM MOVE:** After all three introductions, *before* the lair tour:
 
@@ -105,7 +105,7 @@ runtime: "~2.5–3 hours"
 
 ---
 
-## Beat 3 — Crew Creation (50 min)
+## Beat 3 — Crew Creation (65–80 min)
 
 ### Crew Type and Name
 - **Crew type:** Hunters. **Crew name:** Curios & Chronicles (canonical — this is the front).
@@ -150,7 +150,7 @@ runtime: "~2.5–3 hours"
 >
 > ⏸ **REACTION STOP — next part depends on:** who the table says gave the scariest look, and what the look was (or if nobody does, you name one). Wait for their answer.
 >
-> 🗣 **SAY** *(only after their answer, plainly, then wait for the groans):* *"It used to be a bank. It makes twenty dollars a day."* **[PLAYER SCREEN: banner "NO WITHDRAWALS"]** *(fire it on the punchline; clear it after)*
+> 🗣 **SAY** *(only after their answer, plainly, then wait for the groans):* *"It used to be a bank. It makes twenty dollars a day."* **[PLAYER SCREEN: banner "NO WITHDRAWALS"]** *(fire it on the punchline; clear it in 3b's first `scene.js` write, never in the same turn)*
 
 > 🗣 **SAY** *(in passing; Sessions 1 and 3 assume the crew has the van):* *"Out back in the alley is your van — a retired bookmobile with 'C&C MOBILE LIBRARY — ASK ABOUT OUR LATE FEES' painted on the side. It starts on the second try."*
 > 🔒 **GM ONLY:** Session 1 already assumes the crew drives it (the Lair Upgrade later *armors* it). Don't expand on it.
@@ -159,11 +159,9 @@ runtime: "~2.5–3 hours"
 
 ### 3b — Zoltar Opens
 
-**[MUSIC CUE: music-s00-zoltar-opens.mp3]** *(inline — fire now, before reading; let it establish a beat)*
+**[IMAGE CUE: location-zoltar-machine.png]** *(caption "Zoltar"; on TV now, before the read-aloud; the bookshop loop keeps playing)* ✅
 
-**[IMAGE CUE: location-zoltar-machine.png]** *(caption "Zoltar"; on TV now — fire with the Zoltar music, before the read-aloud)* ✅
-
-> 🔊 **READ ALOUD — PART 2a (read while the Zoltar music plays; stop at the dash):**
+> 🔊 **READ ALOUD — PART 2a (stop at the dash):**
 >
 > "In the back corner, near the Occult & Folklore section, behind a stack of moldering atlases, stands an old **Zoltar machine** — a glass-fronted booth the size of a phone box. Inside: a robed automaton with a painted beard, a turban, brass hands resting on a velvet pedestal where a deck of fortune cards used to be. One bent card is still stuck to the velvet; the lamp on top glows anyway, and nobody knows why. The rest of the cards are long gone. The machine has been unplugged at the wall for decades. It opens for one thing only: the right coins, in the right order — a code that only the people in this building know —"
 
@@ -189,6 +187,8 @@ runtime: "~2.5–3 hours"
 > "The coins go into the slot, one after another — **[the wrong order]**. Zoltar's glass eyes stay dark. With a small, sad whirr, his head turns one degree to the **right.** The wall does not move. Zoltar looks very disappointed in you." **[PLAYER SCREEN: banner "ZOLTAR JUDGES YOU"]**
 >
 > *(Let them try again.)*
+>
+> **[MUSIC CUE: music-s00-zoltar-opens.mp3]** *(inline, **once**: fire it as Part 2b begins; it opens on the door's pneumatic hiss)*
 >
 > 🔊 **READ ALOUD — PART 2b** *(once they get it right):*
 >
@@ -240,6 +240,7 @@ runtime: "~2.5–3 hours"
 > ⏸ **REACTION STOP — next part depends on:** which rules they claim. Log them on the dashboard.
 >
 > 🔒 **GM ONLY — PURPOSE:** Rule Six is a plant: the tea contract that comes due at Mabel Ashby's house (Session 3) and the building's unexplained history. Nobody confesses; never explain it.
+> → *If someone claims Rule Six:* 🗣 **SAY** *"Rule Six was already there, in red ink, the day you moved in. Pick one of the other five."*
 > 🔒 **GM ONLY:** Nobody confesses to Rule Six — keep it unexplained. *If they stall, offer:* **Rule One** — someone said "basement" to a customer · **Rule Two** — someone left something in a coat for a weekend · **Rule Five** — someone fed the cat something that turned out to be evidence.
 
 **→ GM MOVE: STOP HERE.** Then fire the scanner music.
@@ -266,7 +267,7 @@ runtime: "~2.5–3 hours"
 
 ### 3e — The Corkboard and the Journal
 
-**[IMAGE CUE: location-corkboard-wall.png]** ✅ *(caption "The Corkboard"; on the TV for the read-aloud)* · **[IMAGE CUE: item-hunters-journal.png]** ✅ *(fire it at the pause before the Journal paragraph; it replaces the corkboard picture. 🔒 The one red line is scribbled over: its words are unreadable on the TV and only come through when the crew studies the page, at S4.)*
+**[IMAGE CUE: location-corkboard-wall.png]** ✅ *(caption "The Corkboard"; on the TV for the read-aloud)* · `item-hunters-journal.png` ✅ *(its cue is at the Journal paragraph below; it replaces the corkboard picture. 🔒 The one red line is scribbled over: its words are unreadable on the TV and only come through when the crew studies the page, at S4.)*
 
 **[MUSIC CUE: music-containment-suite-loop.mp3]** *(switch back)*
 
@@ -274,7 +275,7 @@ runtime: "~2.5–3 hours"
 >
 > "On the back wall, a corkboard pinned with polaroids. Each one annotated in red marker — a date, a name, a cause of death that is not the cause of death the Ministry filed. Every hunt that has happened in this building's life is on that wall. Look at it before a job involving anything you have already faced; there is always something pinned there that makes the next one easier. An old instant camera hangs from a nail beside the board, a half-used film pack tucked behind it. The earliest photo is older than one of you. None of you put it there.
 >
-> ⏸ **PAUSE — "go" for the Journal paragraph.** **[IMAGE CUE: item-hunters-journal.png]** *(inline: fire it first, then read on)*
+> ⏸ **PAUSE — "go" for the Journal paragraph.** **[IMAGE CUE: item-hunters-journal.png]** *(inline: fire it first, caption "The Hunter's Journal", then read on)*
 >
 > And near the surgical table, on a reading stand: an old leather-bound journal. Half the handwriting in it is yours. Half of it isn't. When you open it before a hunt, the people who came before you are still helping — some in pencil, some in pen, one of them in red ink, four years ago, in handwriting none of you recognize."
 
@@ -292,7 +293,7 @@ runtime: "~2.5–3 hours"
 
 **[MUSIC CUE: music-bookshop-loop.mp3]** *(inline — fire it with the line below; the tour is over)*
 **[IMAGE CUE: location-annex.png]** ✅ *(caption "The Annex"; fire it with the line below: the kettle, three armchairs, the whiteboard)*
-🗣 **SAY:** *"Upstairs: the Annex — a kettle, three armchairs, and a whiteboard of banned words. And the Lofts: bunks for whoever stays too late."*
+🗣 **SAY:** *"Upstairs: the Annex — a kettle, three armchairs, and a whiteboard of banned words. And the Lofts: bunks for whoever stays too late, and a shelf in each of your corners."*
 > 🔒 **GM ONLY — if anyone asks what the banned words are:** hunters' superstitions, written in several hands: *"basement" · "it's probably nothing" · "let's split up" · "what's the worst that could happen".* Or ask them to add one; it's a running joke, not a rule.
 ❓ **ASK THE TABLE:** *"Each of you: name one thing on the shelf in your corner."* ⏸ **REACTION STOP.**
 > 🔒 **GM ONLY:** These shelf objects are heirloom seeds — note them, but the Heirlooms themselves come in Beat 4.
@@ -311,6 +312,8 @@ runtime: "~2.5–3 hours"
 
 ### Crew Abilities and Upgrades
 > 🔒 **GM ONLY:** Read options from `00-Canon/GM-Rules-Reference.md` Part 4. Do not paraphrase or invent.
+
+> 🔒 **GM ONLY — reference (do not read this part aloud; the 🗣 SAY menu below is what the table hears):**
 
 The crew starts with the lair fixtures above and **Double Bookkeeping** *(custom: roll Sway after a Ministry bounty to keep one minor item)*.
 > 🔒 **GM ONLY:** 6 clean · 4–5 they keep it and a secret clock ticks · 1–3 they surrender it and it ticks. **Never name or show that clock tonight.** *(Anyone without a special ability takes the first on their playbook, the SRD default.)*
@@ -340,7 +343,7 @@ The crew starts with the lair fixtures above and **Double Bookkeeping** *(custom
 > **Pack Rats** — extra dice to get hold of gear and black-market goods. *Good if you like having the right tool.*
 > **Accord** — the territory of three friendly factions counts as turf you can work in. *Good for a well-connected crew.*"
 >
-> ❓ **ASK THE TABLE:** *"Which one?"* ⏸ **REACTION STOP — next part depends on:** their pick.
+> ❓ **ASK THE TABLE:** *"Which one?"* ⏸ **REACTION STOP — next part depends on:** their pick. *(→ GM MOVE: after about three minutes of debate, 🗣 **SAY** "Anointed is my recommendation, and you can swap after Session 1.")*
 > → **If Deadly:** 🗣 **SAY** *"Each of you picks one: Hunt, Prowl or Skirmish. That one gets +1."* ❓ **ASK EACH PLAYER:** *"Which one?"* ⏸ **REACTION STOP.**
 > → **Any other pick:** nothing more to ask; 🗣 **SAY** *"Good. That's yours."*
 
@@ -425,20 +428,20 @@ The crew starts with the lair fixtures above and **Double Bookkeeping** *(custom
 2. 🗣 **SAY** *(Position and Effect)*: *"Position is how exposed you are. This one is **Risky** — if you miss, it costs you something. Effect is how much you get done. This is **Standard** — a clean save."*
 3. 🗣 **SAY** *(the dice)*: *"You roll as many dice as your rating in that action, and you look at the **highest** one. If your rating is zero, you roll two dice and take the **lowest**."* ❓ **ASK THE PLAYER:** *"How many dice is that: how many dots do you have in that action? Roll them. What's the highest?"* ⏸ **REACTION STOP.**
 4. **The result** — read only the branch that matches:
-   - **6:** 🔊 *"Clean. The journal is back under the counter, the page is turned, and the customer wanders in and asks about cat books."*
+   - **6:** 🔊 *"Clean. The journal is back under the counter before the customer gets there, and they wander in asking about cat books."* **Critical:** 🔊 *"Clean, and you sell them a paperback on the way."*
    - **4–5:** 🔊 *"You do it, **but** there's a cost: the customer glances at the page as you tuck it away. 'Is that a recipe?'"*
-   - *(then, after any result)* 🗣 **SAY** *(Effect, one line)*: *"That was **Standard** effect: you got it done. With **Great** effect you'd also have turned the page to something boring; with **Limited** you'd only have got it off the counter."*
-   - **1–3:** 🔊 *"The customer reads the page: 'DO NOT SHELVE THIS WHERE CUSTOMERS CAN SEE.' They laugh. 'Great marketing.' They buy the book — the only book you've sold all day. Consequence is very pleased."*
+   - **1–3:** 🔊 *"The customer reads the page: 'DO NOT SHELVE THIS WHERE CUSTOMERS CAN SEE.' They laugh. 'Great marketing.' They buy a cat calendar from the counter — the only thing you've sold all day. Consequence is very pleased."*
+   - *(then, on a 6 or 4–5)* 🗣 **SAY** *(Effect, one line)*: *"That was **Standard** effect: you got it done. With **Great** effect you'd also have turned the page to something boring; with **Limited** you'd only have got it off the counter."* *(On a 1–3:* *"With a 4 or better, Standard effect would have got it out of sight."*)
 5. **Resistance** *(decide to resist FIRST, roll the resistance dice AFTER — you can't roll and then choose; offer it on a 4–5 or a 1–3):*
    - 🗣 **SAY:** *"You can **resist** that cost. You decide to resist **before** you roll the resistance dice — no peeking first."*
    - ❓ **ASK THE PLAYER:** *"Do you want to resist — yes or no?"* ⏸ **REACTION STOP.**
    - → **If yes:** 🗣 **SAY** *"Then roll the attribute that fits what you're resisting — Insight for what you notice and cover, Prowess for physical strain, Resolve for willpower. Here it's **Insight**: you're covering for what the customer saw. Insight is four actions: Hunt, Study, Survey and Tinker. Count how many of those four have at least one dot; roll that many dice (zero: roll two, take the lowest). Tell me the highest."* ⏸ **REACTION STOP** — then step 6 works out the cost.
    - → **If no:** 🗣 **SAY** *"Fair. You take the cost as it is."* Still read step 6, as *what resisting would have cost if they had rolled a die*, then let the next player try.
    - → **If the roll was a 6 (nothing to resist):** 🗣 **SAY** *"On a 6 there's nothing to resist — but here's how it works if there had been one."* Then read step 6 as an example.
-6. 🗣 **SAY** *(Stress — the cost)*: *"The cost is **6 minus your highest die** — so a 5 costs you 1 Stress, and a 6 is free. Stress is your reserve of willpower. Fill all nine boxes and you take a **Trauma**, a lasting scar; we'll cover that if it ever happens. That's it. That's the whole game. We'll do this for real next time."*
+6. 🗣 **SAY** *(Stress — the cost)*: *"Resisting always works: the cost doesn't happen. The customer looks away. What you pay is Stress: **6 minus your highest die** — so a 5 costs you 1 Stress, and a 6 is free. Stress is your reserve of willpower. Fill all nine boxes and you take a **Trauma**, a lasting scar; we'll cover that if it ever happens. That's it. That's the whole game. We'll do this for real next time."*
 
 ❓ **CHECK FOR UNDERSTANDING** *(one question, not a quiz):* *"What would you have done differently if the customer were two minutes away?"* ⏸ **REACTION STOP.**
-> 🔒 **GM ONLY:** *This practice Stress clears before Session 1.* Invite the other two to make one quick roll each (Assist is taught in S2: do not offer it): **(1)** the customer asks about cat books (Sway); **(2)** Consequence goes for the till (Finesse). 🗣 **SAY** *"Erase that Stress; it was practice."* If they say "gone slower", they've understood Position. If someone asks to **help** another's roll: 🗣 **SAY** *"Good instinct. Helping is a real move and we use it in Session 2. Tonight it's one roll each."* **Mark on the dashboard (Mechanics Taught): dice and Position *understood* (state 2); Effect, Stress, Resistance *introduced* (state 1).**
+> 🔒 **GM ONLY:** *This practice Stress clears before Session 1.* Invite the other two to make one quick roll each (Assist is taught in S2: do not offer it): **(1)** the customer asks about cat books (Sway; **6:** they leave happy with a cat book · **4–5:** with a cat book and a long story about their own cat · **1–3:** they stay another hour); **(2)** Consequence goes for the till (Finesse; **6:** you catch her mid-paw · **4–5:** you catch her, but she takes a receipt · **1–3:** she sits in the till and will not move). 🗣 **SAY** *"Erase that Stress; it was practice."* If they say "gone slower", they've understood Position. If someone asks to **help** another's roll: 🗣 **SAY** *"Good instinct. Helping is a real move and we use it in Session 2. Tonight it's one roll each."* **Mark on the dashboard (Mechanics Taught): dice and Position *understood* (state 2); Effect, Stress, Resistance *introduced* (state 1).**
 
 ---
 
@@ -456,16 +459,16 @@ The crew starts with the lair fixtures above and **Double Bookkeeping** *(custom
 >
 > 🔒 **GM ONLY:** She has never once been helpful. She has never once been removed.
 
-**[IMAGE CUE: npc-consequence.png]** ✅ *(show it ONLY if the answer is the counter, a stack of papers, or the default; the picture shows her asleep on an old catalog by a rainy window. For any other spot, `image: null` with caption "Closing Time".)*
+**[IMAGE CUE: npc-consequence.png]** ✅ *(caption "Consequence"; show it ONLY if the answer is the counter, a stack of papers, or the default; the picture shows her asleep on an old catalog by a rainy window. For any other spot, `image: null` with caption "Closing Time".)*
 > 🔊 **READ ALOUD:**
 >
 > "It's late. The shop is closed. Consequence the cat is asleep on **[wherever the table said she is — make it the worst possible place; if nobody answered, use: the counter, on top of a 1962 mail-order catalog that has no business being there]**. The rotary phone has not rung. The kettle is cooling. From the back room, behind the Zoltar machine, the Scanner Station is humming on its own frequency — a quiet wash of static that you stopped noticing months ago.
 >
 > Tonight there is no envelope on the counter. Tomorrow there will be."
 
+**[PLAYER SCREEN: card style `fortune`, title "ZOLTAR SAYS", lines: "YOU WILL SOON RECEIVE AN ENVELOPE." · "IT WILL NOT BE GOOD NEWS." · "IT WILL BE DAMP."]** *(fire it with the card read-aloud; leave it up through it; clear it, `card:null`, before the four questions)*
 > 🔊 **READ ALOUD (the card):**
 > "In the back corner, Zoltar's slot gives a small, apologetic *clunk.* A card drops into the tray. It is warm. **YOU WILL SOON RECEIVE AN ENVELOPE. IT WILL NOT BE GOOD NEWS. IT WILL BE DAMP.**"
-> **[PLAYER SCREEN: card style `fortune`, title "ZOLTAR SAYS"]** *(leave it up through the card read-aloud; clear it, `card:null`, before the four questions)*
 > 🔒 **GM ONLY — audio:** show the card; no sound. **No voice line** (dropped, GM 2026-11-22).
 
 > 🗣 **SAY** *(explain why before asking anything):* *"Before we wrap up, I'd like to ask each of you one question. There are no wrong answers. What you tell me is how I'll know what you want from this campaign, and I'll build around it."*

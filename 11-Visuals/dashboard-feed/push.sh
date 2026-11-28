@@ -4,6 +4,9 @@
 # ops:    crew{key:heat|coin|rep|wanted|tier|xp,value|delta}  clock{id,value|delta}  stress{pc,value}  harm{pc,slot,value}
 #         pc{pc,name,role}  pcinfo{pc,vice,purveyor,heirloom,pattern,stage,friend,rival,trauma,xp}  scene{beat,title,next}
 #         tell{id,state}  taught{id,state}  gag{id,note,label?}  faction{id,standing}  anchor_add{name,status}  anchor_status{name,status}  npc_add{name,faction,note,status}
+# ids:    clock det|surge|bio|sub|omen|aud|subdue|cor · faction id 1 Ministry|2 Apex|3 Twice-Born|4 Subway, standing = status+3 (0..6, 3 = neutral)
+#         anchor status 0 In Vault|1 Active|2 Seized|3 Destroyed|4 Returned|5 Refused · harm slot 0-2, value 0-3 · tell id 1-9, state 0|1|2
+#         taught id dice|pos|eff|str|res|fb|devil|vice|group|assist|favor|ent|acq|push|load|clocks|xptally|despxp|harm, state 0|1|2 (unknown ids are ignored)
 DIR="$(cd "$(dirname "$0")" && pwd)"
 python3 -I - "$DIR/feed.js" "$@" <<'PY'
 import sys, re, json

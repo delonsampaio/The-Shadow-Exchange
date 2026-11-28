@@ -104,7 +104,7 @@ Each PC gets **two free activities** after a score (extra ones cost 1 Coin or 1 
 4. **Reduce Heat** — roll, lower crew Heat by 1+.
 5. **Train** — gain XP in an attribute area.
 
-Plus: **Recover** (a healer rolls — Tinker for a PC — and ticks the healing clock). **Desperate rolls earn XP:** every desperate action roll marks 1 XP in that action's attribute.
+Plus: **Recover** (the healer rolls: an NPC healer's quality, or Tinker for a PC with the Physicker ability; tough it out alone for 1 Stress and 0d; a full healing clock lowers every harm by one level). **Desperate rolls earn XP:** every desperate action roll marks 1 XP in that action's attribute.
 
 ---
 
@@ -114,7 +114,7 @@ Plus: **Recover** (a healer rolls — Tinker for a PC — and ticks the healing 
 Every monster has: **(1) what it appears to be, (2) what it actually is, (3) why it became that.** Generate all three before play. The Tragic Angle is what makes the moral weight land.
 
 ### Anchor Items — moral weight
-Every disguised monster has one. Seizing it = 1d6 hours until disguise fails. **Log every seizure to the Anchor Ledger with the victim's name.** The campaign's conscience lives in that file.
+Every disguised monster has one. Its human cover holds only while the Anchor is intact and near; separated or damaged, it slips in that entity's own way (House Rules, Anchor Cover Rule). **Log every seizure to the Anchor Ledger with the victim's name.** The campaign's conscience lives in that file.
 
 ### Cover-up exposure — frame it as the complication
 Witnesses, phones, leaked documents are scarier than damage. When you need a bad consequence and don't want to do harm, reach for **exposure risk** before reaching for a wound.
@@ -163,4 +163,4 @@ Witnesses, phones, leaked documents are scarier than damage. When you need a bad
 
 ## Funny on purpose
 
-Two 🎭 beats per session, *performed* (voice, sting, Player-Screen banner) — see `00-Canon/Comedy-Playbook.md`. **Never** during an Anchor choice. **No jokes inside the Subway on the first visit** — that's a mystery.
+Two 🎭 beats per session, carried by the read-aloud text and a Player-Screen banner (the GM never acts; stings dropped) — see `00-Canon/Comedy-Playbook.md`. **Never** during an Anchor choice. **No jokes inside the Subway on the first visit** — that's a mystery.

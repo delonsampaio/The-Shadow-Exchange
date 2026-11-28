@@ -55,8 +55,8 @@ last_updated: 2026-11-18
 - **Table canon:** anything the table invents is logged on the dashboard straight away (`gag`, `pcinfo`, `npc_add`).
 
 ## 6. Sound, picture, TV
-- **Music:** every non-`sting` file is a scene song and **loops** until the next scene's song replaces it. A `music-sting-*` file is a one-shot that **overlays** the loop. Don't write beats that need silence unless it is a deliberate dramatic beat — say so on the Run Sheet.
-- **Comic stings/gags** only in 🟢 beats — never in 🔴/🔵, an Anchor choice, a Merton plea, or the Subway's first visit.
+- **Music:** every file is a scene song and **loops** until the next scene's song replaces it, unless the cue says `once` (it plays one time). Never write a sting, SFX or voice cue (dropped, 2026-11-24). Don't write beats that need silence unless it is a deliberate dramatic beat — say so on the Run Sheet.
+- **Comic banners and gags** only in 🟢 beats — never in 🔴/🔵, an Anchor choice, a Merton plea, or the Subway's first visit.
 - **First appearance of a public clock (GM request 2026-11-21):** when a clock first goes on the TV the prep must carry a one-line `🗣 SAY` explaining it at that beat, in the same breath as the tick (what it is, what fills it, what happens when it fills). Use `Mechanics-Teaching-Ladder.md` card 17 for the wording. Count it against the max-2-new-mechanics-per-beat limit.
 - **TV:** image + caption per location/NPC; documents as `card`s — **every job envelope, poster or contract the crew is handed gets a `contract` card** (≤ ~8 short lines; a `recap` card opens Session 2+); public clocks only. **Never** Position/Effect tags, roll results, objective lines or per-PC Stress/Harm (see Core → Player Screen). Position/Effect lives on the printed Table Card.
 

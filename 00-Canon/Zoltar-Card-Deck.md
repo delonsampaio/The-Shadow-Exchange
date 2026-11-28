@@ -85,7 +85,7 @@ purpose: "Pre-written Zoltar fortune cards so none is written at 11 pm. One-thir
 ## The Waking (S78–80; the last cards)
 1. *IT DOES NOT MATTER WHY YOU STARTED. IT MATTERS WHAT YOU DO WITH THE KEY.*
 2. *THE BOARD TICKS. BEGIN.*
-3. *(Final card of the campaign — blank.)* *Set it down face up. Fire `music-sting-fortune-card` only; no voice line. The table fills it in.*
+3. *(Final card of the campaign — blank.)* *Set it down face up. No sound and no voice line. The table fills it in.*
 
 ## Reserve (Season 2–3 seeds, true-leaning)
 1. *WHEN THE WATER RISES, THE DRY THINGS GET LOUD.*

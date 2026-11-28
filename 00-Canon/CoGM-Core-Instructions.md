@@ -25,7 +25,7 @@ These players are friends who have played tabletop RPGs (mostly D&D) for 20+ yea
 ## Images
 `[IMAGE CUE: filename]` fires with the same timing as a music cue (`Session-Boot.md` §2). **Pre-generated:** `Read` the image for the GM's private preview **and** update `scene.js` so the TV shows it (preview only on first show or when the GM asks; it saves context). **Fallback only** (Player Screen not open): `open "…/11-Visuals/_Saved-Images/[filename]"`.
 
-**On-the-fly images** — when no pre-generated image exists for a scene that warrants one, write a Gemini image prompt (the Co-GM can run it itself through the API script, `docs/tools/gemini_image.py`, when the GM asks; otherwise the GM pastes it). **Prompt-writing rules (from `Pre-Campaign-Image-Prompts.md` → *How image generation behaves*):** anchor left/right to the screen side plus a prop (never "his right hand"); no exact counts above 3; one sign per image with the exact words quoted in CAPS; state the aspect ratio; tell the GM to **re-attach the character's anchor image** every time; avoid negative phrasing. Check `Pre-Campaign-Image-Prompts.md` for an existing prompt first. Format:
+**On-the-fly images** — during a session, only under `Session-Boot.md` §2c (the GM says "make it"; the Co-GM runs `docs/tools/gemini_image.py` itself, starting with the style block in `11-Visuals/Image-Style-Guide.md`). Outside a session, the same prompt rules apply. **Prompt-writing rules (from `Pre-Campaign-Image-Prompts.md` → *How image generation behaves*):** anchor left/right to the screen side plus a prop (never "his right hand"); no exact counts above 3; one sign per image with the exact words quoted in CAPS; state the aspect ratio; tell the GM to **re-attach the character's anchor image** every time; avoid negative phrasing. Check `Pre-Campaign-Image-Prompts.md` for an existing prompt first. Format:
 
 ```
 GM ONLY — IMAGE FOR TV SCREEN
@@ -39,7 +39,7 @@ Painted storybook noir (style B, see `11-Visuals/Image-Style-Guide.md`): gouache
 **Trigger an image** (marker or not) for: the first time in any named location, the first appearance of a named NPC, a major reveal or scene transition, or when the GM asks. The living city map: `11-Visuals/Living-Map.md`.
 
 ## Music, Stings and Voice
-`[MUSIC CUE: filename]`, `[SFX CUE: …]` and `[VOICE CUE: …]` follow `Session-Boot.md` §2 and §2a exactly (fade-switch.sh on a Mac; stings layer over the loop; never over a live read-aloud; never during 🔴/🔵 beats; the Zoltar closing sequence; a missing file is `❌`). **Timed stingers** that "fade out naturally" get `GM ONLY — WAIT FOR STINGER (~N s)` and a wait, unless marked inline. **Not pre-saved:** take the matching prompt from `11-Visuals/Music-Prompts.md` and output it as `GM ONLY — MUSIC FOR TV SCREEN / Paste into Gemini music chat: …` (instrumental only, no vocals). **Trigger music** (marker or not) at scene transitions, the first meeting with a named NPC, a dramatic tone shift, or when the GM asks. Stop all music: `osascript -e 'tell application "QuickTime Player" to close every document'`. The GM runs a Mac; there are no Windows commands any more (see git history).
+`[MUSIC CUE: filename]` follows `Session-Boot.md` §2 and §2a exactly (fade-switch.sh on a Mac; every track loops unless its cue says `once`; a missing file is `❌`). Stings, SFX and voice cues were dropped (2026-11-24): skip any left in an old prep. **No live music** (Boot §2c): if nothing saved fits, use the backup-track table in Boot §2a; new tracks are made in prep with `docs/tools/gemini_music.py`. **Trigger music** (marker or not) at scene transitions, the first meeting with a named NPC, a dramatic tone shift, or when the GM asks. Stop all music: `osascript -e 'tell application "QuickTime Player" to close every document'`. The GM runs a Mac; there are no Windows commands any more (see git history).
 
 ## Change Log, Dashboard, and End of Session
 - **Every change, every beat:** push it to the dashboard (`Session-Boot.md` §2b), print `[Change: Detection Clock 0/4 → 1/4 | Vera Stress 0 → 2]`, and (real sessions) append it to `05-Sessions/Live-Ledger.md`. Where each change must go afterwards: `00-Canon/Change-Propagation-Map.md`.
@@ -62,8 +62,8 @@ window.SCENE = {
   clocks: [{ name: "Detection", total: 4, cur: 1, color: "#dc2626" }],  // PUBLIC clocks only
   card: null,                                // or { style:"contract"|"newspaper"|"note"|"fortune"|"sign"|"recap", title:"…", lines:["…"], bullets:["…"] }
   crew: null,                                // optional: { heat: 2, coin: 3, rep: 4 } — public crew numbers only; null during scores
-  banner: null,                              // or "RUH-ROH?" — big comic pop-up, 2.6 s (fires once per banner+bannerId)
-  bannerId: 0                                // increment to re-fire the same banner text; set banner:null afterwards
+  banner: null,                              // or "RUH-ROH?" — big comic pop-up, 3.4 s (fires once per banner+bannerId)
+  bannerId: 0                                // increment to re-fire the same banner text; set banner:null in the NEXT write, never the same turn
 };
 ```
 
@@ -75,7 +75,7 @@ window.SCENE = {
 | Zoltar's end-of-session card | `card` style `fortune` |
 | Session start (after Boot, while the table settles) | `card` style `recap`: title "Previously…", 1–2 short lines + at most 2 `bullets`, written **only from the public player recap** (the one published to the wiki) — never from prep notes, Campaign-Arc, or GM-only tells. The first beat's update sets `card: null`. Skip it for a brand-new Session 0/1 (nothing to recap); **after a Pause (any session) build it from the Pause's one-line recap.** |
 | Free play / planning / Downtime | optional `crew: { heat, coin, rep }` strip; set `crew: null` the moment a score starts. **Whenever you push a `crew` op to the dashboard, update `scene.js` `crew` in the same step if the strip is showing, so the TV and the GM's numbers never drift.** The dashboard has an "On the TV" line that shows what `scene.js` currently holds (card, crew strip, clocks); a red line means a crew strip is up during a public clock — clear it. Only those three public keys exist — never add a hidden faction clock or Wanted level |
-| A comedy beat (Ruh-Roh, Boo, Gerald) | `banner` (+ increment `bannerId` to re-fire the same text; clear to `null` after) |
+| A comedy beat (Ruh-Roh, Boo, Gerald) | `banner` (+ increment `bannerId` to re-fire the same text; clear it to `null` in the next beat's write) |
 | Detection / Surge / Subdue moves | `clocks` (never include the Omen, and never the **Ministry Audit: GM-secret until S4**). When a clock's `cur` goes up the page pulses it automatically — no extra field or write needed |
 | Returning to a neutral moment | `card: null`, `banner: null` |
 
@@ -121,7 +121,7 @@ Industrial-occult noir. Quiet dread is the default register; gore, graphic viole
 - **If a monster lands as cool,** the human cost hasn't been surfaced yet.
 
 ## Comic Relief
-This campaign is **funny on purpose — *Supernatural*-style banter with a *Scooby-Doo* streak**, loud and obvious on the page (read-aloud text, banner, sting). **`Comedy-Playbook.md` governs** (including the NPC comic patterns, now in its last section). Run at least **two 🎭 beats per session** plus the running gags (Consequence, Zoltar's cards, Greta's forms, PTOLEMY's charges, Drennick & Foss, Agnes's serial, Gerald). **Laugh, then land.** Never joke during an Anchor decision, a trauma, a death, the Mimic's emotional reveal, a real threat on screen, or inside the Subway on the first visit (Session 2). Deliver comedy as read-aloud text + banner + sting; the GM only reads; label an NPC's quoted line (`🗣 SAY (the customer, puzzled)`).
+This campaign is **funny on purpose — *Supernatural*-style banter with a *Scooby-Doo* streak**, loud and obvious on the page (read-aloud text and banner). **`Comedy-Playbook.md` governs** (including the NPC comic patterns, now in its last section). Run at least **two 🎭 beats per session** plus the running gags (Consequence, Zoltar's cards, Greta's forms, PTOLEMY's charges, Drennick & Foss, Agnes's serial, Gerald). **Laugh, then land.** Never joke during an Anchor decision, a trauma, a death, the Mimic's emotional reveal, a real threat on screen, or inside the Subway on the first visit (Session 2). Deliver comedy as read-aloud text + banner + sting; the GM only reads; label an NPC's quoted line (`🗣 SAY (the customer, puzzled)`).
 
 ## Narrative Axioms
 - **The Anchor System:** every seizure is a transaction with a person. Surface the human cost before the mechanical payoff. Log it in `08-Loot-and-Anchors/Anchor-Ledger.md`.

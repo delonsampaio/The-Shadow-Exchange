@@ -5,6 +5,7 @@
 # Every other track is a scene song: it LOOPS until the next fade-switch (replacing the previous track).
 
 NEW_TRACK="$1"
+[ -f "$NEW_TRACK" ] || { echo "Missing track: $NEW_TRACK (the current music keeps playing)" >&2; exit 1; }
 MODE="${2:-auto}"   # auto | loop | once | overlay   (auto: stings overlay; every other track loops)
 
 # --- OVERLAY: any file with "sting" in its name (SFX, spoken lines, comic stings) is laid OVER the

@@ -114,7 +114,7 @@ Each PC gets **two free downtime activities** (extras cost 1 Coin or 1 Rep). Cho
 - **Indulge Vice** — roll your *lowest* attribute; clear Stress equal to your highest die. Overindulge = trouble. *(This is one of your two.)*
 - **Acquire Asset** · **Long-Term Project** · **Reduce Heat** · **Recover** · **Train**
 
-Plus: roll for **Entanglements** if Heat is high enough.
+Plus: an **Entanglement** is rolled after every score (your Heat decides how bad it can get).
 
 This is where character growth happens. *Don't skip downtime.*
 

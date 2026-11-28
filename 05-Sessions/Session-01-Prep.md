@@ -22,15 +22,15 @@ mechanical_focus: "TEACH (four lessons): gear = Load + Flashback; Devil's Bargai
 | Beat | What | Trigger | 🎵 Music | 🖼 Image | 🎭 Comedy | Teaches |
 |---|---|---|---|---|---|---|
 | 0 | Cold Open | session start | `music-bookshop-loop` *(inline, first)* | `location-curios-exterior` *(caption "Curios & Chronicles"; up during the cold open)* | — | — |
-| 1 | The Envelope | after "go" | `music-s01-envelope-drops` | `location-curios-exterior` → `item-s01-gerald-photo` ✅ + the `contract` card over it *(both at the second read-aloud)* | Consequence on the envelope; "Payout: minimal" | — |
+| 1 | The Envelope | after "go" | `music-s01-envelope-drops` *(**once**: a 45-s stinger)* → `music-bookshop-loop` *(back with the Consequence beat)* | `location-curios-exterior` → `item-s01-gerald-photo` ✅ + the `contract` card over it *(both at the second read-aloud)* | Consequence on the envelope; "Payout: minimal" | — |
 | 2 | Plan & Gear | "go" → suite | `music-containment-suite-loop` | `location-containment-suite` | Cover Story Roulette | **Load + Flashback**; Engagement roll *(simple)* |
-| 3 | Approach | "go" | `music-vocal-fairground` *(on "go", with the map: it carries the drive and the walk; vocal, read over it)* | `map-city-s01` ✅ *(living map; stays through the first Fairground paragraph)* | — | — |
-| 3b | Fairground walk | "go" | *(continues: `music-vocal-fairground`; pause a little after the marquee paragraph to let the lyrics be heard)* | `location-fairground-theater` ✅ *(exterior, on the second paragraph: the marquee; stays through the "go on arrival" pause)* | — | — |
+| 3 | Approach | "go" | `music-vocal-fairground` *(on "go", with the map, **once**: it carries the drive and the walk, ends on its applause, then the empty street is silent until the theater; vocal, read over it)* | `map-city-s01` ✅ *(living map; stays through the first Fairground paragraph)* | — | — |
+| 3b | Fairground walk | "go" | *(continues: `music-vocal-fairground`, or silence once it has ended; pause a little after the marquee paragraph to let the lyrics be heard)* | `location-fairground-theater` ✅ *(exterior, on the second paragraph: the marquee; stays through the "go on arrival" pause)* | — | — |
 | 4a | Theater lobby | "go" | `music-theater-loop` | `location-theater-lobby` ✅ *(on "go", with the lobby read-aloud)* → `npc-bernard-janitor` ✅ *(optional, when he rounds the corner)* | Bernard the janitor | Position & Effect *(reinforce)* |
 | 4a-ii | The dark auditorium | inline | *(continues: `music-theater-loop`)* | `location-theater-auditorium` ✅ *(on the TV as the read-aloud begins)* | — | Position |
 | 4b | Gerald in the basement | — | *(continues: `music-theater-loop`; no sting)* | caption "The basement stairs" for the build-up, then `npc-gerald-dog` ✅ with the flip | 🟢 GERALD | **Devil's Bargain + the Detection clock** |
 | 5 | Merton's locker 🔴 | "go" | `music-s01-mertons-locker` | `location-merton-locker` ✅ *(on "go"; clears the Gerald image)* → `npc-merton-corridor` ✅ *(when Merton steps into the corridor behind them; **only if nobody has touched the collar**, otherwise `image: null`, caption "The corridor")* | 🔴 none | Study; Anchor weight |
-| 6 | True form & The Surge | "go" | `music-s01-true-form-reveal` → `music-s01-merton-fight` → `music-aftermath` *(when the Surge is over, before the aftermath gags)* | `npc-merton-reveal` ✅ *(the reveal, on "go", if a PC holds the collar: his hands open and empty)* or `npc-merton-reveal-collar` ✅ *(if nobody took it or it was handed back: the collar in his hands)* → `npc-merton-surge` ✅ *(with the collar flare: fully changed and loose; the Surge clock appears)*; `npc-merton-true-form` ✅ *(crouched and chained in the pump room, collar on, the same half-man creature further into the change)* only once he is chained at the ring or the Surge is held **and no PC is holding the collar** (otherwise caption "Merton", no image) | 🔴/🔵 during the Surge; the Lever & stage-prop gags only after it resolves (aftermath) | **Resistance** *(reinforce)*, **Desperate = XP**; Harm *(just in time)* |
+| 6 | True form & The Surge | "go" | `music-s01-true-form-reveal` → `music-s01-merton-fight` → `music-aftermath` *(when the Surge is over, before the aftermath gags)* | `npc-merton-reveal` ✅ *(the reveal, on "go", if a PC holds the collar: his hands open and empty)* or `npc-merton-reveal-collar` ✅ *(if nobody took it or it was handed back: the collar in his hands)* → `npc-merton-surge` ✅ *(with the collar flare: fully changed and loose; the Surge clock appears)*; `npc-merton-true-form` ✅ *(crouched and chained in the pump room, collar on, the same half-man creature further into the change)* only once he is chained at the pump-room ring (the picture shows the ring and the chain) **and no PC is holding the collar** (otherwise caption "Merton", no image) | 🔴/🔵 during the Surge; the Lever & stage-prop gags only after it resolves (aftermath) | **Resistance** *(reinforce)*, **Desperate = XP**; Harm *(just in time)* |
 | 7 | The Choice 🔴 | "go" | `music-s01-the-choice` | *(caption "The collar", no picture: `item-leather-collar` shows the shop's Post-Op table, so it is for Downtime only)* | 🔴 none | **Anchor Ledger** |
 | 8 | Thorne arrives | "go" | `music-s01-elias-thorne` | `npc-elias-thorne` *(caption "The stage door" until he gives his name, then "Elias Thorne")* | — | *(Tells 1 & 2; the ring, Tell 6, is worn, never pointed out)* |
 | 9 | Outside — Mara | inline | *(deliberate silence — stop the music; it cuts at once)* | *(TV: title card, caption "The alley"; clears Thorne)* | — | *(plant)* |
@@ -97,14 +97,16 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 >
 > The bell above the door chimes. A courier in a grey **Ministry** uniform drops a damp manila envelope on the counter without a word and walks back out into the rain."
 
-**[MUSIC CUE: music-s01-envelope-drops.mp3]** *(fire on "go")*
+**[MUSIC CUE: music-s01-envelope-drops.mp3]** *(fire on "go", **once**: a 45-second stinger that must not loop)*
+**[IMAGE CUE: item-s01-gerald-photo.png]** ✅ *(the grainy evidence print, caption "Evidence"; on the same "go", with the contract card over it, before the second read-aloud)*
+🖼 **[PLAYER SCREEN: card style `contract`, title "MINISTRY — PEST CONTROL AUTHORIZED", lines: "BIOLOGICAL ANOMALY — RETRIEVAL REQUIRED" · "SUBJECT: ONE (1) BULLDOG, \"GERALD\", HANDS PRESENT" · "DO NOT DISCUSS WITH MEDIA" · "DO NOT ENGAGE CIVILIANS" · "PAYOUT: MINIMAL"]** *(fire it with the photograph as the second read-aloud begins; clear the card when the table moves on to the plan, and leave the photograph up while they study it)*
 
 > 🔊 **READ ALOUD (continued):**
 >
 > "Inside the envelope: a grainy photograph of a local politician's dog — a bulldog sitting very upright, looking directly at the camera — except the dog has two human hands where its front paws should be. One of them is waving. Attached is a wanted poster. **PEST CONTROL AUTHORIZED.** Retrieval of biological anomaly required. Do not discuss with media. Do not engage civilians. Payout: minimal."
 
-**[IMAGE CUE: item-s01-gerald-photo.png]** ✅ *(the grainy evidence print, caption "Evidence"; fire it as the second read-aloud begins, with the contract card over it)*
-🖼 **[PLAYER SCREEN: card style `contract`, title "MINISTRY — PEST CONTROL AUTHORIZED", lines: "BIOLOGICAL ANOMALY — RETRIEVAL REQUIRED" · "SUBJECT: ONE (1) BULLDOG, \"GERALD\", HANDS PRESENT" · "DO NOT DISCUSS WITH MEDIA" · "DO NOT ENGAGE CIVILIANS" · "PAYOUT: MINIMAL"]** *(fire it with the photograph as the second read-aloud begins; clear the card when the table moves on to the plan, and leave the photograph up while they study it)*
+
+**[MUSIC CUE: music-bookshop-loop.mp3]** *(inline: fire it as this beat begins; the stinger has ended)*
 
 > 🎭 **COMEDY BEAT — Consequence & "Minimal" (🟡):**
 >
@@ -126,6 +128,8 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 > 🔒 **GM ONLY — results for the stall-help options** *(information gathering, Controlled / Standard; a good result is a **detail that hits the building where it is weakest: +1 die** on the engagement roll)*:
 > - **Study the photograph** (Study): **6:** 🔊 *"It was taken in a basement where someone lives: a stool, a hot plate, the edge of a cot, and a small window glowing cyan. And on the dog's waving wrist, a pale band, as if from a watch."* · **4–5:** 🔊 *"A basement, a hot plate, a window glowing cyan. Someone lives down there."* · **1–3:** 🔊 *"It is a very blurry dog. With hands."*
 > - **Scope the night shift** (Survey or Consort): **6:** 🔊 *"Two on nights: a janitor who mops at eleven, and a night watchman who walks down to the basement at midnight, every night, and nobody sees him come back up."* · **4–5:** 🔊 *"A janitor and a watchman. The watchman keeps to the basement."* · **1–3:** the janitor (Bernard) notices you watching; he will remember your face at the theater.
+> - **Check the Hunter's Journal or the corkboard** (Study): **6:** 🔊 *"The firm's notes agree on one thing: when an animal changes, the cause is usually something near it, not the animal. Look at what's near the dog."* · **4–5:** 🔊 *"Nothing about dogs with hands. Plenty about things that weren't what they seemed."* · **1–3:** 🔊 *"Three pages on a haunted accordion. Not helpful."*
+> - **Ask the Scanner Station** (Survey or Tinker): **6:** 🔊 *"The ticket came from a councilman's office, filed as a noise complaint and marked low priority: nobody expects you to be thorough."* · **4–5:** 🔊 *"A councilman's office filed it. That's all the traffic says."* · **1–3:** 🔊 *"Rain static. The theater is too far for the scanners."*
 > - **Scout the stage door** (Prowl or Survey): **6:** 🔊 *"The stage-door lock is older than the building's insurance, and nobody has oiled it in years."* · **4–5:** 🔊 *"An old lock. And a van with a dish on its roof, parked at the end of the alley, engine off."* · **1–3:** the van's dish turns your way (the Apex van is watching: the alley plan's complication starts now).
 
 ---
@@ -156,26 +160,27 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 
 ### Engagement Roll Setup
 
-🗣 **SAY** *(set it up)*: *"I won't make you plan every detail. You pick a plan and one detail, and I set how exposed you are when we cut to the action. You have three ways in: go in the front door as professional cleanup; break in through the alley after hours; or scope out who works the night shift first."*
+🗣 **SAY** *(set it up)*: *"I won't make you plan every detail. You pick a plan and one detail, and a roll decides how exposed you are when we cut to the action. You have three ways in: go in the front door as professional cleanup; pick the alley stage door after hours; or climb the fire escape to a high window."*
 ❓ **ASK THE TABLE:** *"Which plan — and what's the one detail?"* ⏸ **REACTION STOP — next part depends on:** their plan and detail.
 
 > 🔒 **GM ONLY — IF THEY STALL (first heist: offer, don't wait):** at about 2 minutes of silence 🗣 **SAY** *"Here are the usual ways in. Steal one, or give me your own."* Then offer one detail per plan, one line each:
 > - **Front door, professional cleanup:** *"carry a clipboard and a mop bucket so nobody looks twice"* · *"send the friendly face to do the talking"* · *"arrive at shift change, when the staff are tired"*.
 > - **Alley after hours:** *"pick the stage-door lock while the 11 pm bus drowns the noise"* · *"park the van across the alley mouth for cover"* · *"go in with the cold kit under raincoats, no hardware showing"*.
-> - **Scope out the night shift:** *"watch the staff door from across the street for an hour"* · *"buy popcorn at the stand and ask the usher a casual question"* · *"check the fire escape and that cyan basement window"*.
+> - **Fire escape, high window:** *"drop the ladder slowly so it doesn't clang"* · *"go up in the rain, when nobody looks up"* · *"slip the window latch with a palette knife from the shop"*.
 > **Dice help:** a plan that uses a PC's Friend, or a detail that hits the building where it is weakest, is **+1 die**; a plan with too many moving parts is **−1**. **Still stuck after the offer?** 🗣 **SAY** *"I'll pick for you: front door, professional cleanup. Your cover story is already invented."* (Risky / Standard.)
 > **Flashback examples if nobody volunteers:** *"I already scouted the floor plan at the library"* (1 Stress) · *"I brought a flare in my coat"* (0 Stress) · *"I asked my friend for something to keep a dog calm"* (1–2 Stress, uses a Friend).
 >
 > 🔒 **GM ONLY — fallback Position / Effect if you skip the roll, and the complication for each plan:**
 > 1. **Front door, professional cleanup:** Risky / Standard. Complication: the janitor comes down for coffee at 11 pm. Always.
 > 2. **Alley break-in after hours:** Controlled / Standard (Prowl); Risky / Standard otherwise. Complication: the Apex van is watching.
-> 3. **Scope out the night shift:** Risky / Limited. Complication: the night janitor (Bernard) mistakes a PC for someone from the photograph and goes very still.
+> 3. **Fire escape, high window:** Risky / Standard (Prowl or Finesse). Complication: the window opens onto the top of the lobby stairs, right where Bernard is mopping, and he mistakes a PC for someone from the photograph and goes very still.
 
 🗣 **SAY:** *"I'll tell you how many dice. Roll them, and tell me the highest."*
 ❓ **ASK A PLAYER:** *"Roll [N] dice. What's the highest?"* ⏸ **REACTION STOP — next part depends on:** the result. Say the starting Position out loud and cut to the approach.
 > → **GM MOVE: first Flashback offer** *(it was explained with Load; don't re-teach it, just offer and give the cost)*: after the roll, 🗣 **SAY** *"Remember Flashbacks: 0 Stress if it's simple, 1 if it's complicated, 2 if it's elaborate."* ❓ **ASK THE TABLE:** *"Did anyone do something clever between sessions that helps tonight?"* ⏸ **REACTION STOP — next part depends on:** whether anyone flashes back. If so, name the cost and the benefit (e.g. a floor plan = 1 Stress, you know where the pump-room door is). *(Second offer: the theater lobby, Beat 4.)*
 
 > 🔒 **GM ONLY — the engagement roll (card 15; do not explain the math unless asked):** start with **1 die**; **+1** for each major advantage (a bold plan, a detail that hits the target where it is weakest, a friend who helps); **−1** for each major disadvantage (an overly complex plan, a target strongest against that approach, an enemy interfering). At 0 dice, roll two and take the lowest. **Highest die:** 6 = Controlled · 4–5 = Risky · 1–3 = Desperate; a critical carries them past the first obstacle. The GM never rolls — a player does.
+> 🔒 **GM ONLY — the first obstacle uses the engagement position** *(SRD: the roll sets the position for the opening action; later beats set their own)*: **Front door:** the first obstacle is Bernard in the lobby (talking past him is Sway or Consort at that position). **Alley stage door:** the first obstacle is the old stage-door lock (Tinker or Finesse at that position); they come in backstage, so skip the lobby read-aloud and picture, go to the auditorium, and Bernard comes round with his mop there instead. **Fire escape:** the first obstacle is the window latch (Finesse or Prowl at that position); they come in at the top of the lobby stairs, by the night lamp, and meet Bernard there. **Critical:** skip the first obstacle and Bernard. On a Desperate start, the plan's complication lands at the first obstacle.
 
 ---
 
@@ -183,7 +188,7 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 
 > ⏸ **PAUSE — Say "go" when the crew sets out.**
 
-**[MUSIC CUE: music-vocal-fairground.mp3]** *(on "go", with the map; vocal: read over it; it runs through the drive and the walk. `music-approach` is no longer cued here)*
+**[MUSIC CUE: music-vocal-fairground.mp3]** *(on "go", with the map, **once** (`fade-switch.sh … once`): it ends on its applause and the empty street stays silent until the theater; vocal: read over it; it runs through the drive and the walk. `music-approach` is no longer cued here)*
 **[IMAGE CUE: map-city-s01.png]** ✅ *(living map. Fire with the music, caption "Old City → The Fairground District"; it stays up through the first Fairground paragraph; the theater exterior replaces it on the marquee line. See `11-Visuals/Living-Map.md`)*
 
 > 🔊 **READ ALOUD:**
@@ -226,7 +231,7 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 >
 > ❓ **ASK THE TABLE:** *"Who talks, and what do you say to him? Show him the badge if you like."*
 > ⏸ **REACTION STOP — next part depends on:** who speaks, the cover story they give, and whether anything odd is visible (a Resonance glow on a hand, a glimpse of Gerald). *Never narrate them showing the badge or speaking: the table does that.*
-> → **Then read the reaction** *(after their answer)*: 🔊 **READ ALOUD** *"Bernard looks at whoever spoke, and at any badge they showed, then at the kit. Then he says: 'Okay.'"* 🗣 **SAY** *(Bernard, mild, a follow-up on their cover story)*: *"Quick question. Is this about the noise? Because it's mostly the pipes."* *(Fit the question to the cover story they invented.)* 🔒 *If they ask why anyone still works here:* 🗣 **SAY** *(Bernard)*: *"They keep paying us till the lawyers finish. Eleven years now."* ❓ **ASK THE TABLE:** *"What do you do?"* ⏸ **REACTION STOP.**
+> → **Then read the reaction** *(after their answer)*: 🔊 **READ ALOUD** *"Bernard looks at whoever spoke, and at any badge they showed, then at the kit. Then he says: 'Okay.'"* 🗣 **SAY** *(Bernard, mild, a follow-up on their cover story)*: *"Quick question. Is this about the noise? Because it's mostly the pipes."* *(Fit the question to the cover story they invented.)* ❓ **ASK THE TABLE:** *"What do you do?"* ⏸ **REACTION STOP.** *(If they ask why anyone still works here: 🗣 **SAY** (Bernard): "They keep paying us till the lawyers finish. Eleven years now.")*
 > → **If nothing odd is visible:** he nods, goes on mopping, and later he is a free alibi if they handled him well.
 > → **If anything odd is visible:** 🔊 **READ ALOUD:** *"Bernard lets out a very small scream and runs into the supply closet. From inside, muffled: 'I'M FINE. I'M NOT HERE.' A mop falls out. Ten seconds later he comes out with a full bucket and says, with great dignity: 'I will be on Level Two.'"*
 >
@@ -240,7 +245,7 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 >
 > "The auditorium is the kind of dark that makes you turn your head trying to triangulate sound. Velvet seats breathe out decades of dust. Somewhere above the rigging, a pipe ticks as it cools. The stage is bare except for a ghost light — a single bare bulb on a stand — and it makes everything past ten feet a rumor.
 >
-> Stage left, a door painted the same black as the wall is propped open with a brick. Warm air comes up the stairwell, carrying wet dog, cold coffee, and under both, old leather. Someone goes down there every night. The someone has not come back up yet."
+> On the left side of the stage as you face it, a door painted the same black as the wall is propped open with a brick. Warm air comes up the stairwell, carrying wet dog, cold coffee, and under both, old leather. Someone goes down there every night. The someone has not come back up yet."
 
 ### Gerald — the Ruh-Roh
 *No music cue — the scene music keeps playing through the Ruh-Roh. (GM decision 2026-11-17: the sting clashed with the loop; the read-aloud carries the joke.)*
@@ -269,6 +274,7 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 > 🔊 **READ ALOUD:** "Beyond Gerald's stool, the basement corridor runs on: a cot, a hot plate, and a row of dented staff lockers. One padlock hangs open. At the far end, three steps lead down to a humming pump room with a heavy iron ring bolted into the wall."
 > ❓ **ASK THE TABLE:** *"What do you do?"* ⏸ **REACTION STOP.**
 >
+> 🔒 **GM ONLY — if they try to leave with Gerald before the corridor:** 🔊 *"Gerald sits down hard, takes the nearest sleeve in both hands, and pulls toward the lockers."* If they carry him out anyway, Merton steps into the corridor behind them: go to Beat 5, "Merton appears".
 > 🔒 **GM ONLY — Mechanics:** Study **or Hunt** (Insight; follow the smell) on Gerald → a small Resonance *leak* in the air, coming from deeper in the basement, warm and leathery — the first clue the problem is the **collar**, not the dog.
 
 **When a PC Studies, Hunts or tries to calm Gerald (the first Devil's Bargain and the first clock; two lessons):**
@@ -326,7 +332,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 
 > ⏸ **PAUSE — "go" for the reveal.**
 
-**[IMAGE CUE: npc-merton-reveal.png]** ✅ *(on "go" with the read-aloud **if a PC holds the collar**: Merton taller, uniform split, ears flat, teeth showing, both hands held out open and empty, a hand-shaped dent in the locker behind him.)* **[IMAGE CUE: npc-merton-reveal-collar.png]** ✅ *(the same moment **if nobody took the collar or a PC handed it back**: the collar held out in both hands.)* *( **For the chained moment:** `npc-merton-true-form.png` (the same creature crouched and chained, collar on), only once he is chained at the pump-room ring or the Surge is held **and no PC is holding the collar**; otherwise caption "Merton", no image.)*
+**[IMAGE CUE: npc-merton-reveal.png]** ✅ *(on "go" with the read-aloud **if a PC holds the collar**: Merton taller, uniform split, ears flat, teeth showing, both hands held out open and empty, a hand-shaped dent in the locker behind him.)* **[IMAGE CUE: npc-merton-reveal-collar.png]** ✅ *(the same moment **if nobody took the collar or a PC handed it back**: the collar held out to them.)* *( **For the chained moment:** `npc-merton-true-form.png` (the same creature crouched and chained, collar on), only once he is chained at the pump-room ring (the picture shows the ring and the chain) **and no PC is holding the collar**; otherwise caption "Merton", no image.)*
 **[MUSIC CUE: music-s01-true-form-reveal.mp3]** *(on "go" — runs under the read-aloud)*
 
 > 🔊 **READ ALOUD:**
@@ -335,7 +341,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 >
 > 'You came for the collar,' he says. It is not a question."
 
-→ **If nobody took the collar** *(he took it down himself, or a PC handed it back)*: 🔊 **READ ALOUD:** "He holds the collar out in both hands, as if to give it to you." *(The Surge still starts early: the collar is cracked, not whole, so being near it is no longer enough.)*
+→ **If nobody took the collar** *(he took it down himself, or a PC handed it back)*: 🔊 **READ ALOUD:** "He holds the collar out to you, as if to give it back." *(The Surge still starts early: the collar is cracked, not whole, so being near it is no longer enough.)*
 > 🗣 **SAY** *(Merton — quiet, pleading)*: *"Please."* 🗣 **SAY** *(Merton — quieter)*: *"I have a few minutes. I would like to spend them **not** doing this."*
 > ❓ **ASK THE TABLE:** *"What do you do?"* ⏸ **REACTION STOP — 🔴 no jokes.** The table decides.
 
@@ -355,7 +361,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 > - **Soothe** (Attune / Command / Consort; **Risky / Standard**) — use the photograph, the collar, Gerald, his name. **6:** removes 1 segment (Great effect: 2) · **4–5:** removes 1, but he flinches into you: Level 1 harm (resist with Prowess) · **1–3:** Surge +1 and he shoves you away: Level 2 harm.
 > - **Restrain** (Skirmish / Wreck; **Desperate / Standard**, or Risky with the chain at the pump-room ring) — the chain, the ring, the stage rigging. **6:** Merton is held · **4–5:** held, but the restrainer takes Level 2 harm · **1–3:** he throws you: Level 2 harm and Surge +1. *(Desperate = XP.)*
 > - **Run the Surge out** (Prowl / Survey; **Risky / Standard**) — lead it around the theater until midnight passes. **6:** the Surge does not tick this round; after **three** such successes midnight passes and he slumps, held · **4–5:** it does not tick, but the noise does: Detection +1 · **1–3:** he corners you: Level 2 harm and Surge +1. *(If they coordinate it, that is a Group Action: see the bridge below; it is taught in Session 2.)*
-> - **Mend now** (Tinker or Attune, Desperate; needs the silver rune-thread from the Load or a Flashback): a success **empties the Surge clock** and Merton walks.
+> - **Mend now** (Tinker or Attune, **Desperate / Standard**; needs the collar in hand or Merton held, and the silver rune-thread from the Load or a Flashback): **6:** the mend takes, the Surge clock **empties** and Merton walks · **4–5:** it takes and the clock empties, but he catches you as it does: Level 2 harm · **1–3:** the thread slips: Surge +1 and Level 2 harm.
 > - **Take the Gland.** Only possible while Merton is down. **It kills him.** (The Ministry calls this "retrieval.") Never forced; always on the table.
 > - **Return the collar** — see "The Fourth Option" below.
 >
@@ -363,15 +369,16 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 > - **Merton's Subdue clock (6 segments)** tracks how hurt he is. Each successful attack ticks it. **Position Desperate**; **Effect Limited** while the collar is intact (it armours him: his Holy Weakness). A hit ticks the clock by effect: Limited 1, Standard 2, Great 3.
 > - **His blows:** **Level 2 harm** on a hit; **Level 3** if the Surge clock has filled. He fights to *stop*, not to kill: he apologises as he does it. (Resistance always offered; Desperate = XP applies.)
 > - **Ending it fast (Holy Weakness):** severing the collar (a Critical on Study reveals it; or a PC with the collar in hand cuts it) removes his armour and **ends the fight**: he collapses and is *gone within 1d6 hours* unless the crew acts. He is down and alive, so the full Choice menu below still applies (mend and return, the Ministry, the Gland).
-> - **When the Subdue clock fills he is down and alive.** **A kill** happens only if a PC declares a killing blow once he is down, or takes the Gland: **+2 Heat** (killing draws attention), the Gland is theirs (it kills him), **Twice-Born standing −1** (they hear), the photograph is evidence. Gerald hides with his hands over his eyes. The Ministry pays the 4 Coin; the crew keeps the collar if they want it. **The +2 for a death applies once** (see the single Heat line in Downtime).
+> - **When the Subdue clock fills he is down and alive.** **A kill** happens only if a PC declares a killing blow once he is down, or takes the Gland: **+2 Heat** (killing draws attention; none with **Death Veil**), the Gland is theirs (it kills him), **Twice-Born standing −1** (they hear), the photograph is evidence. Gerald hides with his hands over his eyes. The Ministry pays the 4 Coin; the crew keeps the collar if they want it. **The +2 for a death applies once** (see the single Heat line in Downtime).
 > - **Offer the other doors once, in the fiction, not as a lecture:** *"He's stopped swinging. He's looking at the photograph."* Then let the table decide. A PC at **Level 4 harm** is out; fatal harm only if the table accepts it (the Co-GM offers Resistance and a Flashback first).
 
 **[MUSIC CUE: music-s01-merton-fight.mp3]** *(on "go": fire at the "collar flares" read-aloud below, when the Surge starts early; not before)*
 **[IMAGE CUE: npc-merton-surge.png]** ✅ *(with the "collar flares" read-aloud: Merton fully changed and loose in the dark theatre, crouched in the aisle before the stage, torn uniform, human hands trembling, no collar and no chain, so it works in every branch; the upper-right is dark for the clocks. It stays up through the Surge until the table holds, soothes or downs him.)*
+> 🔒 **GM ONLY — if they act during his "few minutes"** (walk him to the ring, start a mend): let that one action happen first, one roll, Risky / Standard. **6:** he reaches the ring and the chain before the collar flares; he is held (skip "bolts" below; the Surge clock still appears, and Soothe or Run it out drains it). **4–5 or 1–3:** the collar flares mid-attempt: read the line below.
 > 🔊 **READ ALOUD** *(when the Surge starts early)*: "Gerald, who has followed the three of you down the corridor, covers his eyes with both hands. The collar flares. Merton bolts up the basement stairs and out onto the dark stage."
 > 🗣 **SAY** *(the Surge clock goes on the TV; if Detection has not yet ticked tonight, use the full first-clock line from Gerald's beat instead of "a second clock")*: *"A second clock. This one is the **Surge**: when it fills, Merton loses control. He can't stop himself then, and he's strong enough to kill you. Bad rolls, loud noise and grabbing the collar fill it, and it creeps up on its own as time passes. Soothing him drains it."*
-> ❓ **ASK THE TABLE:** *"What do you do?"* *(Stall help, once: soothe him with the photograph · restrain him at the ring · run the clock out.)* ⏸ **REACTION STOP — next part depends on:** their approach (soothe, restrain, run it out, or worse).
-> 🔴 **READ ALOUD — escalation (no jokes; once each, as the Surge clock reaches it):** **at 3 of 6:** *"Merton's claws score four white lines down the cinderblock. He is still apologising, but the words are coming apart."* · **at 5 of 6:** *"The ghost light bursts. In the dark you can hear him breathing, and you can tell he is losing."*
+> ❓ **ASK THE TABLE:** *"What do you do?"* *(Stall help, once: soothe him with the photograph · drag or lure him back down to the ring · run the clock out.)* ⏸ **REACTION STOP — next part depends on:** their approach (soothe, restrain, run it out, or worse).
+> 🔴 **READ ALOUD — escalation (no jokes; once each, as the Surge clock reaches it):** **at 3 of 6:** *"Merton's claws score four white lines down the brick at the back of the stage. He is still apologising, but the words are coming apart."* · **at 5 of 6:** *"The ghost light bursts. In the dark you can hear him breathing, and you can tell he is losing."*
 > 🔊 **READ ALOUD — the pump room** *(the first time anyone goes down there or tries to chain him)*: *"Three steps down, the pumps hum. The iron ring in the wall has been bent half open, and the chain hanging from it is worn bright in the links where something has pulled, every night, for years."*
 
 > **[PLAYER SCREEN: image null, caption "The stage"]** *(set this before the gags so no comic banner sits over the chained-monster picture)*
@@ -392,7 +399,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 * **Resistance (decide FIRST, roll AFTER):** 🗣 **SAY** *"The complication lands — but you don't have to accept it. You decide **before** you roll: do you want to resist?"* ❓ **ASK:** *"Do you want to resist — yes or no?"* ⏸ → **if yes:** 🗣 **SAY** *"Then roll your attribute; the higher the die, the cheaper it is."* **Prompt this every time tonight.**
 * **Group Action — *defer unless the table does it on their own* (taught in Session 2):** if the crew coordinates (the run-it-out), everyone involved rolls; the best die counts for the team; the *leader* takes **1 Stress per teammate whose best die was 1–3**.
 * **Desperate = XP** *(Ladder card 17b; teach at the first Desperate roll, win or lose)*: 🗣 **SAY** *"Whenever you roll a **Desperate** action, you **mark 1 XP** in that action's attribute, win or lose. Daring is rewarded."* At the Close, **check that every Desperate XP was marked in the moment.**
-* **Harm** *(just in time)*: at the first harm, 🗣 **SAY** *"That's **Level [N] harm**: write it down; it lingers. Level 1 hampers you a little; Level 2 takes a die away."* **Subdue clock** *(only in a fight)*: 🗣 **SAY** *"A third clock: how hurt he is. When it fills, he's down."*
+* **Harm** *(just in time)*: at the first harm, 🗣 **SAY** *"That's **Level [N] harm**: write it down; it lingers. Level 1 hampers your effect; Level 2 takes a die away; Level 3 means you can't act without help. Resisting harm lowers it by one level."* 🔒 *(On a 1–3 that gives harm and Surge +1, each can be resisted separately. Forged in the Fire gives +1d to resist; Anointed gives +1d to resist Merton's Surge.)* **Subdue clock** *(only in a fight)*: 🗣 **SAY** *"A third clock: how hurt he is. When it fills, he's down."*
 * **Ladder rule:** max 4 new mechanics tonight — Flashback, Devil's Bargain, Heat/Entanglement/Vice, XP (Resistance was practised in Session 0). See `00-Canon/Mechanics-Teaching-Ladder.md`.
 
 ---
@@ -410,7 +417,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 > 🔒 **GM ONLY — WHICH MENU:** if Merton is **down** (including after a sever), read **Menu A**; if he is soothed or held, read **Menu B**. Gland lines only when he is down; taking the Gland kills him: say so. **The crew is hunters: if any PC asks what could be harvested or sold from a Barghest, or Studies the body, answer straight: "an adrenal gland, worth real money, and taking it kills him."** Add the **Mend** line (below) only if the crew has learned Merton's story (the locker, the photograph, his plea).
 🗣 **SAY** *(Menu A: Merton is down; one option per line)*: *"**Hand everything to the Ministry**: the collar, the Gland (taking it kills Merton), and his file. Four Coin. The collar is destroyed and the photograph disappears into evidence. **Quietly keep the Gland off the books**: this is your Double Bookkeeping trick; roll Sway to fudge the paperwork you will file later. If it works, you keep it clean; if it goes badly, the Ministry notices. **Take the collar and the Gland and file nothing**: you keep both, and the Ministry notices within two days."*
 🗣 **SAY** *(Menu B: Merton is not down; one option per line)*: *"**Hand the collar and Merton's file to the Ministry**: four Coin. The collar is destroyed and Merton is gone within a few hours. **Quietly keep the collar off the books**: your Double Bookkeeping trick; roll Sway. **Take the collar and file nothing**: the Ministry notices within two days."*
-🗣 **SAY** *(the Mend line; the crack glows on the TV, so no Study roll is needed)*: *"**Mend the collar and give it back.** *(If it was severed:* "The strap is cut clean through; you can stitch it back together, a Desperate job."*)* There's a crack running through the old leather, glowing at the edge, right beside the brass tag. You can patch it well enough to stop tonight's leak. There's no payout, though the Ministry will file it as 'recovered, no action required'."*
+🗣 **SAY** *(the Mend line; the crack is glowing in plain sight, so no Study roll is needed)*: *"**Mend the collar and give it back.** *(If it was severed:* "The strap is cut clean through; you can stitch it back together, a Desperate job."*)* There's a crack running through the old leather, glowing at the edge, right beside the brass tag. You can patch it well enough to stop tonight's leak. There's no payout, and you'll have an empty bag to explain to the Ministry."*
 > 🔒 **GM ONLY:** if the crew keeps the Gland, it does **not** spoil yet: it keeps in the **Cold Storage Locker** (a Containment Suite fixture), which pauses Spoilage, so it does not rot; Session 4 teaches Spoilage on the first Biological carried **out** of Cold Storage (house ruling 2026-11-20; do not mention a Spoilage Clock before S4). Heat and Coin: see Step 0 and the single Heat line in Downtime.
 > 🗣 **SAY** *(only if they keep the Gland or any other item; once)*: *"A kept Biological or Relic isn't just a trophy. You can sell it, use it once on a score (bring one kept item per job), or trade it or bribe with it. The Gland, for example, is a Biological. Anchors are never sold."*
 
@@ -450,7 +457,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 > 🗣 **SAY** *(Thorne — casual, going through the paperwork; **pick the variant that matches what the crew actually has**)*:
 > - *(If Double Bookkeeping was a clean 6, use the no-Gland line: the Ministry does not know.)* **They have the Gland:** *"Standard practice is to log the gland at the shop — your setup in the basement can hold it, yes?"*
 > - **No Gland (they kept or handed over only the collar):** *"Standard practice is to log whatever you recovered at the shop — your setup in the basement can hold it, yes?"*
-> - **They mended and returned it (nothing recovered):** *"Standard practice is to log the outcome at the shop — your setup in the basement can hold the paperwork, yes?"*
+> - **They mended and returned it (nothing recovered):** *"Nothing for your setup in the basement tonight, then. Just log the close-out at the shop, yes?"*
 > 🔒 **GM ONLY:** *(Either way the Tell is the same: he knows about "the basement" nobody mentioned.)*
 > ⏸ **REACTION STOP — next part depends on:** whether anyone points out they never mentioned a basement.
 > → **If someone does:** 🗣 **SAY** *(Thorne — smooth)*: *"You have a basement. Everyone does. Where else would you keep it?"*
@@ -460,7 +467,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 
 > 🔒 **GM ONLY — the Mimic tells:** **Tell 1** — he used a PC's first name before introductions ("It's on the file" — it is **not**). **Tell 2** — he knows about "the basement" nobody mentioned. The Fourth Option reaction is the face's *own* conviction (the memory bleed). Mark **Planted** on the dashboard, or **CAUGHT** if a PC calls it out. Gerald hiding from Thorne is the Secrets #1 "dogs know" route: note it in the `gerald` gag, not as a numbered tell.
 
-> → **If they chose the Ministry for Gerald:** 🗣 **SAY** *(Thorne, easy)*: *"The Ministry will collect the dog in the morning. Leave him with the night man."*
+> → **If they chose the Ministry for Gerald:** 🗣 **SAY** *(Thorne, easy)*: *"The Ministry will collect the dog in the morning. Leave him in the stage-door office."*
 > 🗣 **SAY** *(Thorne, warm, wrapping up; no new tell)*: *"Good night's work. Log it, get some sleep, and I'll be in touch."*
 > 🔊 **READ ALOUD:** "He nods to each of you in turn, tucks the clipboard under his arm, and goes out the way he came. The stage door swings shut behind him on its slow hinge. The theater is quiet again, except for the pipes."
 > ⏸ **PAUSE — "go" when the crew heads out.** *(After Mara, carry out Gerald's fate: see the end of Beat 9.)*
@@ -480,7 +487,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 > 🔒 **GM ONLY — PURPOSE (added 2026-11-21):** this is the first plant for **Mara Halliday, "the Innocent"**, an ordinary courier who is starting to notice. It shows the table that civilians can see (the human cost of the cover-up) and sets up her reappearances (S2–3, then ~S12). It is **not** a Subway hint: the "step that isn't there" is just how a person feels a wrongness she can't name. Keep it quiet and unresolved.
 > 🔒 **GM ONLY:** the shape she sees through the stage-door glass is the crew itself; Thorne left before them and she never sees him. Do not name her. If a PC chases her, she says *"Sorry — wrong building"* and is gone. File: `03-NPCs/GM-Private/The-Innocent-Civilian.md`. (She reappears Sessions 2–3; **do not** show her face on screen.)
 
-> 🔒 **GM ONLY — GERALD'S FATE, carried out now** *(in the alley or at the van; one branch only)*:
+> **GERALD'S FATE, carried out now** *(read the one branch that happened; in the alley or at the van)*:
 > - **Ministry:** 🔊 **READ ALOUD** *"Gerald stays behind on his stool in the stage-door hallway, waving at you with both hands until the door closes."* *(Form 47-B; he is gone by morning.)*
 > - **Return to Pruitt:** 🔊 **READ ALOUD** *"The drive to the councilman's house is short and wet. Gerald sits in the passenger seat with both hands flat on the dashboard."* ❓ **ASK THE TABLE:** *"What do you tell the councilman's staff?"* ⏸ **REACTION STOP** *(that is the cover story; the staff see the hands: Heat +1 in Downtime).*
 > - **Keep:** 🔊 **READ ALOUD** *"Gerald climbs into the van and takes the passenger seat. He puts the seat belt on, awkwardly, with both hands."*
@@ -497,12 +504,12 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 
 ### Step 0 — Payoff *(SRD order: payoff, Heat, Entanglement, then activities)*
 🗣 **SAY:** *"First, the score pays: every score earns **Coin** and **Rep**. Rep is how the city sees your firm."*
-> 🔒 **GM ONLY — PAYOFF:** **Rep +2** (the target is the crew's own Tier), or **0 if the crew kept it completely quiet** (the "file nothing" path). **Coin:** hand everything to the Ministry **4** (a small job) · **Double Bookkeeping (keep one item off the books) still files the bounty: 4 Coin, Rep +2** · mend and return **0** (no payout) · file nothing **0**. No tithe is owed yet (no boss). Put Coin and Rep on the crew strip after you say it.
-> 🗣 **SAY** *(then, per branch; the numbers are always said aloud)*: **Hand in:** *"The Ministry pays **4 Coin**, and the firm's Rep goes up **2**."* · **Double Bookkeeping:** *"4 Coin, and Rep up 2."* (say nothing about the kept item) · **Mend and return:** *"Nobody pays for a kindness: **0 Coin**. The Ministry files it as 'recovered, no action required', so Rep still goes up **2**."* · **File nothing:** *"**0 Coin and 0 Rep**: the quiet path pays in silence."* Then set `crew: {coin, rep}` on the TV strip.
+> 🔒 **GM ONLY — PAYOFF:** **Rep +2** (the target is the crew's own Tier), or **0 if the crew kept it completely quiet** (the "file nothing" path; with **No Traces**, half: **Rep +1**). **Coin:** hand everything to the Ministry **4** (a small job) · **Double Bookkeeping (keep one item off the books) still files the bounty: 4 Coin, Rep +2** · mend and return **0** (no payout) · file nothing **0**. No tithe is owed yet (no boss). Put Coin and Rep on the crew strip after you say it.
+> 🗣 **SAY** *(then, per branch; the numbers are always said aloud)*: **Hand in:** *"The Ministry pays **4 Coin**, and the firm's Rep goes up **2**."* · **Double Bookkeeping:** *"4 Coin, and Rep up 2."* (say nothing about the kept item) · **Mend and return:** *"Nobody pays for a kindness: **0 Coin**. The Ministry files it as 'recovered, no action required', so Rep still goes up **2**."* · **File nothing:** *"**0 Coin and 0 Rep**: the quiet path pays in silence."* *(With No Traces: "0 Coin, and Rep up 1: quiet jobs are what you're known for.")* Then set `crew: {coin, rep}` on the TV strip.
 
 ### Step 1 — Heat, and the Entanglement
 🗣 **SAY** *(one line, ≤ 30 s; taught here as one lesson, Ladder card 13)*: *"Heat is the attention you drew. After every score I also roll for the trouble that follows you home, an **Entanglement**: more Heat, worse trouble."*
-> 🔒 **GM ONLY — HEAT (one rule; use only this line):** base exposure (**0** smooth · **2** contained · **4** loud; from Detection: 0–1 of 4 = smooth · 2–3 = contained · full, or the Apex dish turned = loud) **+2 if Merton died by any path** (a fight kill or the Gland; once, not per act) **+1 well-connected target** (the Councilman's bulldog) **+1 if the councilman's staff saw Gerald (returned him)** **+2 if they file nothing** (the Ministry notices). If Heat reaches **9**: Wanted +1, Heat clears, the excess rolls over (and the Entanglement dice follow the new Wanted level). "No extra Heat" elsewhere means no Heat beyond this line.
+> 🔒 **GM ONLY — HEAT (one rule; use only this line):** base exposure (**0** smooth · **2** contained · **4** loud; from Detection: 0–1 of 4 = smooth · 2–3 = contained · full, or the Apex dish turned = loud) **+2 if Merton died by any path** (a fight kill or the Gland; once, not per act; **0 with Death Veil**) **+1 well-connected target** (the Councilman's bulldog) **+1 if the councilman's staff saw Gerald (returned him)** **+2 if they file nothing** (the Ministry notices). If Heat reaches **9**: Wanted +1, Heat clears, the excess rolls over (and the Entanglement dice follow the new Wanted level). "No extra Heat" elsewhere means no Heat beyond this line.
 > 🗣 **SAY** *(after you compute it; say the number and the reason)*: *"This score added **[N] Heat**: [the reason, e.g. 'you kept it contained, Detection reached [x] of 4, and the councilman's dog was well connected']. Heat is now **[N]** of 9 and it shows on the strip. At 9 the crew's Wanted level rises. I'll also roll for the trouble that follows you home, and you'll meet it shortly."* Then set `crew: {heat, coin, rep}` on the strip.
 > 🔒 **GM ONLY — ENTANGLEMENT (S1 only: roll now, HOLD the result until Greta arrives in Step 5; the SRD lets the GM hold it for the right moment).** **Ask the GM to roll** the Entanglement dice (dice = Wanted level; at Wanted 0 two dice, keep the **lowest**; the Co-GM never rolls, `Session-Boot.md` §5) and read the column for the crew's current Heat. Never as a Greta phone call before Step 5: Greta delivers it **in person**, right after "Ah. You're real." Pick inside the rolled cell:
 > **Pick inside the rolled cell** (Wanted 0 = two dice, keep the lowest; column by Heat):
@@ -527,7 +534,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 🗣 **SAY:** *"Each of you gets two Downtime activities for free. Indulge Vice is one option; the others are Recover, Reduce Heat, start a Long-Term Project, or Train. Pick any two. Extra activities cost 1 Coin or 1 Rep."*
 ❓ **ASK EACH PLAYER** *(one at a time)*: *"What do you do with your activity (or your other one, if you already indulged your vice)?"* ⏸ **REACTION STOP.**
 > 🔒 **GM ONLY — one line per activity (SRD; explain an activity only when a player picks it):** **Recover:** the healer rolls (a PC with Physicker rolls Tinker, otherwise, if a Friend or contact can treat (ask), an NPC healer of quality 2 (two dice); toughing it out alone costs 1 Stress and rolls 0d) and you mark that many segments on a **4-segment healing clock** (1–3: 1 · 4–5: 2 · 6: 3 · crit: 5); a full clock reduces **every** harm by one level · **Reduce Heat:** make an action roll that fits what you do (Consort, Command, Sway…): **1–3 clears 1 Heat, 4–5 clears 2, 6 clears 3, a critical clears 5** · **Long-Term Project:** name a clock (usually 8 segments); each activity rolls a fitting action: **1–3** mark 1 · **4–5** mark 2 · **6** mark 3 · **crit** mark 5 (SRD) · **Train:** mark 1 XP on one track (2 with the Training upgrade), **once per track per downtime**. Extras cost 1 Coin or 1 Rep.
-> 🔒 **GM ONLY — suggested first Long-Term Projects:** research the Twice-Born seen at the theater; modify containment gear; mend a Friend NPC relationship; **investigate the red-ink entry in the Hunter's Journal** *(starts the Architect thread)*. **Do not offer Acquire Asset tonight** — it is taught in Session 3.
+> 🔒 **GM ONLY — suggested first Long-Term Projects:** research Barghests, and whether a cracked collar can be mended for good; modify containment gear; mend a Friend NPC relationship; **investigate the red-ink entry in the Hunter's Journal** *(starts the Architect thread)*. **Do not offer Acquire Asset tonight** — it is taught in Session 3.
 
 ### Step 4 — Double Bookkeeping *(only if the crew chose it in Beat 7; **if Sway was already rolled at the Choice, do not roll it again**)*
 ❓ **ASK THE PLAYER:** *"Roll Sway."* ⏸ **REACTION STOP.**
@@ -546,15 +553,16 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 > ⏸ **REACTION STOP — next part depends on:** how the crew greets her. Wait for their answer.
 >
 > 🗣 **SAY** *(Greta — brisk, clipboard out)*: *"Two years of your handwriting, by post, and I have strong views on it. I have Form 47-B — Non-Standard Biological Event. I need two signatures. And a follow-up question about the square footage of the premises."* ⏸ **REACTION STOP.**
+> → **If they filed nothing**, use this line instead: 🗣 **SAY** *(Greta — brisk, clipboard out)*: *"Two years of your handwriting, by post, and this week: silence. Form 47-B is forty-eight hours overdue and the councilman's office has called twice. I need a statement of non-recovery, two signatures, and the square footage of the premises."* ⏸ **REACTION STOP.**
 > **THE HELD ENTANGLEMENT, IN PERSON** *(read these lines when Greta is in the room, after the line above and the crew's reply; never a phone call)*:
-> - **The Usual Suspects:** 🗣 **SAY** *(Greta — quieter, clipboard lowered)*: *"One more thing. They picked someone up this morning. A friend of yours, or somebody who supplies you. Which of your people is likeliest to be on that list?"* ❓ **ASK THE TABLE** *(a player volunteers one; SRD)* ⏸ **REACTION STOP**, then 🗣 **SAY** *"Pay one Coin, or we see what they say."* ⏸ **REACTION STOP.**
+> - **The Usual Suspects:** 🗣 **SAY** *(Greta — quieter, clipboard lowered)*: *"One more thing. They picked someone up this morning. A friend of yours, or somebody who supplies you. Which of your people is likeliest to be on that list?"* ❓ **ASK THE TABLE** *(a player volunteers one; SRD)* ⏸ **REACTION STOP**, then 🗣 **SAY** *"Pay one Coin, or we see what they say."* ⏸ **REACTION STOP.** 🔒 *If they don't pay (or can't, at 0 Coin): ask the GM for a fortune roll on how much the contact talks (SRD): **1–3:** +2 Heat · **4–5:** the contact takes Level 2 harm keeping quiet · **6:** they say nothing.*
 > - **Gang Trouble (Gerald kept):** 🔊 **READ ALOUD** *"Greta's clipboard is lighter than it was a minute ago. Gerald, on the shop's good armchair, is chewing something with great seriousness."* 🗣 **SAY** *(Greta — dry)*: *"That was a form."* ❓ **ASK:** *"How does the firm make it right?"* ⏸ **REACTION STOP.** 🔒 *Ways out (SRD Gang Trouble): lose face (Rep −1: Tier 0 + 1), make an example of Gerald (no treats; he is devastated), or face reprisals from Greta (🗣 **SAY** *(Greta, dry)*: *"Then I'll need everything in triplicate. And I'll be checking."* — an extra form; Audit +1, silent).*
 > - **Rivals:** 🗣 **SAY** *(Greta — dry)*: *"Harrow & Sons asked after your licence. By name. Politely. That's how it starts."* ❓ **ASK:** *"Stand your ground, or give something up?"* ⏸ **REACTION STOP.** 🔒 *Ways out (SRD): forfeit 1 Rep or 1 Coin (Harrow is Tier I), or stand up to them and take −1 status (use Meridian or Castellan if Harrow is already negative).*
 > - **Any other row:** read the matching cue in `10-Generators/Entanglement-and-Complication-Cues.md` §A, with Greta saying it to their faces (except Unquiet Dead, see above).
 >
 > → **If Gerald is present:** 🔊 **READ ALOUD** *"She looks at Gerald's hands, makes a note, and says: 'I'm going to need a different form.'"* *(There is no different form. She will make one.)*
 
-> 🔒 **GM ONLY:** anything a player starts (a Long-Term Project, a Recover clock) carries into Session 2's fallout checklist. Each PC has used their two free activities (any two; Vice was recommended, not required).
+> 🔒 **GM ONLY:** with **No Traces**, if Heat is 0 at the end of Downtime, Rep +1. Anything a player starts (a Long-Term Project, a Recover clock) carries into Session 2's fallout checklist. Each PC has used their two free activities (any two; Vice was recommended, not required).
 
 ---
 
@@ -567,11 +575,11 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 > 🔊 **READ ALOUD:** "A card drops into the tray: **A KINDNESS DONE AT MIDNIGHT IS STILL A KINDNESS.**"
 > 🔒 **GM ONLY:** a neutral card about mercy: it fits Merton's choice. (The one Thorne-tell card allowed before S15 is Mid-Arc 3 #1, at S12–14.) Audio: show the card; no sound. **No voice line** (dropped, GM 2026-11-22).
 
+> ❓ **ASK THE TABLE** *(still in the fiction, before XP)*: *"Did anyone take a polaroid of Merton for the board?"* ⏸ **REACTION STOP.** 🔒 If yes (a mended or spared monster counts as hunted), add Barghest to the crew file's Trophy Wall list and the `trophy` gag.
+
 > 🔒 **GM ONLY — XP (every session from S1):** after Zoltar's card, run `00-Canon/End-of-Session-Ritual.md` §1 (read the first-time SAY at S1), then the retrospective, then wrap.
 
-> ❓ **ASK THE TABLE** *(before the wrap)*: *"Did anyone take a polaroid of Merton for the board?"* ⏸ **REACTION STOP.** 🔒 If yes (a mended or spared monster counts as hunted), add Barghest to the crew file's Trophy Wall list and the `trophy` gag.
-
-> 🔒 **GM ONLY — Session wrap:** update `05-Sessions/Campaign-Current-State.md`; Anchor Ledger; Gerald's status; generate Session 2's Cold Open; fill dashboard (unless mock session).
+> 🔒 **GM ONLY — Session wrap:** update `05-Sessions/Campaign-Current-State.md`; Anchor Ledger; Gerald's status; generate Session 2's Cold Open; the Night Log row (Ritual §1b); fill dashboard (unless mock session).
 
 ---
 

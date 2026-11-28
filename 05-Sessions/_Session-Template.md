@@ -23,20 +23,22 @@ runtime: "one or more sittings (nothing is cut)"
 **Asset status:** {list the ❌ items; prompts are in 11-Visuals/}.
 
 ### Tech checklist
-- [ ] Dashboard + Player Screen open (F11). - [ ] QuickTime allowed to be controlled. - [ ] Table Cards printed (`11-Visuals/handouts/Table-Card.pdf`).
+- [ ] Dashboard + Player Screen open (full screen: Ctrl+Cmd+F). - [ ] QuickTime allowed to be controlled. - [ ] Table Cards printed (`11-Visuals/handouts/Table-Card.pdf`).
 
 ## Pre-Session GM Checklist
 > 🔒 **GM ONLY:** {what to confirm, reserved NPCs, decisions the GM must make before play}.
 
 ## Session Cold Open *(Session 2+)*
-*Player-facing only. Written from the public recap. Shown on the TV as a `recap` card, then cleared by Beat 1.*
-> "[2–3 sentences in dry noir second person. End on what the crew carries into tonight.]"
-> **Remember:** • {load-bearing fact} • {something they may have forgotten}
+*Player-facing only. Written from the public recap. The TV shows a short `recap` card ("Previously…") at the same time; Beat 1 clears it.*
+> 🔊 **READ ALOUD:** "[2–3 sentences in dry noir second person. End on what the crew carries into tonight.]"
+> 🔒 **GM ONLY — Remember** *(facts to keep in mind; never a planted tell)*: • {load-bearing fact} • {something they may have forgotten}
+> 🔒 **GM ONLY — fallback if the Cold Open was not generated:** read the recap card's lines aloud as the Cold Open.
 
 ---
 
 ## Beat 1 — {Name}
-**[MUSIC CUE: music-….mp3]** *(inline — fire first)* **[IMAGE CUE: ….png]**
+**[MUSIC CUE: music-….mp3]** *(inline — fire first; add **`once`** if the track must not loop)* **[IMAGE CUE: ….png]** *(caption "{place or name}"; with no picture: `image: null`, caption only)*
+*(Optional: `[PLAYER SCREEN: banner "…"]` on a punchline — clear it in the next beat's write, never the same turn; `[PLAYER SCREEN: card style contract/note/newspaper, title, lines]` for a document the players hold.)*
 > 🔊 **READ ALOUD:** "…"
 > 🗣 **SAY** *({voice})*: "…"
 > 🎭 **COMEDY BEAT ({dial}):** one `READ ALOUD` block — what the NPC does and says. *(No acting directions.)*
@@ -52,7 +54,7 @@ runtime: "one or more sittings (nothing is cut)"
 ---
 
 ## Score close (required blocks, in this order)
-- **Payoff:** Coin and Rep numbers per outcome (Rep 2 ± the target's Tier; 0 if completely quiet). 🔒 one table.
+- **Payoff:** Coin and Rep numbers per outcome (Rep 2 ± the target's Tier; 0 if completely quiet, half with **No Traces**). 🔒 one table. Check the crew's ability (Death Veil: no kill Heat; No Traces: quiet Rep, +1 Rep at Heat 0).
 - **🔒 HEAT (the single rule):** `07-Clocks/Heat-and-Entanglements.md` §1 terms only; do not restate Heat anywhere else in the file.
 - **Entanglement:** dice = Wanted level (Wanted 0: two dice, keep the lowest); picks for every cell; the cue from `10-Generators/Entanglement-and-Complication-Cues.md`; Ministry rows tick the Audit silently.
 - **🔒 IF THEY FIGHT TO KILL:** position/effect, their harm, the clock if any, the kill cost, the other doors (`05-Sessions/Lethal-Path-Quick-Table.md`).
@@ -61,4 +63,4 @@ runtime: "one or more sittings (nothing is cut)"
 - **Safe stops and the Pause:** list the safe stops; a sitting that ends mid-session runs only the Pause (`End-of-Session-Ritual.md` §0b).
 
 ## After this session
-- Update state files, dashboard `INIT_*`, wiki recap (spoiler-checked); generate the next Cold Open; reset the screens.
+- Update state files, dashboard `INIT_*`, wiki recap (spoiler-checked: `Wiki-Update-Protocol.md`); add the next map pins (`docs/tools/map_pins.py`, `11-Visuals/Living-Map.md`) and name the map on the next Run Sheet; generate the next Cold Open; work the Live Ledger through `Change-Propagation-Map.md` and run `docs/tools/consistency_check.py` until CLEAN; reset the screens.

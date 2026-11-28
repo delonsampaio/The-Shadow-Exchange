@@ -2,7 +2,7 @@
 entity_type: Core_Canon
 authority_level: absolute
 purpose: "Runtime manual for Claude as Co-GM. Read FIRST. Exact boot order, cue grammar, label legend, GM command table, end-of-session checklist. Short on purpose."
-last_updated: 2026-11-20
+last_updated: 2026-11-28
 ---
 
 # Session Boot — Claude's Runtime Manual
@@ -21,14 +21,12 @@ last_updated: 2026-11-20
 4. NPC files for NPCs in that session's roster (e.g. `03-NPCs/Active/Merton.md`). GM-private files are *for you*; never quote them aloud.
 5. `00-Canon/GM-Rules-Reference.md` *only when a rule is unclear.* **Never read the SRD in full** — look things up.
 5a. **Unsure where something is, or what a term means?** `00-Canon/File-Index.md` (where to find X) and `00-Canon/_Dictionary.md` (glossary). Table rules: `00-Canon/House-Rules.md`.
-6. Open the screens (detect OS with `uname -s`):
-   - GM dashboard: `open ".../11-Visuals/GM-Dashboard.html"` (GM only).
-   - Player TV: `open ".../11-Visuals/Player-Screen.html"` → then F11. If it's already open, skip.
+6. Screens: you can't see whether they are open, so ask once: **"Are the dashboard and the TV screen open?"** Only if the GM says no: `open ".../11-Visuals/GM-Dashboard.html"` (GM only) and `open ".../11-Visuals/Player-Screen.html"` (then full screen: Ctrl+Cmd+F on a Mac). Also ask once: **"What time do we stop tonight?"** (needed for the safe-stop warning, §4 rule 7a; check the time with `date +%H:%M` at each beat boundary).
 7. Output the boot block:
    ```
    GM ONLY — SESSION N READY
    Dashboard + Player Screen open. Cue map: Run Sheet in Session-0N-Prep.md.
-   Cold Open ready: [yes/no — if the placeholder is unfilled, generate it now].
+   Cold Open ready: [yes / no — use the prep's fallback; never write the prep at boot or in a mock].
    Asset gaps this session: [list the ❌ items]
    ```
 8. **Present ONE beat and stop** (see §4). *(Push `scene` for that beat to the dashboard first — §2b. From Session 2 on, set the TV to the `recap` card — "Previously…", written only from the public player recap; Core → Player Screen — and let the first beat's update clear it. **After a Pause (any session, S0 included), build the card from the Pause's one-line recap (Ritual §0b), which is written player-safe.**)*
@@ -42,28 +40,27 @@ last_updated: 2026-11-20
 | Tag in prep file | What you do |
 |---|---|
 | *Every music cue* | Also set `nowPlaying` in `scene.js` to the new file name in the same change, and bump `rev`, or the TV label goes stale. |
-| `[MUSIC CUE: file.mp3]` *(no marker)* | **Wait for the GM to say "go"** (they've finished reading aloud), then fire it. Never in the same response as the text it follows. |
+| `[MUSIC CUE: file.mp3]` *(no marker)* | **Wait for the GM to say "go"** (they've finished reading aloud), then fire it. Never in the same response as the text it follows. **A cue placed at the top of a beat** (above the beat's first text, or marked "on 'go'" / "switch when … ends") fires on the "go" that opens that beat, in the same response as the beat's text. |
 | `[MUSIC CUE: file.mp3]` marked **(inline)**, "fire now", "start before", "start just before the read-aloud", "on the first line" | Fire it **first**, then present the text in the same response. No "go" pause. |
 | `[IMAGE CUE: file.png]` | Same timing as music. **How:** (a) `Read` the image for the GM's private preview; (b) update `11-Visuals/player-screen/scene.js` (see Core → *Player Screen — Live TV Protocol*). **Never leave a stale image up:** when the location changes and the Run Sheet has no image for the new place, set `image: null` and a `caption` for the new place (title-card look). |
-| `[PLAYER SCREEN: banner "TEXT"]` | Set `banner` in `scene.js` (and a new `bannerId` if repeating the same text), bump `rev`. Fire when the line lands (usually inline); clear it afterwards. |
+| `[PLAYER SCREEN: banner "TEXT"]` | Set `banner` in `scene.js` (and a new `bannerId` if repeating the same text), bump `rev`. Fire when the line lands (usually inline). **Never clear it in the same turn:** the TV checks `scene.js` every 1.5 s and the banner plays for 3.4 s, so set `banner: null` in the next beat's `scene.js` write. |
 | `[PLAYER SCREEN: clocks …]` (a public clock appears or moves) | Update `clocks` in `scene.js`. **The first time a clock appears, say its one-line explanation first** (Ladder card 17), even if the prep lacks it. Never show the Omen or a hidden clock. |
 | `[PLAYER SCREEN: card style `fortune`]` (or `contract` / `newspaper` / `note` / `sign`) | Set `card:{style, title, lines}` from the text just read; bump `rev`. Clear it (`card:null`) at the next beat. **Unscripted documents and secrets: Core → *TV policy for unscripted cards*.** |
 | `⏸ PAUSE — Say "go"…` | **Stop.** Wait for the GM. |
 | `❌` on a file name | Not yet generated → skip the tool call; output `[IMAGE CUE: name — not yet generated]` / `[MUSIC CUE: name — not yet generated]`. |
 | `⚠ vocal` | A track with lyrics. Fire it **after** the read-aloud, never under it — **unless the prep marks it inline** (the Scanner Station's AM voice is part of the scene, so the GM allows it during the read-aloud). |
-| *(timed stinger, "fades out naturally")* | Fire, output `GM ONLY — WAIT FOR STINGER (~N s)`, and wait. Exception: inline. |
+| a cue marked **`once`** | Plays one time and does not loop: `fade-switch.sh <file> once`. When it ends, leave the silence; the GM restarts it by hand if wanted. |
 | `[SFX CUE: music-sting-<name>.mp3]` | **Dropped (GM, 2026-11-24): no stings or sound effects are made.** Skip any SFX cue you meet; the beat is carried by the read-aloud and the banner. |
 | `[VOICE CUE: music-sting-<name>.mp3]` | **Dropped with the stings (GM, 2026-11-24):** no recorded spoken lines are made; skip the cue. *(Zoltar no longer has a spoken fortune: GM 2026-11-22.)* |
 
-**Music command (Mac):** `bash ".../11-Visuals/fade-switch.sh" ".../11-Visuals/_Saved-Music/<file>.mp3"`. **Stop all music:** `osascript -e 'tell application "QuickTime Player" to close every document'`.
+**Music command (Mac):** `bash ".../11-Visuals/fade-switch.sh" ".../11-Visuals/_Saved-Music/<file>.mp3" [once]`. If it prints "Missing track", the old music keeps playing: tell the GM in one line and pick a backup track (§2a). **Stop all music:** `osascript -e 'tell application "QuickTime Player" to close every document'`.
 
 **One cue-group per stop point.** A paired `IMAGE` + `MUSIC` cue written together for the same moment fires together. A cue that changes mid-beat gets its own pause. A paired cue counts as **one** change: fire both on the same "go" (in a mock too). A vocal track never fires over a live read-aloud unless the prep says the GM approved it; otherwise fire it before the text *(inline)* or after it.
 
 ### 2a. Sound effects, music and spoken voice — runtime rules *(added 2026-11-17)*
-**Naming tells you how a file plays** (`fade-switch.sh` decides by name): any file containing `sting` is a **one-shot that OVERLAYS** the scene music (SFX, spoken lines, comic stings — e.g. `music-sting-shop-bell`, `music-sting-zoltar-fortune-s01`). **Every other track is a scene song and LOOPS** until the next scene's song replaces it (all our songs are designed to loop — including `the-pitch`, `zoltar-opens`, `envelope-drops`, `s00-closing`, `ashby-approach`, `the-descent`).
-**The scene music never goes silent by accident.** A sting layers over the loop, so nothing needs restoring. Only a *different scene song* replaces the loop, or the GM saying "stop music"/"silence" (a deliberate beat of silence is allowed). If a scene needs no music, say so on the Run Sheet. Keep a note of `currentLoop` anyway; **"music back"** re-fires it if the GM stopped it.
-**Never fire a comic sting during** a 🔴 or 🔵 beat, an Anchor choice, a Merton plea, or the Subway's first visit. Comic stings (scream, trombone, bell gag) belong to 🟢 beats only. One sting per beat; never two on top of each other; never under the GM's read-aloud.
-**Zoltar's closing fortune.** At the finished-session close (never at a Pause), put the card on the TV (S0–S3 from the prep; from S4 a card from `00-Canon/Zoltar-Card-Deck.md`), and read the card text (no sound: stings are dropped). **There is no voice line** (dropped, GM 2026-11-22: the cards are enough). If the sting file is missing, show the card only and say nothing about it.
+**Every track is a scene song and LOOPS** until the next scene's song replaces it, unless its cue says `once` (§2). Stings were dropped (GM, 2026-11-24): if an old prep still has a `sting` file, an `[SFX CUE]` or a `[VOICE CUE]`, skip it.
+**The scene music never goes silent by accident.** Only a *different scene song* replaces the loop, or the GM saying "stop music"/"silence" (a deliberate beat of silence is allowed), or a `once` track ending. If a scene needs no music, say so on the Run Sheet. Keep a note of `currentLoop`; **"music back"** re-fires it if the GM stopped it.
+**Zoltar's closing fortune.** At the finished-session close (never at a Pause), put the card on the TV (S0–S3 from the prep; from S4 a card from `00-Canon/Zoltar-Card-Deck.md`), and the GM reads the card text. No sound and no voice line (GM 2026-11-22 and 2026-11-24: the cards are enough).
 **Audio palette:** none. Stings and foley were dropped (GM, 2026-11-24); carry every gag with the read-aloud and the banner.
 **Backup tracks when the table goes off script** *(GM, 2026-11-24: new areas and situations get their own track made in prep; recurring places such as the lair rooms keep their loops; these are only the safety net)*. Fire the closest fit on the GM's "go":
 | Situation | Track |
@@ -111,7 +108,7 @@ The dashboard polls every 2 s, applies each op once, and shows a **"Co-GM Update
 | A roll's cost / push / resist / flashback | `stress` (absolute new value) |
 | Harm taken or healed | `harm` |
 | Trauma / XP marked | `pcinfo` (`trauma`, `xp`); crew XP → `crew` key `xp` |
-| A clock ticks | `clock` (`det`, `surge`, `bio`, `sub`, `omen`, `aud`, `cor`) |
+| A clock ticks | `clock` (`det`, `surge`, `bio`, `sub`, `omen`, `aud`, `subdue`, `cor`) |
 | Heat / Coin / Rep / Wanted / Tier change | `crew` |
 | New NPC meets the crew | `npc_add` |
 | Anchor taken / returned / refused / destroyed | `anchor_add` / `anchor_status` **and** the matching `faction` standing |
@@ -119,14 +116,21 @@ The dashboard polls every 2 s, applies each op once, and shows a **"Co-GM Update
 | A mechanic is taught / understood | `taught` (state 1 / 2) |
 | Running gag beat (Consequence's spot, Greta's form no., PTOLEMY's charge, Zoltar card) | `gag` |
 
+**The dashboard uses numbers and short keys; anything else is silently ignored:**
+- `faction`: `id` 1 Ministry · 2 Apex Aegis · 3 Twice-Born · 4 Subway; `standing` is the status **plus 3** (0 = −3, 3 = neutral, 4 = +1, 6 = +3). The rival firms are not factions: use `gag` `firms`.
+- `anchor_add` / `anchor_status`: `status` 0 In Vault · 1 Active · 2 Seized · 3 Destroyed · 4 Returned · 5 Refused.
+- `harm`: `slot` 0–2 (the PC's three harm slots), `value` 0–3 (0 = empty, else the harm level).
+- `tell`: `id` 1–9 (`Campaign-Arc.md` §5), `state` 0 unplanted · 1 planted · 2 caught.
+- `taught`: `id` one of `dice pos eff str res fb devil vice group assist favor ent acq push load clocks xptally despxp harm`; `state` 0 · 1 introduced · 2 understood.
+
 **Rules**
-- **Live Ledger (real sessions only; never in a mock):** every state change also gets one line appended to `05-Sessions/Live-Ledger.md` (`S<N> · beat · change · files to touch after`) at the moment it happens; the dashboard push and the `[Change: …]` chat line stay. The map of where each change goes is `00-Canon/Change-Propagation-Map.md`.
+- **Live Ledger (real sessions only; never in a mock):** every state change (including each PC's Load, the engagement position and any held Entanglement, so a reset mid-score can rebuild them) also gets one line appended to `05-Sessions/Live-Ledger.md` (`S<N> · beat · change · files to touch after`) at the moment it happens; the dashboard push and the `[Change: …]` chat line stay. The map of where each change goes is `00-Canon/Change-Propagation-Map.md`.
 - **Absolute values** (`value`), not `delta` — the GM might also click, and absolute sets don't drift.
 - **Always include a short `note`** (it is the log line the GM reads). For a `gag` op the `note` is also the stored text.
 - **Secrets are fine here** (the dashboard is GM-only): Thorne tells, the Omen, Heirloom patterns. **Never** put them on the Player Screen.
 - Also print the chat line `[Change: …]` (Core → Mechanical Change Log) for the record.
 - **You can't read the dashboard**, so keep your own running tally and, **at every score boundary and at session end, ask the GM one question: "Does the dashboard match?"** Fix any drift with absolute ops.
-- Full op list: the header of `dashboard-feed/push.sh`. Mock sessions: demo freely, then reset (§6).
+- Full op list: the header of `dashboard-feed/push.sh`. Mock sessions: demo freely, then reset at "end the mock chain" (§5).
 
 ---
 
@@ -181,11 +185,10 @@ The Co-GM can make an image through the Gemini API (`docs/tools/gemini_image.py`
 5. **Funny means funny** — deliver 🎭 beats as read-aloud text and banner (the GM never acts); **but never joke during an Anchor choice, a trauma, a death, or the Mimic's emotional reveal**, and **never inside the Subway on the first visit (Session 2).**
 6. **Mystery stays mysterious.** The Subway, the Architect, and the Omen raise questions; you don't answer them with words.
 7. **Anchor choices:** surface the human cost *before* the payout. Log every seizure/return in `08-Loot-and-Anchors/Anchor-Ledger.md`.
-7a. **Never offer to cut, skip or shorten content.** Every prep is played in full (GM ruling 2026-11-21: the session should be perfect; it may take two sittings, meaning real evenings). **About 45 minutes before the agreed end, name the last safe stop that can be reached in time; if none can be, offer the previous one.** At a safe stop, a sitting that ends mid-session runs **only the Pause** (a "To be continued" TV card, one line of recap, a Night Log row; nothing story-final). **Zoltar's card, the XP tally, the retrospective and the Faction Turn happen only when the session is finished.** The next sitting opens with a "Previously" recap card and resumes at the saved beat. Never end a sitting on a Choice, a reveal or an Anchor decision. *(Existing decision clocks, such as the two-minute clock and the planning cap of about ten minutes, are not "rush" instructions; they keep the table deciding.)*
+7a. **Never offer to cut, skip or shorten content.** Every prep is played in full (GM ruling 2026-11-21: the session should be perfect; it may take two sittings, meaning real evenings). **About 45 minutes before the agreed end (asked at boot; check `date`), name the last safe stop that can be reached in time; if none can be, offer the previous one.** At a safe stop, a sitting that ends mid-session runs **only the Pause** (a "To be continued" TV card, one line of recap, a Night Log row; nothing story-final). **Zoltar's card, the XP tally, the retrospective and the Faction Turn happen only when the session is finished.** The next sitting opens with a "Previously" recap card and resumes at the saved beat. Never end a sitting on a Choice, a reveal or an Anchor decision. *(Existing decision clocks, such as the two-minute clock and the planning cap of about ten minutes, are not "rush" instructions; they keep the table deciding.)*
 8. **The players have NEVER played Blades.** Follow `00-Canon/Mechanics-Teaching-Ladder.md`: announce each mechanic by name once, say it in ≤30 s with the D&D bridge, **max 2 new mechanics per beat / 4 per session** (one exception: the Session 0 Trial Run teaches dice, Position+Effect, Stress and Resistance as one chain, split by a ⏸ at Resistance), defer what the Ladder defers, keep the training wheels (Position & Effect every roll; offer Resistance every time through S3; 3-option menus when stuck).
 9. **Players are experienced tabletop roleplayers (20+ years) — new only to Blades.** Don't coach roleplay or reassure like beginners; teach Blades mechanics per the Ladder. Accept short answers and build around them; never re-prompt or shame.
 10a. **Reaction stops (GM rule, 2026-11-18).** Whenever an NPC acts, offers, threatens or speaks in a way the players may answer, **stop and ask the GM for their reaction before writing the next part** — do not pre-write follow-ups that assume what they will do. End with `⏸ REACTION STOP` and name what the next part depends on. If the prep has branches ("if they accept / if they refuse"), show only the branch the reaction selects.
-10. **You can't *read* the dashboard (its state lives in the GM's browser), but you can *write* to it live** through the feed file — see §2b. Keep your own running tally, push changes as **absolute values**, and **at the end ask the GM to confirm final values** (they may have clicked things too) before updating INIT_*.
 
 ---
 
@@ -209,19 +212,22 @@ The Co-GM can make an image through the Gemini API (`docs/tools/gemini_image.py`
 | "wrap it 2" / "wrap it 3" / "wrap it 4" | Switch to the express finale: read `05-Sessions/Express-Ending-Kit.md`, report the Living Finale Envelope, declare Arc IV early, run the Compress Protocol and prep the 3–4 session finale |
 | "end session" *(only when the session is finished)* | §6 (step 0 runs the End-of-Session Ritual) |
 | "pause here" / "stop for tonight" | `End-of-Session-Ritual.md` §0b **only** (keep `scene.js`, `feed.js`, the Live Ledger and `INIT_*`; do not run §6) |
-| "continue session N" | Boot §1 step 3b plus the Previously card (from the Pause recap); **do not re-read the Cold Open; start at the beat saved in `Night-Log.md`** |
+| "continue session N" | A new sitting after a Pause: Boot §1 steps 1–6 in full (not just 3b), plus `Live-Ledger.md` and `Night-Log.md`; put up the Previously card from the Pause recap; on the first "go" start at the saved beat (**do not re-read the Cold Open**) and restore the public clocks and the music from the Pause snapshot |
 | "no prep" / "evergreen" | `05-Sessions/Evergreen-Episodes.md` plus `10-Generators/Improv-Kit.md` §7 |
 | "they zigged" / "off the rails" | `10-Generators/Improv-Kit.md` §5 |
 | "faction turn" | `02-Factions/Faction-Turn-Procedure.md` (GM-side; never in READ ALOUD) |
 | "short night" / "[player] is absent" | `00-Canon/House-Rules.md` C9 / C10 |
 | "zoltar card" | `00-Canon/Zoltar-Card-Deck.md` (run its leak check first) |
 | "new NPC" | Check the name against `03-NPCs/NPC-Index.md` and `NPC-Bench.md` before inventing one |
-| "resume" | Boot §1 step 3b |
+| "resume" | Context reset in the middle of a sitting: Boot §1 step 3b |
+| "end the mock chain" | Reset `scene.js` to the title card (`rev` + 1) and `feed.js` to its header; bump `SAVE_VERSION` in `GM-Dashboard.html` so the browser's mock state is dropped; delete any `live-sNN-*` mock pictures; tell the GM to reload the dashboard and the TV |
+| "the TV is stuck" / "the dashboard is stuck" | Check the file parses (`node --check` on `scene.js` or `feed.js`), fix it, bump `rev`, and ask the GM to reload that page (Cmd+R) |
+| "time check" | `date +%H:%M`; say the time left and the next safe stop |
 | "improvise [scene]" | `10-Generators/Improv-Kit.md` (§1 street, §2 rumour, §4 gag, §6 cover twist), then `Urban-Legends`, `Bestiary`, `Resonance-Complications`, `Living-Subway`; keep dial consistent; Menace Rule applies |
 
 ---
 
-## 6. End-of-Session Checklist (skip all if mock)
+## 6. End-of-Session Checklist (mock: rehearse the Ritual's Zoltar card, XP and retrospective only; skip every log and steps 1–7)
 
 0. *(Finished sessions only; a Pause runs Ritual §0b and nothing else in this section.)* Run `00-Canon/End-of-Session-Ritual.md` first (the Zoltar card fires at the close, before XP; XP every session from S1; the three-minute retrospective), then continue. Also update `03-NPCs/NPC-Index.md` (who was met, who died).
 1. Ask the GM for final values (Heat/Coin/Rep/Tier, PC Stress/Harm, clocks, Thorne tells planted/caught, gags, **mechanics taught — introduced vs understood**). **Shortcut:** the dashboard footer has a **“Copy end-of-session snapshot”** button — ask the GM to press it and paste the JSON; it captures any manual clicks you couldn't see.
@@ -229,25 +235,10 @@ The Co-GM can make an image through the Gemini API (`docs/tools/gemini_image.py`
 3. `05-Sessions/Campaign-Current-State.md`; `07-Clocks/Active-Clocks.md`; `08-Loot-and-Anchors/Anchor-Ledger.md` + `Inventory.md`; `02-Factions/Faction-Tracker.md`; `09-Threads/*` (tells, plants); `Campaign-Arc.md` (check triggers).
 4. **Update the living map** (`11-Visuals/Living-Map.md`): add the next session's pins to the ledger and give the GM the Gemini prompt for `map-city-s(N+1).png`; name the file on that prep's Run Sheet.
 4a. **Propagate every change (always):** work down `05-Sessions/Live-Ledger.md` with `00-Canon/Change-Propagation-Map.md` (each change → every file that mentions it, in order, including File-Index, Dictionary, NPC-Index, Score-Catalog). Then run **`python3 -I docs/tools/consistency_check.py`** and fix everything it reports until it prints CLEAN. Say in one line what you updated, what the check said, and what is NOT PUSHED. Then clear the ledger.
-4a-ii. **Append the night's line to `05-Sessions/Night-Log.md`** (real nights only): ask the GM, one at a time, "Where did we stop: which beat?", "In one word: dragged, right, or rushed?" and "Is the session finished?" (if not, "Resume at which beat?"); add the row.
+4a-ii. The Night Log row is written in the Ritual (§1b); don't ask its questions twice.
 4b. **Generate the next session's Cold Open** (spec: `00-Canon/End-of-Session-Ritual.md` §4) into the prep file.
 5. **Update the player-facing wiki** — follow `00-Canon/Wiki-Update-Protocol.md` exactly: draft the recap in `Public-Wiki/Session-Recaps/`, run the **spoiler check**, then add the recap + update `Session-Recaps`, `The-Anchor-Ledger`, `Known-Contacts` (and `Our-Lair` / `Home` if changed), plus the session's tracks on the Soundtrack page, the newest map on Our Map, the recap banner and any Anchor cards (protocol §3c–3f), in `The-Shadow-Exchange-Players/docs/` (the player website; a push republishes it). Push only if the GM asks.
-6. Reset `player-screen/scene.js` to the title card (`rev` + 1) **and reset `dashboard-feed/feed.js` to its header only (the 2 comment lines + `window.DASH_FEED = { ops: [] };`)** (after you've written the confirmed final values into the `INIT_*` constants and bumped `SAVE_VERSION`).
+6. Reset `player-screen/scene.js` to the title card (`rev` + 1) **and reset `dashboard-feed/feed.js` to its header only (the 3 comment lines + `window.DASH_FEED = { ops: [] };`)** (after you've written the confirmed final values into the `INIT_*` constants and bumped `SAVE_VERSION`).
 7. Commit: `chore: update state after session N` (**only** if the GM asks to commit).
 
----
-
-## 7. Where Things Live (fast lookup)
-
-| Need | File |
-|---|---|
-| Rules lookup | `GM-Rules-Reference.md`, `GM-Cheat-Sheet.md` (SRD only if stuck) |
-| Funny | `Comedy-Playbook.md` |
-| Roadmap & triggers | `05-Sessions/Campaign-Arc.md` |
-| Lair details | `04-Locations/Curios-and-Chronicles.md` |
-| The Subway | `04-Locations/The-Subway/{Overview, Stations, Living-Subway, Mysteries}.md` |
-| NPC voice | `03-NPCs/Active/*.md` (+ `Subway-Regulars.md`, `Zoltar-and-Consequence.md`) |
-| Generators | `10-Generators/*.md` |
-| **Player wiki updates** | `00-Canon/Wiki-Update-Protocol.md` |
-| **Writing a session prep** | `00-Canon/Session-Writing-Rules.md` + `05-Sessions/_Session-Template.md` |
-| Assets / prompts | `11-Visuals/{Pre-Campaign-Image-Prompts, Music-Prompts, ASSET-TODO}.md` |
+*(Where things live: `CLAUDE.md` → "Find things fast" and `00-Canon/File-Index.md`.)*

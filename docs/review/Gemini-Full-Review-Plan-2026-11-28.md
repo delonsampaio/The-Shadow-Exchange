@@ -7,8 +7,8 @@ Order: the batches that touch Session 0 come first.
 | # | Batch | What it covers | Prompt |
 |---|---|---|---|
 | 1 | **Players' wiki** | Every page of `../The-Shadow-Exchange-Players` (content, spoilers, UX/UI on desktop and phone, organisation), plus how it grows: `00-Canon/Wiki-Update-Protocol.md`, `Public-Wiki/`, the Soundtrack, Our Map, recap banner and Anchor card plans | `Gemini-Wiki-Full-Review-Prompt-2026-11-28.md` |
-| 2 | **Runtime rules** | `00-Canon/` engine files: Session-Boot, House-Rules, CoGM-Core-Instructions, Comedy-Playbook, Session-Writing-Rules, End-of-Session-Ritual, Change-Propagation-Map, both Mechanics-Teaching-Ladders, GM-Rules-Reference, GM-Cheat-Sheet, Running-Your-First-Score; checked against the SRD | to write after batch 1 |
-| 3 | **Sessions 0–1** | `05-Sessions/Session-00-Prep.md`, `Session-01-Prep.md`, `_Session-Template.md` (fresh after the two mocks) | later |
+| 2 | **Runtime rules** | `00-Canon/` engine files: Session-Boot, House-Rules, CoGM-Core-Instructions, Comedy-Playbook, Session-Writing-Rules, End-of-Session-Ritual, Change-Propagation-Map, both Mechanics-Teaching-Ladders, GM-Rules-Reference, GM-Cheat-Sheet, Running-Your-First-Score; checked against the SRD | `Gemini-Runtime-Rules-Review-Prompt-2026-11-28.md` |
+| 3 | **Sessions 0–1** | `05-Sessions/Session-00-Prep.md`, `Session-01-Prep.md`, `_Session-Template.md` (fresh after the two mocks) | `Gemini-S0-S1-Prep-Review-Prompt-2026-11-28.md` |
 | 4 | **Sessions 2–3 and the long plan** | `Session-02-Prep.md`, `Session-03-Prep.md`, `Season-1-Plan.md`, `Campaign-Arc.md`, `Express-Ending-Kit.md`, `Evergreen-Episodes.md`, `Lethal-Path-Quick-Table.md` | later |
 | 5 | **World canon and continuity** | `Campaign-Bible.md` + Appendix, `_Dictionary.md`, `01-Crew` to `09-Threads`, Heirloom patterns, Running-Gags register, Zoltar deck | later |
 | 6 | **Visuals and table tech** | Every image a prep cues, checked against its text (the mocks found 15 mismatches this way), `11-Visuals/` prompts and guides, Player Screen, GM Dashboard, handouts (Player Reference, Table Card, Hunter Kit), `docs/tools/` | later |

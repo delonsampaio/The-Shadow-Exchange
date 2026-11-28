@@ -13,7 +13,7 @@ Four things the rest of the campaign files don't fully cover. Read this once bef
 
 ## Part 1 — The 12 Actions
 
-You name the action before the player rolls. They describe what their character is doing; you say "that's Hunt" or "that's Consort." The rule is: players pick what their character *does*, you pick the action it maps to.
+The player describes what their character does and **chooses the action** they roll (SRD: the player has the final say); you then set Position and Effect. In Sessions 0–1, while the table learns the twelve actions, you may *suggest* the one that fits ("that sounds like Hunt"), but the player decides.
 
 Many actions overlap. That's intentional. If someone describes something that could go two ways, hear them out — the fiction decides.
 
@@ -98,11 +98,11 @@ When a consequence is physical or mental damage, you assign harm by level. Harm 
 | **3** | Severe | *Need Help* — can't act without another PC assisting | Broken Leg, Shot, Badly Burned, Terrified |
 | **4** | Fatal | Out of action. Death or equivalent catastrophe | Electrocuted, Stabbed in the Heart |
 
-**Two Level 1 harms** accumulate into a Level 2 if a PC takes a second Level 1 in the same category. Two Level 2s accumulate into a Level 3.
+**Each row holds two harms at Levels 1 and 2, one at Level 3.** When a row is full, new harm of that level moves up a row (a third Level 1 is recorded as Level 2; a third Level 2 as Level 3; a second Level 3 becomes Level 4, Fatal).
 
 **Resistance can reduce harm by one level** before it's recorded. A Level 3 consequence resisted becomes Level 2. A Level 2 resisted becomes Level 1.
 
-**Healing:** PCs recover harm through the *Recover* downtime activity — roll **Tinker** (a Physicking / field-surgery task). Each roll advances a healing clock. Level 1 clears after one clock fill. Level 2 and 3 take longer and may require proper medical equipment.
+**Healing (SRD):** the *Recover* downtime activity. The **healer** rolls: an NPC healer rolls their quality; a PC heals another with **Tinker** only with the **Physicker** ability (healing themselves costs them 2 Stress); with no healer, take 1 Stress and roll 0d. Mark the 4-segment healing clock (1–3: one, 4/5: two, 6: three, critical: five). **When it fills, every harm on the sheet drops one level** and the clock clears (extra segments roll over). **New harm clears the ticks** on the healing clock.
 
 **In this campaign, reach for harm last.** The cover-up is more threatening than a wound. A witness with a phone, a Detection Clock tick, a complication that puts the crew in a worse position — these are your default consequences. Use harm when the fiction demands it: something is actively trying to hurt someone.
 

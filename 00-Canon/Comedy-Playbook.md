@@ -7,7 +7,7 @@ last_updated: 2026-11-16
 
 # Comedy Playbook — *Supernatural* Banter + *Scooby-Doo* Chaos
 
-**The tone promise:** a monster-of-the-week show. Real dread, real grief, and — between them — **obviously, openly funny** scenes. The players should never have to wonder "was that a joke?" If a beat is funny, **make it obvious in the text**: a clearly funny read-aloud line, a TV banner, a sound sting, a visual gag. The GM reads it; **the GM never acts anything out** (the only exception is reading an NPC's quoted line in the way the label says). Subtle comedy that only works if the GM stops and waits is the wrong tool for this table.
+**The tone promise:** a monster-of-the-week show. Real dread, real grief, and — between them — **obviously, openly funny** scenes. The players should never have to wonder "was that a joke?" If a beat is funny, **make it obvious in the text**: a clearly funny read-aloud line, a TV banner, a visual gag. The GM reads it; **the GM never acts anything out** (the only exception is reading an NPC's quoted line in the way the label says). Subtle comedy that only works if the GM stops and waits is the wrong tool for this table.
 
 > This playbook **replaces** the old "deadpan, one beat, never slapstick" rule. Where `CoGM-Core-Instructions.md`, `Tone-and-Style.md`, or any session file disagrees, this file wins.
 
@@ -30,8 +30,8 @@ Every session alternates **dread → laugh → dread**. The laugh makes the drea
 ## How to Deliver a Comedy Beat (for the GM / Co-GM)
 
 1. **Label it.** Every prep file marks these `🎭 COMEDY BEAT` (not "optional comic beat"). Run at least **two per session**, plus the running gags.
-2. **Cue it.** Each beat lists a sting/track and, where useful, an image. Mark the comic sting *(inline)* in the prep and fire it with the line (no "go" pause) so the room reacts together; unmarked cues follow `Session-Boot.md` §2.
-3. **Make it unmistakable on the page.** The joke is in the read-aloud text, the banner and the sting — not in the GM's acting. If Agnes is unstoppable, *write* her unstoppable.
+2. **Cue it.** Each beat lists its banner and, where useful, a track and an image. Mark the banner *(inline)* in the prep and fire it with the line (no "go" pause) so the room reacts together; unmarked cues follow `Session-Boot.md` §2. (Stings were dropped, 2026-11-24.)
+3. **Make it unmistakable on the page.** The joke is in the read-aloud text and the banner — not in the GM's acting. If Agnes is unstoppable, *write* her unstoppable.
 4. **Escalate once, then move on.** Setup → bigger payoff → out. Don't explain the joke.
 5. **Hand the table a role.** Jokes are easier to join than speeches, even for veterans. Every beat should give players an easy way to join in (invent the fake ID, name the cat's hiding place, pick the PC who has to hum).
 6. **Co-GM generation rule:** when improvising, default to the 🟡 dial and ask the table for the punchline ("Who's holding the fake Ministry badge? What does it say?").

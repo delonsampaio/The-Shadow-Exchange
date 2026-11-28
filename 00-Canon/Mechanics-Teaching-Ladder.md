@@ -76,6 +76,7 @@ Each: **SAY** (≤30 s, D&D bridge) · **SHOW** (example) · **CHECK** (a questi
 ### 8. Devil's Bargain *(S1)*
 - **SAY:** "I can offer you **+1 die** now if you accept a complication *regardless of the roll* — a clock ticks, a witness shows up. You can always say no."
 - **WATCH FOR:** players hearing it as a trap. It's a *trade.*
+- **🔒 GM ONLY (SRD bonus-dice limit):** a roll gets at most two bonus dice: +1d from an Assist, and +1d from **either** Push Yourself **or** a Devil's Bargain, never both.
 
 ### 9. Heat, Entanglement & Vice *(S1 Downtime; Heat and Entanglement are ONE card, card 13 below)*
 - **SAY (Downtime):** "After a job each of you gets **two free activities, any two** (Indulge Vice is a good pick if you're carrying Stress; extra ones cost 1 Coin or 1 Rep)." **SAY (Heat):** "Heat is the attention you drew. High Heat means the world comes knocking." **SAY (Vice):** "Roll dice equal to your **lowest** attribute; **clear Stress** equal to the highest die. If it clears more than you had, you *overindulge* — and something happens (pick it, don't dread it)."
