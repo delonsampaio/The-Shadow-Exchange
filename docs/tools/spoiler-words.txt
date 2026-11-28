@@ -17,4 +17,4 @@ Aldric.{0,40}(AM host|AM voice)|\bAM host\b
 Tamsin|\bSolano\b
 \bthe Waking\b
 GM-Private
-\bhinge\b
+\bhinge[- ]only\b

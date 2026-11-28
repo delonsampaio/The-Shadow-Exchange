@@ -22,7 +22,7 @@
 
     // Bump SAVE_VERSION whenever the INIT_* constants below are updated at end of session.
     // The dashboard auto-saves to this browser; a refresh will NOT lose state mid-session.
-    const SAVE_VERSION = 'S0-v12';
+    const SAVE_VERSION = 'S0-v13';
     function usePersist(key, init) {
       const k = 'se_' + SAVE_VERSION + '_' + key;
       const [v, setV] = useState(() => {

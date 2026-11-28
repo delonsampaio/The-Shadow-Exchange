@@ -35,7 +35,7 @@ Google's Gemini API terms (checked 2026-11-24): Google claims no ownership of ge
 | music-subway-loop | Beneath the City | S2 | — | — | publish only after the crew has been there |
 | music-greta-waltz | Greta's Waltz | S2 | — | — | |
 | music-ashby-approach | Calloway Street | S3 | — | — | |
-| music-ashby-interior | Ashby House | S3 | — | — | |
+| music-ashby-interior | Ashby House | S3 | — | outcome | the cover shows the shelf of jars and the clock: publish it only if the crew saw both |
 | music-comic-interlude | Interlude | S3 | — | — | |
 | music-monster-fight | Something in the Dark | backup | — | — | |
 | music-infiltration | Quiet Feet | backup | — | — | |

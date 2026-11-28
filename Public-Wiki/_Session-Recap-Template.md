@@ -8,7 +8,9 @@ status: Published
 
 # Session NN — [Title]
 
-*What the crew experienced. No GM-private information. Written from the crew's perspective.*
+![](assets/recap-sNN.jpg)
+
+*What the crew experienced. No GM-private information. Second person ("you"), present tense.*
 
 ---
 
@@ -34,7 +36,7 @@ status: Published
 | Coin earned | +X (total: X) |
 | Heat | +X (total: X) |
 | Rep | +X (total: X) |
-| Clocks advanced | [Clock name] → X/Y |
+| Clocks advanced | [Only clocks shown on the TV by name] → X/Y (or "none") |
 | Anchor transactions | [Item] — [what happened] |
 
 ---
@@ -45,6 +47,12 @@ status: Published
 
 - [Question 1]
 - [Question 2]
+
+---
+
+## Zoltar's Card
+
+> *"[The card's exact text, as the players saw it]"*
 
 ---
 

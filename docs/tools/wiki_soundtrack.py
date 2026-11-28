@@ -7,7 +7,8 @@ played (in play order):
   - refuses it if its Track hold is not "—" (the GM must clear "listen" first; "held" never goes up),
   - compresses the MP3 to 128 kbps into the players' repo `docs/assets/music/`,
   - makes a 300 px JPG of its album cover unless the Cover hold says "never" (or "outcome" without --covers-ok),
-and appends a "## Session N — Title" section to `docs/Soundtrack.md` (created with a nav entry if missing).
+and inserts a "## Session N — Title" section at the TOP of `docs/Soundtrack.md` (newest session first; the page and
+its nav entry are created if missing).
 
 Run with the venv that has pillow (ffmpeg must be on PATH):
   ~/.config/shadow-exchange/venv/bin/python docs/tools/wiki_soundtrack.py --session 0 --title "Opening the Shop" \
@@ -33,7 +34,7 @@ MKDOCS = os.path.join(PLAYERS, "mkdocs.yml")
 
 PAGE_HEAD = """# Soundtrack
 
-The music from our sessions, in the order it played. Every track was made for this campaign with Google's Lyria music model (AI-generated).
+The music from our sessions: newest session first, tracks in the order they played. Every track was made for this campaign with Google's Lyria music model (AI-generated).
 
 New tracks are added after each session.
 """
@@ -95,7 +96,8 @@ def main():
         print("\nNOT DONE. Fix these first:\n  " + "\n  ".join(problems))
         sys.exit(1)
     if not blocks:
-        sys.exit("Nothing new to add.")
+        print("Nothing new to add (every track that played is already on the page).")
+        return
     if a.dry_run:
         print("\n(dry run: nothing written)")
         return
@@ -106,16 +108,22 @@ def main():
         dst = os.path.join(ASSETS, name + ".mp3")
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-map", "0:a", "-map_metadata", "-1",
                         "-codec:a", "libmp3lame", "-b:a", "128k", dst], check=True)
-        img = ""
+        img = '<div class="track__nocover" aria-hidden="true"></div>'
         if cover:
             Image.open(cover).convert("RGB").resize((300, 300), Image.LANCZOS).save(
                 os.path.join(ASSETS, "cover-%s.jpg" % name.removeprefix("music-")), quality=85)
-            img = '<img src="../assets/music/cover-%s.jpg" alt="">' % name.removeprefix("music-")
+            img = '<img src="../assets/music/cover-%s.jpg" alt="" width="96" height="96" loading="lazy">' % name.removeprefix("music-")
         out.append('<div class="track">%s<div><strong>%s</strong><br>'
                    '<audio controls preload="none" src="../assets/music/%s.mp3"></audio></div></div>'
                    % (img, title, name))
         print("wrote %s (%.1f MB)" % (os.path.relpath(dst, a.players), os.path.getsize(dst) / 1e6))
-    open(PAGE, "w", encoding="utf-8").write(page.rstrip("\n") + "\n" + "\n".join(out) + "\n")
+    section = "\n".join(out[1:]) + "\n"
+    first = re.search(r"^## Session ", page, re.M)
+    if first:  # newest session goes above the older ones
+        page = page[:first.start()] + section + "\n" + page[first.start():]
+    else:
+        page = page.rstrip("\n") + "\n\n" + section
+    open(PAGE, "w", encoding="utf-8").write(page)
     print("wrote docs/Soundtrack.md")
 
     nav = open(MKDOCS, encoding="utf-8").read()

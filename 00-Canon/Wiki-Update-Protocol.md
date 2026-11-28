@@ -25,9 +25,9 @@ The player-facing guide is now a **website**: **https://delonsampaio.github.io/T
 
 **Every update ends with the propagation map and the check:** `00-Canon/Change-Propagation-Map.md`, then `python3 -I docs/tools/consistency_check.py` (it also sweeps the players' site for secret words).
 
-**After Session 0 (no recap):** (a) `Our-Lair.md` → add a "The Crew" section: firm reputation, crew abilities (Double Bookkeeping in one plain line with no Audit wording, plus the pick), the upgrade, the coin code, and any Wall-of-Rules rule a PC claimed; (b) add `docs/The-Crew.md`: per PC name, playbook, look and nickname (no Heirloom pattern, no closing answers) and add it to the nav under The World; (c) the Session-Recaps placeholder stays; (d) Home stays the onboarding version; (e) start the Soundtrack page (§3c, heading "Session 0 — Opening the Shop") and the Our Map page (§3d, `map-city-s00`). No recap banner and no Anchor card for Session 0. Never publish the players' closing-question answers.
+**After Session 0 (no recap):** (a) add `docs/The-Crew.md` with everything about the crew in one place: per PC name, playbook, look and nickname (no Heirloom pattern, no closing answers), then the firm reputation, crew abilities (Double Bookkeeping in one plain line with no Audit wording, plus the pick), both upgrades and the hunting ground; add it to the nav under The World, after Our Lair; (b) `Our-Lair.md` gets only building canon: the coin code and any Wall-of-Rules rule a PC claimed; (c) the Session-Recaps placeholder stays; (d) Home stays the onboarding version; (e) start the Soundtrack page (§3c, heading "Session 0 — Opening the Shop") and the Our Map page (§3d, `map-city-s00`). No recap banner and no Anchor card for Session 0. Never publish the players' closing-question answers.
 
-**Recap naming:** file `Session-NN-Recap.md` (two digits). Nav label `Session N — Title`, added newest-first under *The Campaign → Session Recaps*; index line at the top; strip the template's front matter except `title`; keep staging `status: Draft` until the GM confirms.
+**Recap naming:** file `Session-NN-Recap.md` (two digits). Nav label `"Session N — Title"` (always in double quotes: titles can contain colons), added newest-first inside the *Session Recaps* section (format in step 3.2); index line at the top; strip the template's front matter except `title`; keep staging `status: Draft` until the GM confirms.
 
 ### 1. Draft the recap (staging)
 Create `The-Shadow-Exchange/Public-Wiki/Session-Recaps/Session-NN-Recap.md` from `_Session-Recap-Template.md`:
@@ -50,17 +50,25 @@ Before copying anything to the wiki, scan for these and **remove** them:
 ### 3. Publish to the player site
 In `The-Shadow-Exchange-Players/` (it has its own `MAINTAINING.md` and `CLAUDE.md` for anyone working inside that repo; the spoiler check stays **here**, in the private repo):
 1. **Add** `docs/Session-NN-Recap.md` (copy the reviewed draft). Use **normal Markdown links** — `[Text](Page-Name.md)` — **not** `[[wiki links]]`.
-2. **Add the page to the nav** in `mkdocs.yml` under *The Campaign* (e.g. `- Session 1 Recap: Session-01-Recap.md`).
+2. **Add the page to the nav** in `mkdocs.yml`. On the first recap, turn the *Session Recaps* entry into a section whose first item is the index page (the site has `navigation.indexes` on), then add each recap newest-first right under it:
+   ```
+     - The Campaign:
+         - Session Recaps:
+             - Session-Recaps.md
+             - "Session 2 — Title": Session-02-Recap.md
+             - "Session 1 — Title": Session-01-Recap.md
+         - The Anchor Ledger: The-Anchor-Ledger.md
+   ```
 3. **Update** `docs/Session-Recaps.md` (the index): add one line — `- [Session NN Recap](Session-NN-Recap.md) — **Title** — one-sentence hook.`
-4. **Update** `docs/The-Anchor-Ledger.md`: add one row per Anchor transaction — *Date · Location · Anchor Description · Status* (exactly one of Seized / Destroyed / Returned / Refused; "kept" means Seized). Delete the `*Pending*` row on the first entry; *Date* = the session played (`S1`); *Description* = what the crew saw. "Active Crew Concerns" = at most 3 bullets copied from the recap's Open Questions. **Known Contacts:** add only NPCs who spoke with the crew on screen (`### Name`, one paragraph, then `*Where to find them.*`); edit existing backstory entries (Harlan, Greta) on first appearance instead of duplicating them; for pre-cast NPCs (e.g. Thorne) surface behaviour only. **Do not** include GM-private consequences; use the *player-known* description.
-5. **Update** `docs/Known-Contacts.md`: add NPCs the crew has *actually met* (one paragraph, in-world voice, no secrets; crew's perspective).
+4. **Update** `docs/The-Anchor-Ledger.md`: add one row per Anchor transaction — *Date · Location · Anchor Description · Status* (exactly one of Seized / Destroyed / Returned / Refused; "kept" means Seized). On the first entry, replace the *"(No entries yet…)"* line under **## The Ledger** with the table; rows go **newest first**; *Date* = the session played (`S1`); *Description* = what the crew saw, naming whose Anchor it was when the crew learned it. "Active Crew Concerns" (above the ledger) = at most 3 bullets copied from the recap's Open Questions. **Do not** include GM-private consequences; use the *player-known* description.
+5. **Update** `docs/Known-Contacts.md`: add NPCs the crew has *actually met*: **named (or given a clear crew nickname, animals included) and spoken with on screen**. Never an unnamed glimpse or background figure. `### Name`, one paragraph in-world from the crew's perspective, then `*Where to find them.*`; no secrets. Edit existing backstory entries (Harlan, Greta) on first appearance instead of duplicating them; for pre-cast NPCs (e.g. Thorne) surface behaviour only.
 6. **Update** `docs/Our-Lair.md` **only** if the lair changed (new upgrade, room, van, a new rule on the Wall).
 7. **Update** `docs/index.md` / `mkdocs.yml` only if a new top-level page is added.
 8. **Check the build (mandatory):** `mkdocs build --strict` — it fails on broken links, and the site's CI builds with `--strict`, so a broken link means it silently does not publish. **Spoiler sweep:** run `grep -n -i -E "architect|kress|casting|understud|mimic|omen|decay|stalls|subway|tell" <changed files>`; every hit needs a reason the crew saw it, or it goes; no NPC from an unplayed session may be named.
 
 ### 3b. Wiki images — dedicated portraits only *(rule adopted 2026-11-17)*
 **Never reuse a session/TV image on the wiki.** Table images are *scenes* — they carry props, clues and reveals (Greta's has a shape in the window; Harlan's has the Wall of the Missing) and the crew should first see them *at the table*.
-- **Every NPC the crew sees on screen gets a wiki portrait — one-scene cameos included (GM decision, 2026-11-17; no tiers).** Cheapest workflow: generate the portrait right after the NPC's table image, in the *same* Gemini chat, and hold it until the crew has met them. If the chat is gone, attach the saved table image as the face reference.
+- **Every NPC the crew meets on screen gets a wiki portrait — one-scene cameos included (GM decision, 2026-11-17; no tiers).** "Meets" means the same test as Known Contacts (step 3.5): named or nicknamed and spoken with. An unnamed glimpse (a figure in an alley, a face in a crowd) never gets a portrait or an entry. Cheapest workflow: generate the portrait right after the NPC's table image, in the *same* Gemini chat, and hold it until the crew has met them. If the chat is gone, attach the saved table image as the face reference.
 - **Each NPC gets a separate wiki portrait** — head-and-shoulders or full-body, **plain/neutral setting, no scene clues, no GM-secret props**. A **true form** (e.g. Merton's Barghest) may get a portrait **only after the crew has seen it at the table**, and it must show the *outcome as it actually ended* (e.g. whether the collar was returned, kept or destroyed) — including the shop cat (Consequence).
 - **Publish an NPC's portrait only after the crew has met them on screen** (for backstory contacts like Greta and Harlan: after their first appearance). Until then the Known Contacts entry is text only.
 - **Format:** 3:2 landscape, subject centered, head about one-third from the top (so the site's float-right desktop card *and* the cropped phone banner both work). Save as `wiki-<name>.png` in `11-Visuals/_Saved-Images/`; resize to ~900 px wide JPG into the players repo's `docs/assets/`, and **crop out any generator corner logo**.
@@ -81,9 +89,9 @@ In `The-Shadow-Exchange-Players/` (it has its own `MAINTAINING.md` and `CLAUDE.m
 
   The city as the crew knows it. New places are marked as we learn them: red for the newest, brown for the ones before.
 
-  ![The city](assets/map-city.jpg)
+  [![The city: tap for full size](assets/map-city.jpg){ .figure }](assets/map-city.jpg)
 
-  *Last updated after Session N.*
+  *Tap the map to open it full size, then pinch to zoom. Last updated after Session N.*
   ```
 - Each session after that: replace the JPG (only if a newer map was shown) and update the last line. A regional or zoom map gets its own heading on the same page once it has been shown.
 
@@ -94,7 +102,7 @@ In `The-Shadow-Exchange-Players/` (it has its own `MAINTAINING.md` and `CLAUDE.m
 
 ### 3f. Anchor cards *(when an Anchor row is added)*
 - For each new Anchor Ledger row, one picture of the object **as the crew last saw it** (mended, broken, kept), alone on a plain dark surface, no scene, no hands, no text. Flash, `--aspect 1:1 --size 1K`, the painted-style block.
-- Save as `wiki-anchor-<name>.png`; resize to 400 px JPG as the players' `docs/assets/anchors/<name>.jpg`. In `The-Anchor-Ledger.md`, under the table, keep an `## Anchor cards` section: `<div class="anchor-cards">` holding one `<figure><img src="../assets/anchors/<name>.jpg" alt=""><figcaption>Session N · Description</figcaption></figure>` per Anchor, newest first.
+- Save as `wiki-anchor-<name>.png`; resize to 400 px JPG as the players' `docs/assets/anchors/<name>.jpg`. In `The-Anchor-Ledger.md`, under the table, keep an `## Anchor cards` section: `<div class="anchor-cards">` holding one `<figure><img src="../assets/anchors/<name>.jpg" alt="" loading="lazy"><figcaption>Session N · Description</figcaption></figure>` per Anchor, newest first.
 
 ### 4. Evolve the Home page *(after Session 1 is played, then every session)*
 Home (`docs/index.md`) is the site's front door. **Before Session 1 it is an onboarding page** (the three "Start here" cards). **After the first recap is published it becomes campaign-first:**
@@ -104,6 +112,8 @@ Home (`docs/index.md`) is the site's front door. **Before Session 1 it is an onb
   2. **Where we left off** — 2–3 sentences from the **crew's perspective** (what they carry into the next session).
   3. **What we're wondering** — 2–4 open questions the *players* have, **no answers**.
 - **Add** a one-line pointer under the cards: *"New here? [Start here](Quick-Start.md)."* The **Start Here** tab and the onboarding pages stay for reference.
+- **Swap the hero buttons** (once, at the first recap): `[Latest recap](Session-NN-Recap.md){ .md-button .md-button--primary }` and `[Our Map](Our-Map.md){ .md-button }`; refresh the recap link every session. Move the "This is not D&D" table and the "What you need is your character and your Vice" line off Home (into `Quick-Start.md`).
+- **Reorder the tabs** (once): Home · The Campaign · The World · The Rules · Start Here (last), and move *What Kind of Game* into Start Here. Remove the onboarding **Next step →** boxes from The World and The Rules pages (keep them only on the four Start Here pages).
 - **Optional "Crew status" table** (Coin, Heat, Rep and any clock the players have actually *seen*; only clocks the GM has shown on the TV by name).
 - **Every session:** refresh the three cards. They get the **same spoiler check** as the recap.
 
@@ -119,10 +129,16 @@ Run `mkdocs build --strict` and fix every error before reporting.
 The players repo's branch is `main`. **A push publishes the site automatically** (GitHub Actions → Pages, ~1 minute).
 ```
 cd "…/The-Shadow-Exchange-Players"
-git add -A && git commit -m "docs: session N recap and updates" && git push
+git status
+git add docs/<changed files> mkdocs.yml && git commit -m "docs: session N recap and updates" && git push
 ```
 Never copy the private repo's `Public-Wiki/` staging folder to the site wholesale.
 Run `git status` first, add files by name (not `-A`), then `gh run list -L1` to confirm the deploy succeeded. If the GM did not ask to push, end the report with: **NOT PUSHED — say "push the wiki" to publish.**
+
+## As the site grows *(from the Gemini wiki review, 2026-11-28)*
+- **~25 contacts (around Session 8–10):** group `Known-Contacts.md` under player-known `##` headings (the crew's circle and allies · the Ministry · other firms · cases and one-offs); later, fold one-scene cameos into a collapsible `??? note "Past cases"` block (add `pymdownx.details` to `mkdocs.yml` then).
+- **Season 2 starts:** group the recap nav by season (`- "Season 1":` holding its recaps, current season first) and move the finished season's Soundtrack sections to `Soundtrack-Season-1.md` (one page per season keeps the page light on a phone).
+- **Regional or zoom maps:** each gets its own heading on Our Map, newest first.
 
 ## What *to* publish every time (quick list)
 ✅ Recap (with its banner) · ✅ Anchor Ledger rows (with their cards) · ✅ New contacts met · ✅ Public clocks that moved · ✅ A "What the crew is thinking about" line · ✅ The Zoltar fortune card text *(players saw it)* · ✅ The session's tracks (Soundtrack) · ✅ The newest map shown
