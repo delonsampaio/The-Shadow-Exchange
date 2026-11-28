@@ -32,7 +32,7 @@ last_updated: 2026-11-20
 | The Fence | Active/The-Fence.md | CAN | N | S2 | Standby: Yardley Pike |
 | The Whisperer | Active/The-Whisperer.md | CAN | N | S2 | |
 | Subway Regulars (Dev, Officer Bram, Quill, Wim …) | Active/Subway-Regulars.md | Dev CAN; Bram HINGE (Decay 5+) | N | S3+ (second visit; never on the S2 first visit) | Dev standby: Marigold Oyelaran |
-| Aldric Voss | Twice-Born/Aldric-Voss.md | CAN (silent at Omen 4) | N | S9 contact | |
+| Aldric Voss | Twice-Born/Aldric-Voss.md | CAN (silent at Omen 4) | N | S2 doorway (optional); S9 contact (AM-voice link) | |
 | Cosma Linden | Twice-Born/Cosma-Linden.md | HINGE (S24+) | N | S2 | |
 | Senna Calder | Twice-Born/Senna-Calder.md | CAN (S9+) | N | S9+ | |
 | Section Chief Kress | GM-Private/Section-Chief-Kress.md | HINGE (S28) | N | S7 name (binder letterhead); never earlier | 🔒 |

@@ -6,6 +6,8 @@ Checks (exit 1 if any fail):
   C. every canon/prep/generator file is named in 00-Canon/File-Index.md
   D. no retired phrase from docs/tools/stale-phrases.txt appears outside the history folders
   E. no secret word from docs/tools/spoiler-words.txt appears in the players' site
+  F. comedy beats in the preps are labelled read-aloud
+  G. no canon NPC name (03-NPCs/NPC-Index.md) appears in 10-Generators/Names-and-Looks.md
 """
 import os, re, sys
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'))
@@ -56,9 +58,9 @@ cm=[]
 for d in ('00-Canon','01-Crew','02-Factions','04-Locations','05-Sessions','06-Scores','07-Clocks','08-Loot-and-Anchors','09-Threads','10-Generators'):
     for p in md_files(os.path.join(ROOT,d)):
         b=os.path.basename(p)
-        if b.startswith('_') or re.match(r'(Session|Score)-\d',b) or b=='README.md': continue
+        if b.startswith('_') or re.match(r'(Session|Score)-\d',b) or b in ('README.md','File-Index.md'): continue
         if '/PCs/' in p or '/The-Subway/' in p or '/Sites-of-Interest/' in p: continue
-        if b not in fidx and b[:-3] not in fidx and os.path.dirname(rel(p))+'/' not in fidx: cm.append(rel(p))
+        if b not in fidx and b[:-3] not in fidx and rel(p) not in fidx: cm.append(rel(p))
 report('C. files not named in 00-Canon/File-Index.md',cm)
 # D. stale phrases
 sp=[]
@@ -94,5 +96,20 @@ for n in range(0,4):
                 nxt=' '.join(ls[i+1:i+4])
                 if not re.search(r'READ ALOUD|SAY',nxt): fb.append(f'{rel(pth)}:{i+1}')
 report('F. comedy beats with unlabelled narration (must be 🔊 READ ALOUD or 🗣 SAY)',fb)
+# G. no canon NPC name in the random-name generator (it would make a stranger share a reserved name)
+gn=[]
+idx_rows=[l for l in open(os.path.join(ROOT,'03-NPCs/NPC-Index.md'),encoding='utf-8').read().split('\n') if l.startswith('| ') and not l.startswith('| Name') and not l.startswith('|---')]
+canon=set()
+for l in idx_rows:
+    nm=re.sub(r'\(.*?\)','',l.split('|')[1]).replace('*','')
+    for w in re.findall(r"[A-Z][a-z]{3,}",nm):
+        if w not in ('The','Twice','Born','Director','Deputy','Section','Chief','Janitor','Broker','Crossroads','Regulars','Subway','Fence','Whisperer','Innocent','Civilian','Architect','Mimic','Casting','Mask','Wall','Missing'): canon.add(w)
+gen=os.path.join(ROOT,'10-Generators/Names-and-Looks.md')
+if os.path.exists(gen):
+    for l in open(gen,encoding='utf-8').read().split('\n'):
+        if l.startswith('* **First') or l.startswith('* **Surnames'):
+            for w in re.findall(r"[A-Z][a-z]{3,}",l.split(':**',1)[-1].split('*(')[0]):
+                if w in canon: gn.append(f'10-Generators/Names-and-Looks.md: {w}')
+report('G. canon NPC names in the random-name generator',gn)
 print('\nRESULT:','CLEAN' if bad==0 else f'{bad} issue(s)')
 sys.exit(1 if bad else 0)

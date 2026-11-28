@@ -5,7 +5,7 @@ crew_type: Hunters
 tier: 0
 hold: Weak *(house rule — the SRD starts a crew at strong hold)*
 rep: 0
-coin: 0
+coin: 0   # lair storage max 8 (the old bank vault counts as the first Vault box; a second box = 16)
 heat: 0
 wanted: 0
 ---

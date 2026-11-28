@@ -65,7 +65,7 @@ SAY (dead serious, pen ready): "If it's got more than four legs, it's time-and-a
 
 **11. Tomasz Wrona** 🔴 — night foreman at a cold-storage company. **Look:** a frost-bitten beanie and two pairs of gloves. **Wants:** the truth about his brother.
 SAY (flat, tired): "My brother went into Unit Six for a pallet. The paperwork says he quit."
-**Layers:** a foreman / a grieving brother who stayed for the night shift so he could watch / the Ministry closed the case before the family was told. **Hook:** Unit Six is near the Apex black site. His brother's photo belongs on Harlan's Wall, and putting it there is a 🔴 scene.
+**Layers:** a foreman / a grieving brother who stayed for the night shift so he could watch / the Ministry closed the case before the family was told. **Hook:** Unit Six is near the Apex black site. Only Pavel's work badge hangs on Harlan's Wall (`Wall-of-the-Missing-Roster.md` #2); pinning Pavel's real photograph beside it, once Unit Six is answered, is a 🔴 scene.
 
 **12. Dr. Femi Oduya** ☕ — a vet who runs an all-night animal clinic in the Docks and patches up hunters off the books. **Look:** scrubs covered in dog hair and reading glasses pushed up. **Wants:** her patients, all of them, to stop being so reckless.
 SAY (brisk, kind): "Lie down. If you bark, I bill extra."

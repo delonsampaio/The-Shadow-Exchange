@@ -13,8 +13,8 @@ PC-specific friends and rivals live in `01-Crew/PCs/`. This file tracks contacts
 
 - **Harlan Okafor** — Ex-Ministry, runs the diner forty minutes outside the city. Knows where bodies are buried, literally. Fair prices. Remembers every tab.
 - **PTOLEMY** *(unlocked Session 2)* — Sentient luggage, the Subway's appraiser. Never lies. Always charges a favor. Keeps a ledger.
-- **The Fence** *(Subway — unlocked Session 3+)* — No questions asked. Half price for Siphoned goods.
-- **The Whisperer** *(Subway — unlocked Session 3+)* — Black market of information.
+- **The Fence** *(Subway — seen Session 2; Downtime trading Session 3+)* — No questions asked. Half price for Siphoned goods.
+- **The Whisperer** *(Subway — seen Session 2; Downtime trading Session 3+)* — Black market of information.
 
 ## Neutral
 

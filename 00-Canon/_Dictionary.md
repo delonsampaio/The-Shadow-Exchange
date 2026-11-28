@@ -28,7 +28,7 @@ Strict definitions of homebrew concepts. These mechanics must never be conflated
 * **Siphoned goods:** Items extracted from a Twice-Born entity using forced resonance transfer (a Null-Tech process, primarily Apex Aegis method) rather than willing surrender or natural release. The item is intact but the process harms the entity. The Fence pays half price for Siphoned goods — the mark is visible to anyone who handles the item attentively.
 
 ## Campaign terms (added 2026-11-20)
-* **Menace Rule:** Monsters stay scary. The comedy lives in the people and the paperwork, never in a real threat on screen. No comic sting while a monster is present (unless the Run Sheet marks a 🟢 Ruh-Roh).
+* **Menace Rule:** Monsters stay scary. The comedy lives in the people and the paperwork, never in a real threat on screen. No joke or gag banner while a monster is present (unless the Run Sheet marks a 🟢 Ruh-Roh).
 * **Three-Layer rule:** Every monster is *Appears as* (mundane cover) / *Is* (what it actually is, with an Anchor Item and a Holy Weakness) / *Became this because* (a human tragedy or reason). Template: `10-Generators/Three-Layer-Monster.md`.
 * **Season / Mid Arc / Mini Arc / Episode:** The campaign is ~80 sessions in three seasons (S1 = 0–28, S2 = 29–54, S3 = 55–80). A **mid arc** is 3–5 sessions with a climax; a **mini arc** is 1–2 sessions dropped in anywhere; an **episode** is one session. Plan: `05-Sessions/Season-1-Plan.md`.
 * **wrap it N:** GM command that switches to the Express Ending Kit and ends the main story in N (2–4) sessions. `05-Sessions/Express-Ending-Kit.md`.

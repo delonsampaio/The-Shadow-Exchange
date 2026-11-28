@@ -3,7 +3,7 @@ entity_type: Index
 name: "File Index — where to find X"
 status: ACTIVE — update whenever a file is added or renamed (rule: Session-Boot §6 step 4a and Weekly-Prep-Checklist)
 purpose: "A map for the Co-GM and the GM: ask 'where is X?' here before searching. Glossary is _Dictionary.md; table rules are House-Rules.md."
-last_updated: 2026-11-20
+last_updated: 2026-11-28
 ---
 
 # File Index
@@ -19,6 +19,9 @@ last_updated: 2026-11-20
 | How to teach mechanics | `00-Canon/Mechanics-Teaching-Ladder.md` |
 | How to write a prep file | `00-Canon/Session-Writing-Rules.md`, `05-Sessions/_Session-Template.md` |
 | What a term means | `00-Canon/_Dictionary.md` |
+| The world and lore baseline | `00-Canon/Campaign-Bible.md`, `Campaign-Bible-Appendix.md` |
+| A first score, step by step (GM walkthrough) | `00-Canon/Running-Your-First-Score.md` |
+| The lair (single source of truth) | `04-Locations/Curios-and-Chronicles.md` |
 
 ## Story and plan
 | I need… | Read |
@@ -60,8 +63,8 @@ last_updated: 2026-11-20
 |---|---|
 | An NPC the crew has met | `03-NPCs/Active/<Name>.md` (Twice-Born: `03-NPCs/Twice-Born/`) |
 | A secret (Architect, Kress, Casting Mask, Mara) | `03-NPCs/GM-Private/` (GM only) |
-| Crew sheet, PCs, cohorts, contacts | `01-Crew/` |
-| A faction | `02-Factions/` (movement between sessions: `Faction-Tracker.md`) |
+| Crew sheet, PCs, cohorts, contacts | `01-Crew/Crew-Sheet.md`, `Contacts.md`, `Cohorts.md`, `PCs/` |
+| A faction | `02-Factions/The-Ministry.md`, `Apex-Aegis.md`, `The-Twice-Born.md`, `The-Subway-Community.md`, `The-Hunter-Underground.md`, `Rival-Firms.md`, `The-Mimic.md` (GM-only) (movement between sessions: `Faction-Tracker.md`) |
 | The five districts | `04-Locations/City-Districts.md` |
 | A place to visit (60 venues, 21 vice purveyors) | `04-Locations/Venues-Bank.md` |
 | Streets, bridges, the Ring El, media, slang, out-of-town places | `04-Locations/Gazetteer.md` |

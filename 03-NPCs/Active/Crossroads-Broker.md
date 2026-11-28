@@ -1,7 +1,7 @@
 ---
 type: npc
 status: active
-first_seen: TBD (Subway — back booth)
+first_seen: Session 2 (a nod from the back booth); first deal Session 13
 location: The Subway, back booth
 faction: The Subway Community (technically — see notes)
 gm_secret: cost_table

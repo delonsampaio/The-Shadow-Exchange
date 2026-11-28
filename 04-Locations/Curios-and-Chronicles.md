@@ -95,7 +95,7 @@ Three bunks (one per PC), a window onto an airshaft, clothes line, a locked foot
 | Hardened Heart | Reduced Heat from supernatural messes (cleanup infrastructure) |
 | Crafting Bonus | +1 Tier for crafting and preserving Quality |
 | Cold Storage | Pauses Biological Spoilage |
-| Lead-Lined Vault | No Resonance signature |
+| Lead-Lined Vault | No Resonance signature; the old bank vault also stores **8 Coin** (it counts as the first Vault upgrade box; a second box raises it to 16; House Rules) |
 | Scanner Station | Resonance detection ≈ 2 blocks; intercepts bounty traffic |
 | Trophy Wall / Journal | +1d Study vs. known monster types (see Appendix) |
 

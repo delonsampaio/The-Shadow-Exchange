@@ -44,7 +44,7 @@ purpose: "Track narrative seeds planted but not yet resolved."
 * **Target Payoff:** Mimic reveal — when confronted, he reaches for the ring and it isn't where it should be. He reaches for a different comfort gesture and finds nothing.
 * **Status:** Dormant
 
-### Plants 7–9 — Optional tells (S9–S14)
+### Plants 7–9 — Mid-season tells (S9–S14, always planted)
 * **Seed:** (7) Thorne uses Dasha Lowe's private filing shorthand from the Vantage & Lowe files; (8) Greta notices his signature changes hand between early and later forms; (9) Reyes denies ever sending the "source" Thorne cited for the S14 job.
 * **Planted:** Sessions 9–14 (always planted; any one is enough to point at the truth).
 * **Target Payoff:** the Session 15 unmasking — three independent routes to the same truth.

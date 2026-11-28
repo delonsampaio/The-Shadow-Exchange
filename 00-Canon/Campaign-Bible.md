@@ -34,7 +34,7 @@ Every entity living in the human world maintains a connection to the ethereal pl
 ### Anchor Item Properties
 | Property | Description |
 | :--- | :--- |
-| **Seizure** | If taken/destroyed, the disguise collapses in 1d6 hours. |
+| **Seizure** | The cover holds only while the Anchor is intact and near; separated or destroyed, it slips in that entity's own way (Merton's Surge at once, Mabel thinning, Emmerich unravelling over 1d6 hours; `10-Generators/Three-Layer-Monster.md`). |
 | **Resonance** | Items emit signatures detectable by Ministry scanners and Apex Null-Tech. |
 | **Contraband** | Seized items are Tier 1 Contraband; mandatory destruction orders by the Ministry. |
 | **Moral Weight** | Every item is unique and belongs to a person (e.g., a silver thimble, a child's drawing). |

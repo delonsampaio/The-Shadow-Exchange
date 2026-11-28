@@ -79,5 +79,4 @@ purpose: "Every secret: who knows, first clue, three or more clue routes, reveal
 ## C. Flags
 
 - **Fewer than three routes:** #18 (one image), #23, #24, #27 (third route only as PROPOSAL); #26 is single by design.
-- **Tell numbering:** `Score-Catalog.md` puts tell 7 at S12 and tell 9 at S14; `Campaign-Arc.md` §5 puts tell 7 at S9–11 and tell 8 at S12–13. Use CA (S12 = tell 8).
 - **Aldric's three contacts** rely on S9 defaulting to the Radio Signal; if the table picks another episode, move the contact to a Subway visit before S20 (S1P §7).

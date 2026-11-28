@@ -217,7 +217,7 @@ They choose to do it on-site. Roll Tinker 2 dice. Gets a 2.
 
 **Bad outcome.** Narrate: *"The gland comes out, but you nicked the sac on the way. It's leaking — slowly. You have a window to get it cold. If you're not back at the lair within an hour, it's worthless."*
 
-That's the consequence: a soft setup for the **Spoilage Clock** that you won't formally introduce until Session 3 or 4. You're seeding it.
+That's the consequence: a soft setup for the **Spoilage Clock** that you won't formally introduce until Session 4 (Cold Storage pauses the Session 1 Gland). You're seeding it.
 
 ### Cleanup and exit
 
@@ -238,9 +238,9 @@ End the score there. Cut to the bookshop, gland in cold storage. Now you're in d
 
 ## Downtime — the engine of long-term play
 
-After every score, every PC takes:
+After every score, every PC gets **two free downtime activities of their choice** (Indulge Vice is recommended if carrying Stress, never forced):
 
-1. **Indulge Vice** *(one of your two free activities)* — clear stress equal to the highest die rolled. Overindulge if highest die exceeds current stress. *(Overindulging is a roleplay opportunity, not a punishment — the player picks what trouble it causes.)*
+1. **Indulge Vice** *(if chosen; one of the two)* — clear stress equal to the highest die rolled. Overindulge if highest die exceeds current stress. *(Overindulging is a roleplay opportunity, not a punishment — the player picks what trouble it causes.)*
 2. **Two downtime activities in total** (Vice counts as one; extras cost 1 Coin or 1 Rep):
    - **Acquire Asset** — temporary item or service.
    - **Long-Term Project** — work a clock toward a personal goal.
@@ -258,7 +258,7 @@ Walk through every step out loud. Have each player state:
 
 Suggest first Long-Term Projects:
 
-- Researching a Twice-Born seen at the theater entrance.
+- Researching Barghests, and whether a cracked collar can be mended for good.
 - Modifying a piece of Containment Suite gear for next score.
 - Mending a Friend NPC relationship.
 - Investigating the red-ink entry in the Hunter's Journal. *(This is a campaign hook — if a player picks this, the Architect thread starts moving.)*

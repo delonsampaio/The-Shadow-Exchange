@@ -92,7 +92,7 @@ last_updated: 2026-11-16
 | **Find a lost thing** | Wim (Lost & Found) | Study to describe it; may return something unasked |
 | **Calm down** | Dev's café | Clear 1 Stress / free rumor |
 | **Take a non-gov job** | The Job Board | See table below |
-| **Make a deal** | The Broker | Cost d6 (secret); *Session 12+ unless provoked* |
+| **Make a deal** | The Broker | Cost d6 (secret); *Session 13+ (after the Broker score) unless provoked* |
 | **Safe harbor / lore / anchor intervention** | Twice-Born (Favors) | See `The-Twice-Born.md` |
 
 ### Job Board — d6 *(non-government jobs; no Ministry/Apex oversight)*
@@ -158,6 +158,6 @@ last_updated: 2026-11-16
 
 ## 8. Co-GM Directives for the Subway
 - Two or three sensory details per visit, not a tour.
-- Every visit must include **one funny beat and one thing that *costs* something** (a price, a rumor, a Favor).
+- Every visit after the first (Session 2 has no jokes inside the Subway) must include **one funny beat and one thing that *costs* something** (a price, a rumor, a Favor).
 - When Decay moves, change the *place* first (a stall gone, a platform dark), then tell them the number.
 - Never let the Subway answer *who runs it* with words.

@@ -2,7 +2,7 @@
 type: npc
 status: active
 faction: The Twice-Born
-location: The Subway — The Workshop / Harlan's Diner (occasional)
+location: The Subway — The Workshop / Harlan's Diner (occasional, S4+)
 anchor_item: A frequency dial from an AM radio station, 1951
 available: After crew earns Subway access
 ---

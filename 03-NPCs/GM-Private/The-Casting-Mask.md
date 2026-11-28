@@ -54,7 +54,7 @@ Ministry archivist. Chosen for access to document routing systems. This is when 
 
 The Understudied is not purely an agent of chaos. Its goal is structural: advance the conditions under which the cover-up becomes impossible to maintain, so that the Twice-Born community and the human world are forced into open negotiation. The Subway Decay Clock is not an end — it is leverage.
 
-The Understudied believes, genuinely, that the current arrangement — hidden supernatural, Ministry control, Apex extraction — is unsustainable and wrong. It is trying to end it. Its methods have involved eleven years of deception, three displaced lives, and one death. It does not experience these as contradictions.
+The Understudied believes, genuinely, that the current arrangement — hidden supernatural, Ministry control, Apex extraction — is unsustainable and wrong. It is trying to end it. Its methods have involved twenty-one years of deception (eleven of them as Elias Thorne), three displaced lives, and one death. It does not experience these as contradictions.
 
 **The reveal conversation:** When confronted, the Understudied does not lie. It explains its reasoning, clearly, with Thorne's warmth and conviction. Some of what it says is correct. The crew has to decide what to do with someone who caused real harm in pursuit of something that might actually be right.
 

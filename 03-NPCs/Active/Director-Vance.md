@@ -4,7 +4,7 @@ status: active
 classification: GM-PRIVATE
 faction: The Ministry — Bureau of Compliance
 role: Nominal supervisor for the crew's Ministry contracts
-first_contact: Referenced Session 1; direct appearance TBD
+first_contact: Named before Session 0 (paperwork only); first in-person appearance Session 19
 ---
 
 # Director Arthur Vance

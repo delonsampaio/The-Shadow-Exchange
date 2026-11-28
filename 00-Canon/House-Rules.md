@@ -51,7 +51,7 @@ Players roll every action and resistance roll. **The GM never rolls against the 
 - **Anchor Cover Rule:** every disguised entity keeps its human cover only while its Anchor is intact and present; see `10-Generators/Three-Layer-Monster.md` and the Anchor line in each Bestiary entry.
 - **Load and Kit:** Load is taught in S1 paired with Flashback (`01-Crew/Hunter-Kit.md`); anything a PC uses was shown, packed or a Flashback.
 - Protected NPCs bend, they don't break: the fiction stops the table, narrated as a consequence, never as a refusal.
-- Menace Rule: no comic sting while a real threat is on screen; monsters get no punchlines (the joke belongs to a person).
+- Menace Rule: no joke or gag banner while a real threat is on screen; monsters get no punchlines (the joke belongs to a person).
 - The GM never acts anything out; they read labelled lines.
 
 ## D2. Content

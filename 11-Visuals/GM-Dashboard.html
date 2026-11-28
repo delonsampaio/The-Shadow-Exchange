@@ -22,7 +22,7 @@
 
     // Bump SAVE_VERSION whenever the INIT_* constants below are updated at end of session.
     // The dashboard auto-saves to this browser; a refresh will NOT lose state mid-session.
-    const SAVE_VERSION = 'S0-v15';
+    const SAVE_VERSION = 'S0-v16';
     function usePersist(key, init) {
       const k = 'se_' + SAVE_VERSION + '_' + key;
       const [v, setV] = useState(() => {
@@ -55,8 +55,8 @@
     ];
 
     const INIT_NPCS = [
-      { id: 1, name: 'Elias Thorne',   faction: 'Ministry', note: 'warm · earnest · too-invested', status: 1 },
-      { id: 2, name: 'Director Vance', faction: 'Ministry', note: 'procedural · neutral',           status: 1 },
+      { id: 1, name: 'Greta Fenn',     faction: 'Ministry',    note: 'forms by post for two years · dry', status: 1 },
+      { id: 2, name: 'Harlan Okafor',  faction: 'Underground', note: 'the diner · listens · fair',        status: 1 },
     ];
 
     const INIT_FACTIONS = [

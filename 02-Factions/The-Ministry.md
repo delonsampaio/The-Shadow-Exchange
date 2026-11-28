@@ -26,7 +26,7 @@ They operate through high-level government mandates, memory-erasure protocols, a
 * **Active Clocks:** **[Clock: The Ministry Audit]**.
 
 ## History with the Crew
-* **Session 0:** The crew was selected/assigned their first bounty.
+* **Session 0:** A licensed contractor for two years; the campaign's first bounty envelope arrives in **Session 1**.
 
 ## AI Roleplay & Operation Directives
 * **Operative Vibe:** Cold, professional, and dismissive. They speak in codes and regulations.

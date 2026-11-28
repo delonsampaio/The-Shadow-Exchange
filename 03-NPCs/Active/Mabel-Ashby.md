@@ -58,7 +58,7 @@ Notable jars:
 She will eventually ask — directly or indirectly — why they are there. She already knows. She is giving them the chance to be honest.
 
 - **Option A — Extract the needle:** She loses cohesion. The dissipation takes a few minutes. She does not fight it. Full Ministry payout. Grief Jars worth serious Coin to collectors and alchemists.
-- **Option B — Tell her about Thomas:** Requires **Parish Records** (Acquire Assets) or a Critical on Study/Attune. She already knows. She has known since 1991 (she stopped pretending in 1994). She just has not been ready. Telling her gives her permission she will not give herself. The needle stays. No Ministry payout — but the Twice-Born hear about this. **+1 Twice-Born Favor.** She leaves the Grief Jars to the crew specifically.
+- **Option B — Tell her about Thomas:** Requires **Parish Records** (Acquire Assets), the **November 1991 jar**, or a Critical on Study/Attune (any other jar alone needs a Study roll). She already knows. She has known since 1991 (she stopped pretending in 1994). She just has not been ready. Telling her gives her permission she will not give herself. The needle stays. No Ministry payout — but the Twice-Born hear about this. **+1 Twice-Born Favor.** She leaves the Grief Jars to the crew specifically.
 - **Option C — Leave her alone:** She sees them to the door. She offers biscuits for the road. This is not a joke. Partial Coin, one complication.
 
 ---

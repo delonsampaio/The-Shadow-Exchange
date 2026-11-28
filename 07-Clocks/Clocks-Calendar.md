@@ -18,7 +18,7 @@ purpose: "Planned value of every clock, session by session (S1–30, then ~S41, 
 | Ministry Audit | 4 | Double Bookkeeping 4–5 / 1–3; entanglements; Mini-Arc D +1 | Vault and Cold Storage locked until a big bribe | **No: GM-secret until S4**, then as Greta's Form 44-C | AC · `Crew-Sheet.md` |
 | Detection | 4 per score (3 Away) | Attention, consequences; Meridian faster, Fairground Prowl slower, Overhang spill +1 | Ministry or Apex arrive | Yes | AC · `City-Districts.md` |
 | Heat / Apex standing | SRD | Score noise; choices | Cleaners at Heat 6+ or Apex ≤ −2 | Yes | App · `Drennick-and-Foss.md` |
-| **Kress's Squeeze** | *PROPOSAL 4* | Protect a Twice-Born (noticed in ~2 sessions), refuse terminations, hit Apex | 4 = license conditional or frozen | As consequences only | `Section-Chief-Kress.md` · CA §4 |
+| **Kress's Squeeze** | 4 (`Faction-Clocks.md`) | Protect a Twice-Born (noticed in ~2 sessions), refuse terminations, hit Apex | 4 = license conditional or frozen | As consequences only | `Section-Chief-Kress.md` · CA §4 |
 | Mara's Corruption | 4 | She comes on a score, or sees brutality | She's a hunter and doesn't forgive | No | AC · IC |
 | Innocent's *stage* (1 coincidence · 2 intent · 3 the Journal · 4 the clock) | 4 | Proximity, carelessness with the Journal | — | Her behaviour | IC |
 | Biological Spoilage | 3 per item | Each Downtime; ×2 per scene on Away Jobs; paused by Cold Storage | Rot | Yes, from S4 | App |
@@ -29,19 +29,19 @@ purpose: "Planned value of every clock, session by session (S1–30, then ~S41, 
 
 | S | Omen | Decay | Audit | Heat / Apex / Kress (P) | Mara: stage · clock | Spoilage | Heirlooms | Moves it · warning signs the table sees | ⚑ |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 0 | — | 0 (+1 on DB 4–5/1–3) | Heat per the S1 prep's single Heat line; Kress unaware | 1 · 0 (alley glimpse) | — | St 1 | The Surge (6, S1 only) | ⚑ **Taking the Gland starts a Biological in S1**, before Spoilage is staged at S4 (App). *PROPOSAL:* Cold Storage hides it until S4 |
+| 1 | 0 | — | 0 (+1 on DB 4–5/1–3) | Heat per the S1 prep's single Heat line; Kress unaware | 1 · 0 (alley glimpse) | — | St 1 | The Surge (6, S1 only) | *(resolved: Cold Storage pauses Spoilage for the S1 Gland; Spoilage starts S4, `Active-Clocks.md`)* ~~**Taking the Gland starts a Biological in S1**, before Spoilage is staged at S4 (App). *PROPOSAL:* Cold Storage hides it until S4 |
 | 2 | **1** | — | 0–1 (silent) | Warn: Ministry −1 · Seize: Twice-Born −1; Apex ping in every branch | 1 · 0 (Meridian glimpse) | — | St 1 (weight charge) | The shop clock runs 4 minutes slow | — |
 | 3 | **2** | — | silent (GM-secret) | Heat per the S3 prep's single Heat line | 1 · 0 | — | St 1 | The clock stops at 11:47 | — |
 | 4 | 2 | — | DB (silent to S3; visible S4+) | Apex beat them to the bounty | 1 · 0 | **starts** (first Biological) | St 1 | AM fragments at the Scanner Station | — |
 | 5 | 2 | — | DB | Ep. (UL #5/#7: Apex review timers) | 1 · 0 | ticks | St 1 | Episode texture | — |
 | 6 | 2 | **1** | DB | Reyes's visit; Kress (P) 0→1 if a Twice-Born was protected | 1→2 · 0 | ticks | ≥1 moment per PC by S6 | Red line on the map, one finger long | — |
 | 7 | 2 | 1 | DB | Stalls to Reyes: Apex −1 · extort: +4 Coin; Kress (P) 1 | 2 · 0–1 (Mini-Arc B pulp +1) | ticks | St 1 | Kress's letterhead | — |
-| 8 | 2 | 1 | DB | — | 2 · ≤1 | ticks | St 1 | — | ⚑ CA's old spine says **Omen 4 at S8** (superseded) |
-| 9 | 2 | 1 | DB | Ep 10 option: Kress's routing | 2 · ≤1 | ticks | St 1 | Aldric's radio signal (unidentified warning voice; the "frequency" line is S24+ only) | ⚑ old spine: **Omen 5 at S9** |
+| 8 | 2 | 1 | DB | — | 2 · ≤1 | ticks | St 1 | — | — |
+| 9 | 2 | 1 | DB | Ep 10 option: Kress's routing | 2 · ≤1 | ticks | St 1 | Aldric's radio signal (unidentified warning voice; the "frequency" line is S24+ only) | — |
 | 10 | 2 | 1 | DB | Apex black site; Detection hot | 2 · ≤1 | ticks | St 1 | Cleaners hinted | — |
 | 11 | **3** | **2** | DB | Apex goes hot; free Artie → Kress (P) 2 | 2 · ≤1 | ticks | St 1 | Dogs refuse a street; AM fragments get *specific* (AC 3–4); the Conductor goes quieter (Decay 2) | ⚑ Two persistent clocks + a death in one night — show Decay on the next Subway visit (S13) instead |
 | 12 | 3 | 2 | DB | License frozen = Kress (P) **3–4**; refusing the buyout makes Apex an enemy → Cleaners likely (≤ −2) | **2 by S12** (S1P) · ≤2 | ticks | St 1 | Rival firm handed their job; Foss: "For the record — I was right." | — |
-| 13 | 3 | 2 | DB | Broker deal → Crossroads Ledger | 2 · ≤2 | ticks | **symptom (spotlight #1)** | "First true Omen scare" = texture, **no tick** | ⚑ old spine: Omen 5 here; hold at 3 |
+| 13 | 3 | 2 | DB | Broker deal → Crossroads Ledger | 2 · ≤2 | ticks | **symptom (spotlight #1)** | "First true Omen scare" = texture, **no tick** | hold Omen at 3 |
 | 14 | 3 | 2 | DB | Job blows up: Heat spike | 2 · ≤2 | ticks | St 1→2 | — | — |
 | 15 | 3 | 2 (the truce **suspends the license; Decay holds**) | DB | Hand over: license clears (Kress P reset to 1) · truce: Kress's exploit ledger | 2→3 · ≤2 | ticks | **St 2 by S15** | UNMASKED! | ⚑ RESOLVED: the truce suspends the license; it does not tick Decay |
 | 16 | 3 | 2–3 | DB | Away: Detection 3; Load −2; no Subway | 3 (knows) · 2 | **×2 per scene** (Away) | St 2 | Coastal trap backfires | — |
@@ -71,8 +71,8 @@ purpose: "Planned value of every clock, session by session (S1–30, then ~S41, 
 ## Flags (plan vs. pacing)
 
 1. **RESOLVED (2026-11-21): Decay holds at 3 in Season 1.** (Was: S15 truce + S28 overload = Decay 4 at S28.) The truce suspends the license; the S28 overload costs Twice-Born Favor −1; neither ticks Decay.
-2. **`Campaign-Arc.md` §2 old-spine rows** still say Omen 4 (S8), 5 (S9), 6–7 (S12) and Decay ≥4 (S11); they're marked superseded but sit right next to live tables. Risky for the Co-GM.
+2. **RESOLVED (2026-11-28):** ~~`Campaign-Arc.md` §2 old-spine rows still say Omen 4 (S8), 5 (S9), 6–7 (S12) and Decay ≥4 (S11); they're marked superseded but sit right next to live tables. Risky for the Co-GM.
 3. **Omen 5 is scheduled ~S41**, alongside Decay 4 and the diner fire: stagger the three beats across S40–42 so they don't land in one night.
-4. **Spoilage can start in S1** (the Gland), against the S4 staging.
-5. **No defined Kress or Apex clock** exists; the Squeeze above is a PROPOSAL. `Apex-Aegis.md` lists "Acquisition Push (TBD)".
+4. **RESOLVED (2026-11-22):** Cold Storage pauses Spoilage; it starts at S4 (`Active-Clocks.md`).
+5. **RESOLVED:** Kress's Squeeze is 4 (`Faction-Clocks.md`); Apex Acquisition Push is 6 (`Apex-Aegis.md`).
 6. **Mara has two four-step tracks** (reappearance *stage* and the Corruption *clock*); the files say "stage 2 by S12" without saying which. Read it as reappearance stage 2.

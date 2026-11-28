@@ -68,7 +68,7 @@ Clock notation: `[ ◌ ]` empty, `[ ● ]` filled.
 * **Visibility:** 🔒 **GM-secret until S4.** Tick it silently before then; the players first see it (and Form 44-C appears) at S4 or later.
 * **Progress:** `[ ◌ ◌ ◌ ◌ ]` (0/4)
 * **Trigger:** **Double Bookkeeping** (Sway): a 4–5 ticks it 1 and the crew keeps the item; a 1–3 ticks it 1 *and* the item must be surrendered. Entanglements may also tick it (before S4 silent ticks never take it past 3). 
-* **Full Effect:** A Ministry inspector locks down Curios & Chronicles. The Vault and Cold Storage are inaccessible until a massive bribe is paid.
+* **Full Effect:** A Ministry inspector locks down Curios & Chronicles. The Vault and Cold Storage lock at once (no notice) until it is paid down: a 6-Coin bribe clears it, or the Long-Term Project "Pay the Ministry audit down" (clock 6) removes one segment (`05-Sessions/Campaign-Arc.md` §4).
 
 ### [Clock: The Innocent's Corruption] [4-Segment]
 * **Progress:** `[ ◌ ◌ ◌ ◌ ]` (0/4)

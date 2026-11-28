@@ -11,14 +11,8 @@ role: the shop's two silent characters — the running-gag engine
 **Role** — The door. And, at the end of every session, a **fortune card** that drops from the slot though the machine is unplugged.
 **Personality (🎭)** — He is *visibly disappointed* in a wrong sequence: a small sad whirr; the head turns *right.* He never speaks. He is always a little too accurate.
 
-### Fortune Card Table *(RETIRED for S4+: use `00-Canon/Zoltar-Card-Deck.md`; #7 (a Mimic hint) has been deleted; the table is d8: reroll a 7)*
-1. *YOU WILL COME INTO A LARGE SUM. IT WILL BE MOSTLY BEETS.*
-2. *THE PERSON YOU TRUST MOST HAS A SECOND PAIR OF SHOES.*
-3. *A CAT IS WATCHING YOU. IT HAS BEEN WATCHING FOR A WHILE.*
-4. *THE DEAD HAVE SENT YOU A CASSEROLE. DO NOT ASK WHO MADE IT.*
-5. *BEWARE OF A MAN WHO OFFERS TO HELP. ALSO BEWARE OF A MAN WHO DOES NOT.*
-6. *THE TRAIN IS DELAYED. THE TRAIN IS ALSO COMING.*
-8. *YOUR LUCKY NUMBER IS 11:47. IT HAS BEEN SINCE BEFORE YOU WERE BORN.*
+### Fortune Cards
+Sessions 0–3 use the scripted card in each `Session-0N-Prep.md`; any extra draw, and every card from Session 4 on, comes from `00-Canon/Zoltar-Card-Deck.md` (it enforces the S15+ lock on Thorne-flavoured cards). *(The old d8 table was retired 2026-11-28.)*
 
 ## Consequence — the cat
 **Look** — Large, grey, profoundly indifferent. Tag reads CONSEQUENCE.

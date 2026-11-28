@@ -306,7 +306,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Became:** Drawn by nine years of uncleaned sump grime after the cheapskate owner fired his janitor.
 - **Scare / comedy:**
   - **Scare:** The coin-op lights cut out and you hear a slow, wet rasping dragging across the ceiling pipes right above your head.
-  - **Comedy:** The cheapskate owner *actively sabotages the crew* because he hasn't paid a cleaning bill in two years, while Greta invents Form 404-G ("Unsanctioned Sanitary Entity").
+  - **Comedy:** The cheapskate owner *actively sabotages the crew* because he hasn't paid a cleaning bill in two years, while Greta invents a brand-new form ("Unsanctioned Sanitary Entity"; next free number above 140-A, logged in the Forms Register).
 - **Score seed, choice, thread:**
   - **Seed:** A late-night customer got cold-burned reaching into Dryer 6; health department called the Ministry.
   - **Choice:** Bleach the whole laundromat to drive it into the drains (owner goes bankrupt; neighborhood loses its only cheap laundry) *or* relocate it to an abandoned Docks canning plant (Ticks Bio-Containment clock).
@@ -656,7 +656,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Became:** A displaced Subway courier couldn't bear letting small forgotten memories expire in PTOLEMY's ledger, so he canned them at 75 cents each.
 - **Scare / comedy:**
   - **Scare:** A thief jams a crowbar into the coin slot, the dispensing flap snaps open like a jaw, and cold Freon fog pours out around his wrist while something inside pulls steadily.
-  - **Comedy:** Local food-TikTokers livestream "Mystery Soda Reviews" five feet from an Apex scan van while Greta attempts to classify a 1984 can of Tab containing someone's first heartbreak under Form 12-B ("Unlicensed Beverage Containment").
+  - **Comedy:** Local food-TikTokers livestream "Mystery Soda Reviews" five feet from an Apex scan van while Greta attempts to classify a 1984 can of Tab containing someone's first heartbreak under a brand-new form ("Unlicensed Beverage Containment"; next free number above 140-A, logged in the Forms Register).
 - **Score seed, choice, thread:**
   - **Seed:** A burglar vanished waist-deep into a vending machine before bystanders pulled him out frostbitten.
   - **Choice:** Unplug and haul the machine to the Ministry (protects civilians; destroys hundreds of preserved Twice-Born memories) *or* swap the coin mechanism so it only takes Zoltar-style tokens and move it to Harlan's porch (PTOLEMY logs a debt).
@@ -668,7 +668,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 **Where/dread:** **The Overhang** · comic · **Suggested:** Season 1, pick 10 · *Funny*
 - **Three Layers:**
   - **Appears:** Overly polite pairs of pale strangers in identical beige raincoats knocking on Overhang doors with badges from "Municipal Occupancy Verification," asking which bedroom gets coldest at night—and vanishing if a neighbor steps out.
-  - **Is:** Reconnaissance Echoes shed by the Mimic (one entity, many fragments; GM-only) mimicking Ministry audit procedures to map hidden Twice-Born apartments. **Anchor:** Self-filling carbon-copy clipboard carried by the lead inspector. **Weakness:** Demanding their Form 0-A supervisor countersignature breaks their script and forces their ink-stained hollow faces to crack.
+  - **Is:** Reconnaissance Echoes shed by the Mimic (one entity, many fragments; GM-only) mimicking Ministry audit procedures to map hidden Twice-Born apartments. **Anchor:** Self-filling carbon-copy clipboard carried by the lead inspector. **Weakness:** Demanding their a third supervisor countersignature (Form 44-C) breaks their script and forces their ink-stained hollow faces to crack.
   - **Became:** A burned-out Ministry census clerk's discarded audit binder soaked up Mimic Resonance and started running door-to-door sweeps on autopilot.
 - **Scare / comedy:**
   - **Scare:** They smile too wide in the porch light, write down the exact time you woke up this morning without asking, and step backward into a stairwell that doesn't have enough steps.
@@ -677,7 +677,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Seed:** Three Twice-Born families in the Overhang packed bags in panic after "Ministry auditors" visited unannounced.
   - **Choice:** Burn the self-filling clipboard (saves the families; loses proof of who leaked the census list) *or* hand the clipboard to Greta (Greta traces the leak to Kress's desk, but now the Ministry holds the addresses).
   - **Thread:** The carbon-copy list includes Curios & Chronicles with a handwritten note: `CHECK CELLAR RUNES`.
-- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** clutched against the chest of the lead Overhang beige-raincoat inspector · **Slip:** Snatching the self-filling carbon-copy clipboard shatters their overly polite "Municipal Occupancy Verification" cover at once—their too-wide smiles slide sideways off hollow, paper-thin faces, wet blue carbon ink runs from their mouths, and they step backward in unison into stairwells that lack enough steps. · **Speed:** instant · **Menace:** Stripped of bureaucratic script, the Mimic-fragment scrambles hallway door numbers to trap witnesses and lunges with cold, ink-stained hands for anyone holding the census list unless shattered by demanding their Form 0-A supervisor countersignature.
+- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** clutched against the chest of the lead Overhang beige-raincoat inspector · **Slip:** Snatching the self-filling carbon-copy clipboard shatters their overly polite "Municipal Occupancy Verification" cover at once—their too-wide smiles slide sideways off hollow, paper-thin faces, wet blue carbon ink runs from their mouths, and they step backward in unison into stairwells that lack enough steps. · **Speed:** instant · **Menace:** Stripped of bureaucratic script, the Mimic-fragment scrambles hallway door numbers to trap witnesses and lunges with cold, ink-stained hands for anyone holding the census list unless shattered by demanding their a third supervisor countersignature (Form 44-C).
 
 ### #40 The Passport From Nowhere
 **Origin:** *The Man from Taured / John Zegrus* (Modern urban legend, 1954/1960) · [source](https://en.wikipedia.org/wiki/John_Zegrus) · ✅ page supports the core folklore and the claims made on it

@@ -10,7 +10,7 @@ Coin, claims, notable loot, Relics in the vault, Biologicals in cold storage.
 *(Note: Anchor Items live in the `Anchor-Ledger.md`, not here.)*
 
 ## Coin & Stash
-* **Crew Coin:** 0
+* **Crew Coin:** 0 / 8 *(the old bank vault holds 8; a second Vault upgrade = 16)*
 * **Stash (Per PC):** *(Reference PC sheets directly)*
 
 ## Cold Storage 

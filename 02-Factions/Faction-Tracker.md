@@ -11,15 +11,15 @@ Single-page state board. Update after every session. Detail lives in the per-fac
 
 | Faction | Tier | Hold | Standing w/ crew (−3 to +3) | Active threat clocks |
 |---|---|---|---|---|
-| The Ministry | V | strong | 0 | — |
-| Apex Aegis | IV | strong | 0 | — |
+| The Ministry | V | strong | 0 | Ministry Audit 0/4 (🔒 secret until S4) · Kress's Squeeze 0/4 |
+| Apex Aegis | IV | strong | 0 | Acquisition Push 0/6 |
 | The Subway Community | N/A | — | 0 *(no access until the Emmerich score, Session 2)* | — |
-| The Twice-Born *(distributed)* | N/A | — | 0 *(0/3 favors)* | — |
-| The Hunter Underground | varies | — | 0 | — |
+| The Twice-Born *(distributed)* | N/A | — | 0 *(0/3 favors)* | Twice-Born Unease 0/4 |
+| The Hunter Underground | varies | — | 0 | Underground Restlessness 0/4 |
 | The Mimic / The Understudied | unknown | — | unknown — embedded | *(Decay Clock — see `07-Clocks/Active-Clocks.md`)* |
-| Harrow & Sons | I | weak | 0 | — |
-| The Meridian Group | II | strong | 0 | *(40% Apex-owned, most staff don't know)* |
-| Castellan Retrieval | I | weak | 0 | *(hunter is Twice-Born, handler doesn't know)* |
+| Harrow & Sons | I | weak | 0 | Harrow Records Sale 0/4 |
+| The Meridian Group | II | strong | 0 | Meridian Realignment 0/4 *(40% Apex-owned, most staff don't know)* |
+| Castellan Retrieval | I | weak | 0 | Castellan Suspicion 0/4 *(hunter is Twice-Born, handler doesn't know)* |
 | Vantage & Lowe *(Tier I — disappeared)* | 0 | — | — | *(disappeared three months ago — investigation hook; see `Rival-Firms.md`)* |
 
 ## Starting standings (set at Session 0)

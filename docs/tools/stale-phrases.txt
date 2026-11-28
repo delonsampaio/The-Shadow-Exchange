@@ -44,7 +44,13 @@ No payout\. No credit\. :: the mend earns Rep +2; "no payout" only
 Detection \+1; cover story needed :: returning Gerald costs Heat +1, not Detection
 third-floor light :: the theater window is a cyan basement glow
 Gerald stays on his stool until then :: Gerald stays with the crew until after Mara
-six canonical + three optional
-tells 7–9 \(optional\)
-lair's 4-Coin cap
-default to \*\*The Subway Walks\*\*
+six canonical \+ three optional :: all nine tells are planted (GM decision 2026-11-28)
+tells 7–9 \(optional\) :: all nine tells are planted (GM decision 2026-11-28)
+lair's 4-Coin cap :: the old bank vault holds 8 Coin (House Rules, 2026-11-28)
+default to \*\*The Subway Walks\*\* :: the Express Ending fallback follows the Anchor Ledger (2026-11-28)
+Optional Tells 7–9 :: all nine tells are planted (GM decision 2026-11-28)
+plus three optional :: all nine tells are planted (GM decision 2026-11-28)
+Optional tells \(S9 :: all nine tells are planted (GM decision 2026-11-28)
+collapses (?:the disguise )?in 1d6 ?h :: Anchor Cover Rule: cover slips per entity (Three-Layer-Monster.md)
+seizing starts the 1d6-hour clock :: Anchor Cover Rule: cover slips per entity (Three-Layer-Monster.md)
+No comic sting :: stings were dropped (2026-11-24)

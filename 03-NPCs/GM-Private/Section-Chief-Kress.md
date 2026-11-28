@@ -4,7 +4,7 @@ status: active
 classification: GM-PRIVATE — DO NOT SURFACE UNTIL MID-GAME
 faction: The Ministry — Suppression Bureau (Extremist)
 role: The crew's invisible institutional antagonist; the Apex-Ministry link
-first_contact: The crew will not meet Kress directly for several sessions
+first_contact: Name on the binder letterhead Session 7 (never earlier); role Sessions 10–11; in person Session 12+
 ---
 
 # Section Chief Dorian Kress

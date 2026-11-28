@@ -20,19 +20,19 @@ Updated 2026-11-20. Anything I recommend that only you can do (generate an image
 - [ ] `item-hunters-journal.png` close-up (optional; the corkboard image covers it).
 - [x] *(done 2026-11-22)* `location-curios-interior.png` (optional; the shop floor: ATM gag, S1 Beat 1 and Downtime, every recap; prompt in `Pre-Campaign-Image-Prompts.md` → *The Shop Floor*; until then a caption).
 - [x] *(done 2026-11-22)* `location-annex.png` (optional; the upstairs room for Session 0 beat 3f and every downtime scene; prompt in `11-Visuals/Pre-Campaign-Image-Prompts.md` → *The Annex*; until then the TV shows the title card with the caption "The Annex").
-- [x] *(closed 2026-11-22)* Zoltar voice and spoken fortunes: **dropped** (the cards are enough). Foley stings remain optional.
+- [x] *(closed 2026-11-22)* Zoltar voice and spoken fortunes: **dropped** (the cards are enough). Foley stings were dropped too (2026-11-24).
 
 ## Before Session 1
 - [ ] Nothing required: all images and music exist.
-- [ ] Optional stings (nice to have, never required): `music-sting-bernard-scream`, `music-sting-lever-trapdoor`, `music-sting-fortune-card`, `music-sting-shop-bell`, `music-sting-zoltar-whirr`. *(The Zoltar spoken fortunes are dropped.)*
+- [x] *(dropped 2026-11-24: no stings are made)* ~~Optional stings:~~ `music-sting-bernard-scream`, `music-sting-lever-trapdoor`, `music-sting-fortune-card`, `music-sting-shop-bell`, `music-sting-zoltar-whirr`. *(The Zoltar spoken fortunes are dropped.)*
 - [ ] After Session 1: generate the wiki portraits for the NPCs the crew met (Thorne, Bernard, Gerald, and Merton once the collar's fate is known), then publish with the recap.
 
 ## Before Session 2
 - [ ] Nothing required: images (incl. `map-city-s02`, Aldric, the Broker) and music exist.
-- [ ] Optional: `map-subway-schematic.png` (prompt in `Pre-Campaign-Image-Prompts.md`), `music-sting-ptolemy-clasps`, `music-sting-rotary-phone` (Veo, on hold).
+- [x] *(done; stings dropped 2026-11-24)* `map-subway-schematic.png`.
 
 ## Before Session 3
-- [ ] **Required music (Lyria, not Veo):** `music-ashby-approach.mp3`, `music-ashby-interior.mp3`, and the `music-sting-boo` overlay (prompts in `Music-Prompts.md`). *These are the only required assets still missing for Sessions 0–3.*
+- [x] *(done 2026-11-24; the sting was dropped)* **Required music:** `music-ashby-approach.mp3`, `music-ashby-interior.mp3` (prompts in `Music-Prompts.md`). *These are the only required assets still missing for Sessions 0–3.*
 - [ ] Images are done (`map-city-s03`, exterior, Mabel ×2, Agnes, jars; optional interior, needle, Stalls).
 
 ## Gemini second looks (run when you are ready; Claude triages the results)
