@@ -14,7 +14,7 @@ Source: the GM's Session 0 mock findings report (no blockers; 10 medium, the res
 | 7 | Beat 4 layout (nested ask, menu order, redirect list last) | Rebuilt: reserved names and redirects first; Friends → favourite contact → Rivals (stall menu after the ask) → Heirlooms |
 | 8 | Beat 5 double labels | "Player N — SAY … then ASK …" |
 | 9 | 3f upgrade order matters but the table isn't told | Ask "which two, and which one comes first?"; GM note on the order and on asking both follow-ups for Quality + Training |
-| 10 | Favourite contact: civilians have no faction | Default by district: Old City → Harrow & Sons · the Docks → Castellan Retrieval · the Meridian or Fairground → Meridian Group · a hunter or anywhere else → Hunter Underground (**GM may change**) |
+| 10 | Favourite contact: civilians have no faction | Default by district: Old City → Harrow & Sons · the Docks → Castellan Retrieval · the Meridian or Fairground → Meridian Group · a hunter or anywhere else → Hunter Underground (GM confirmed 2026-11-28) |
 | 11 | Beat 2 nickname for Player 3 easy to miss | Moved out of the quote block; spells out who names whom, including Player 1 naming Player 3 |
 | 12 | 4b resist: attribute actions not on hand | SAY lists Insight's four actions; the Table Card now lists all three attributes' actions (PDF rebuilt, still one page) |
 | 13 | 4b 4–5 has two costs; Prowess doesn't fit a torn page | One cost (the customer's glance); resist with Insight |
@@ -45,4 +45,4 @@ Source: the GM's Session 0 mock findings report (no blockers; 10 medium, the res
 
 ## Left as is (with reason)
 - `map-city-s00`: the shop dot sits a little above its label; readable and accepted. The river and the Overhang now match the SAY.
-- 3d: `music-vocal-scanner-station` overlaps the read-aloud about the same voice; the GM approved this on 2026-11-18. Say if it should fire after the read-aloud instead.
+- 3d: `music-vocal-scanner-station` overlaps the read-aloud about the same voice; GM 2026-11-28: it stays, but plays once (`once` mode, no loop).

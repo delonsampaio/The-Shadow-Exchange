@@ -13,10 +13,10 @@ Source: the GM's combined "Mock S0 + S1 findings — fix list" (no blockers). Ev
 | S0-13 | River and Overhang now in the SAY; the shop dot offset left as is (readable) |
 | S0-14 | Line now "bunks for whoever stays too late" |
 | S0-15 | `npc-consequence-push`: grey afternoon light |
-| **S0-16** | **Left as is (GM approved 2026-11-18). GM decision: keep it, or fire the vocal after the read-aloud?** |
+| S0-16 | GM 2026-11-28: keep it under the read-aloud, but play it **once** (`once` mode, no loop); the GM restarts it by hand if wanted |
 | S0-17 | Captions on every Session 0 image cue |
 | S0-18 | Upgrade order asked; GM note on the Quality + Training follow-ups |
-| **S0-19** | **Default by district: Old City → Harrow & Sons · Docks → Castellan · Meridian/Fairground → Meridian Group · otherwise Hunter Underground. GM to confirm or change** |
+| S0-19 | Default by district: Old City → Harrow & Sons · Docks → Castellan · Meridian/Fairground → Meridian Group · otherwise Hunter Underground (GM confirmed 2026-11-28) |
 | S0-20 to S0-27 | Fixed (nickname order, Table Card actions, one resist cost with Insight, district fallback, floor-rule note, `gag` sends full text, card cleared before the questions, Effect line) |
 | S0-29 | Dashboard and Live Ledger during play; tracker files after (Boot §2b) |
 | S0-30 | Moot: stings dropped |

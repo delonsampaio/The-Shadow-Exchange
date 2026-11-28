@@ -248,7 +248,7 @@ runtime: "~2.5–3 hours"
 
 **[IMAGE CUE: location-scanner-station.png]** ✅ *(caption "The Scanner Station"; on the TV for the read-aloud)*
 
-**[MUSIC CUE: music-vocal-scanner-station.mp3]** *(inline — fire it as the read-aloud begins; the voice is part of the scene and the track opens with ~10 s of static. GM decision 2026-11-18)*
+**[MUSIC CUE: music-vocal-scanner-station.mp3]** *(inline — fire it as the read-aloud begins, in **`once` mode** (`fade-switch.sh … once`): it plays through **one time and does not loop**. The voice is part of the scene and the track opens with ~10 s of static. When it ends, leave the silence; the GM restarts it by hand if wanted. GM decisions 2026-11-18 and 2026-11-28)*
 
 > 🔊 **READ ALOUD — PART 4 (Scanner Station only):**
 >
@@ -388,7 +388,7 @@ The crew starts with the lair fixtures above and **Double Bookkeeping** *(custom
 ⏸ **REACTION STOP — next part depends on:** who each player names (check the list above before accepting).
 
 ❓ **ASK THE TABLE — the firm's favourite contact** *(SRD, once all three Friends are named)*: *"Which of the three Friends is the firm's closest ally, the one it would call at 3 a.m.?"* ⏸ **REACTION STOP.**
-🔒 **GM ONLY:** **+1 status** with that contact's faction. **Most Friends are civilians**, so use the firm of the district they live or work in: **Old City → Harrow & Sons · the Docks → Castellan Retrieval · the Meridian or the Fairground → Meridian Group · a fellow hunter, or anywhere else → Hunter Underground.** Then **−1 status** with a rival firm **other than** the one the upgrades or the hunting ground already marked (the SRD's +2/−2 is optional; floor −2: see 3f). If every rival firm is already marked, put it on the one with the mildest mark, never below −2, or skip it: never the Ministry, Apex or the Twice-Born. Log both on the dashboard now (Gags → Firm standings); the Faction-Tracker is written after the session.
+🔒 **GM ONLY:** **+1 status** with that contact's faction. **Most Friends are civilians**, so use the firm of the district they live or work in (GM confirmed 2026-11-28): **Old City → Harrow & Sons · the Docks → Castellan Retrieval · the Meridian or the Fairground → Meridian Group · a fellow hunter, or anywhere else → Hunter Underground.** Then **−1 status** with a rival firm **other than** the one the upgrades or the hunting ground already marked (the SRD's +2/−2 is optional; floor −2: see 3f). If every rival firm is already marked, put it on the one with the mildest mark, never below −2, or skip it: never the Ministry, Apex or the Twice-Born. Log both on the dashboard now (Gags → Firm standings); the Faction-Tracker is written after the session.
 
 ❓ **ASK THE TABLE #2 — Rivals:** *"Now a rival: someone who wants what you have, or would be glad to see you fail. One sentence each — who are they?"*
 🔒 **GM ONLY — Rival stall menu (offer once, only if someone stalls):** a firm that lost a contract to you · an old partner who left on bad terms · a collector who wants what you keep.
