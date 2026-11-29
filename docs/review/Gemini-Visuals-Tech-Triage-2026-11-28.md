@@ -1,0 +1,37 @@
+# Gemini visuals and table-tech review (batch 6): triage, 2026-11-28
+
+Raw report: `Gemini-Visuals-Tech-Raw-2026-11-28.txt`. Every finding was checked against the files or by looking at the image before anything changed (`Gemini-Triage-Protocol.md`). Code changes were tested on scratch copies: TV renders (recap card, missing image, 12-line card, banner, track title), dashboard renders (8 clocks in one row, veil, a bad op, a broken `feed.js`), `push.sh` rejecting bad ops, the AppleScript compiling. Consistency check CLEAN, with the new check H.
+
+| # | Verdict | What was done |
+|---|---|---|
+| V-1 | Accepted | `fade-switch.sh` rewritten: fades QuickTime's own player volume (never the Mac's system volume, which an HDMI output doesn't have and an interrupted fade could leave at 0); a newer call stops an older one still fading. The unused sting overlay mode is gone. Not played here (it would start music on the GM's Mac): GM test in the work queue |
+| V-2 | Accepted | Relative paths made absolute; the path goes to AppleScript as an argument, not pasted into the script |
+| V-3 | Accepted (another way) | The TV shows the track's **public title** from `Wiki-Soundtrack.md` via `player-screen/track-titles.js` (written by the new `docs/tools/tv_track_titles.py`); a track with no row shows no label, so a file name never reaches the TV. Check H fails if the map is out of date |
+| V-4 | Accepted | `wiki-gerald.png` remade with two human hands (Pro) |
+| V-5 | Accepted | `map-city-districts.png` and `-tv.png` deleted (they are in git history) with their old prompt |
+| V-6 | Accepted | Feed-log lines for any secret clock (`sub`, `omen`, `aud`, `cor`) now blur under the veil; secrecy comes from the clock's own `secret` flag |
+| V-7 | Accepted | Tell panel note: before S12 a caught Thorne sows doubt; from S12 it accelerates. Old wording added to `stale-phrases.txt` (check D now also scans the TV, dashboard and handout HTML) |
+| V-8 | Accepted | A `feed.js` that stops parsing turns the dashboard's feed header red; an op the dashboard can't apply is logged in red as NOT APPLIED. `push.sh` now checks every op and id and writes nothing (exit 1, "NOT PUSHED") if one is wrong. Boot §2b says so |
+| V-9 | Accepted | A missing image drops to the dimmed title card under the new caption (never the last place's picture) and is retried on the next `rev` |
+| V-10 | Accepted | `npc-ottilie-brand.png` remade at 2K as an adult (flat sleeve patch, sheathed knife, no barrels or sign); prompt updated |
+| V-11 | Deferred to S4 prep | The five 1K images are only needed from Session 4 on; listed in `ASSET-TODO.md` (re-render at 2K before each first appears) |
+| V-12 | Accepted | `map_pins.py`: the Fairground Grand label is now 38 (rule 9a) and moved clear of the X; the red pins are worked out from the previous stage instead of a hard-coded count. `map-city-s01`–`s03` rebuilt and checked |
+| V-13 | Partly | `wiki-greta-fenn.png` remade (high bun as on the TV image, blank badge; the prompt's "bob" corrected) and `wiki-agnes-pell.png` remade (no tureen, a portrait of its own). **Mabel rejected:** the needle is her public look (NPC file: "hair pinned with a thin silver needle"; it is in her TV image), so the wiki portrait may show it |
+| V-14 | Partly | `music-s01-merton-fight` cover hold set to `never` (the cover shows two men brawling and the collar on the floor). **Harlan's-diner row not added:** the track doesn't exist yet and the table's rule is a row when it is made; the S4 to-do now says so |
+| V-15 | Partly | Player Reference: Tinker doesn't heal without *Physicker*; the GM never rolls *against* you (Entanglements and fortune rolls are the GM's); 0 dots = 2d6 keep lowest; Trauma takes you out of the scene; Wanted sets the dice, Heat the column; the vault holds 8 Coin. Table Card: who rolls, and a "Payoff, Heat, Entanglement" step. Also the players' Quick Start (Tinker) and the lair's Post-Op Table line. **Not added:** the bonus-dice cap and Devil's Bargain, which the Table Card already prints (Gemini missed this); the Player Reference stays shorter |
+| V-16 | Accepted | Handout builder: no extra rules lines, 0.5 in margins (Player Reference 4 → 3 pages), escaped titles, and it now prints the Table Card too. `Hunter-Kit.md` paragraph break. All three PDFs rebuilt and checked (Table Card still one page) |
+| V-17 | Accepted | Card height cap removed; an extra-dense step above 10 lines; the caption hides while a card is up (no doubled "Previously…") |
+| V-18 | Accepted | 8 clocks in one row at 1080p; old `SAVE_VERSION` saves are pruned; Boot §6 resets `feed.js` in step 2, together with the `SAVE_VERSION` bump |
+| V-19 | Accepted | Render tool: banners render at their peak; usage and missing-scene checks; temp dir cleaned; path passed safely to Python; its own Chrome profile; copies the track titles. (Adding the banner style first broke the tool's `sed`, because `#` was also its delimiter: caught by blank test renders, fixed) |
+| V-20 | Accepted | Image and music tools exit 1 when nothing was made and skip an existing file unless `--overwrite`; the image tool warns when 2K comes back smaller; the music tool gets `--allow-vocals` and caps `--n` at 8 |
+| V-21 | Accepted | `wiki_soundtrack.py` escapes titles and stops if ffmpeg is missing; `consistency_check.py` check D scans the HTML, new **check H**: every image/music cue in the preps exists, every cued track has a public title, the TV title map is current |
+| V-22 | Accepted | `_anchors/anchor-crossroads-broker.png` and `anchor-drennick-foss.png` replaced with the fixed images |
+| V-23 | **GM decision** | Harlan Okafor and Dev Mensah are drawn as white men; the prompt left ethnicity open. Not changed: the GM decides (before Session 4) |
+| V-24 | Accepted | `ASSET-TODO.md`: 32 covers, `music-supernatural` listed, full screen is Cmd-Ctrl-F, PC names after Session 0, the S4 gaps; the key-rotation reminder removed (GM's standing instruction). `Image-Style-Migration.md` marked DONE. The four raw takes and the five dropped Zoltar voices moved to `99-Workshop/music-raw/`. Core line 124 was already fixed |
+| V-25 | Partly | Prompts synced to the fixed images (Mara's hidden face, the Broker's case, the Ashby clock at 11:47, the empty Subway alley, Zoltar's card). `Living-Map.md`: S4+ pins go through `map_pins.py`; the regional map gets the style block and the label "Harlan's Diner" (it said "Okafor's Diner"). Not done: prompts for the ten images with no recorded prompt (the images exist) |
+| V-26 | Rejected | Cosmetic specks of text in images that read fine at table distance or at 96 px |
+| Images to remake | Partly | Gerald, Greta, Agnes, Ottilie remade; the maps rebuilt by script; the 2K re-renders wait for S4 prep; Mabel kept; the merton-fight cover held back instead of remade |
+| S4 gaps | Accepted | In `ASSET-TODO.md`: the diner track, both S4 maps, the 2K re-renders, the Harlan and Stalls anchors, the S4 site/creature/prop with the prep |
+| Living-room checklist | Accepted (trimmed) | Seven steps in `docs/Manual-Work-Queue.md` (the music script and dashboard changed, so the fade and the veil need one more test) |
+
+**Incident during testing:** one `push.sh` test ran against the live `dashboard-feed/feed.js` (four test ops). It was restored from git at once, and `SAVE_VERSION` went to `S0-v17` so an open dashboard drops anything it picked up. Reload the dashboard before Session 0.

@@ -1,17 +1,25 @@
 # Manual Work Queue (things that need the GM's hands)
 
-Updated 2026-11-20. Anything I recommend that only you can do (generate an image or audio, print, test hardware, run Gemini, push) goes here, in the order it is needed. Tick items off here; the detailed asset list is `11-Visuals/ASSET-TODO.md`.
+Updated 2026-11-28. Anything I recommend that only you can do (generate an image or audio, print, test hardware, run Gemini, push) goes here, in the order it is needed. Tick items off here; the detailed asset list is `11-Visuals/ASSET-TODO.md`.
 
 **Map images:** none are needed before Session 0 or Session 1 — `map-city-s00` and `map-city-s01` exist and are cued. No new map images are being generated now (GM decision 2026-11-20); the map roadmap in `11-Visuals/Living-Map.md` is a planning list only.
 
 ## Before Session 0 (required)
 - [ ] **Image style change (photoreal to cartoon): run Phase 1 (the style test) in `11-Visuals/Image-Style-Migration.md`, then tell the Co-GM the style letter.** The Co-GM then rewrites all prompts, and we regenerate the images one at a time.
-- [ ] Print the Table Card (`11-Visuals/handouts/Table-Card.pdf`) ×4 (one per player + a spare), plus `11-Visuals/handouts/Player-Reference.pdf` ×3 (4 pages) and `11-Visuals/handouts/Hunter-Kit.pdf` ×3 (1 page; made 2026-11-23 with `docs/tools/make_handout_pdfs.py`; reprint: the Kit gained a free *Instant camera* line, and the Session 1 collar / thimble lines changed), and keep `GM-Cheat-Sheet.md` at your elbow.
+- [ ] Print the Table Card (`11-Visuals/handouts/Table-Card.pdf`) ×4 (one per player + a spare), plus `11-Visuals/handouts/Player-Reference.pdf` ×3 (3 pages; all three PDFs rebuilt 2026-11-28 with rules-wording fixes, so print these, not older copies) and `11-Visuals/handouts/Hunter-Kit.pdf` ×3 (1 page; made 2026-11-23 with `docs/tools/make_handout_pdfs.py`; reprint: the Kit gained a free *Instant camera* line, and the Session 1 collar / thimble lines changed), and keep `GM-Cheat-Sheet.md` at your elbow.
 - [ ] Share the free playbook PDFs from the players' site (*Official Resources*); confirm the three players have read Quick Start and sent their 8 things.
 - [x] Open `GM-Dashboard.html` (F11) and `Player-Screen.html` on the TV (F11 on Windows; Cmd-Ctrl-F on a Mac). The Player Screen should show the title card. *(The dashboard's libraries are now vendored locally in `11-Visuals/vendor/`, so it works offline. Open it once to confirm.)* *(done in the mocks, 2026-11-22/23)*
 - [x] Test `fade-switch.sh` once (QuickTime Player must be allowed to be controlled; macOS may prompt). *(done in the mocks, 2026-11-22/23)*
 - [x] After the mock: reset `player-screen/scene.js` to the title card and `dashboard-feed/feed.js` to its header, and stop the music (the end-of-mock reset). *(done after mock 0 and mock 1)*
 - [x] *(done 2026-11-24: both fine)* **Listen to the two vocal tracks** before they go on the public Soundtrack page: `music-vocal-scanner-station` (Session 0) and `music-vocal-fairground` (Session 1). Their words were generated, so check they give nothing away, then tell the Co-GM to clear them (`11-Visuals/Wiki-Soundtrack.md`, "Track hold"). (`music-vocal-bookshop-radio` is a spare that no session cues; listen to it only if it ever gets played.)
+- [ ] **Living-room tech check (batch 6 review, 2026-11-28).** The music script and the dashboard changed, so run these once:
+  1. Laptop to TV as an **extended** display (not mirrored); turn off display sleep for the night (or run `caffeinate -d` in a spare terminal).
+  2. `Player-Screen.html` on the TV, full screen (Cmd-Ctrl-F); from the couch, check that no edge is cut off.
+  3. Ask the Co-GM for one test scene (image + caption + card + banner), then the reset to the title card.
+  4. Set the Mac's sound output to the TV or speakers you'll use. Ask the Co-GM to play `music-bookshop-loop`, then `music-s00-zoltar-opens once` straight after: the fade is now QuickTime's own volume (it never touches the Mac's volume), so set the room level on the TV/speakers. Allow the macOS prompt if it appears.
+  5. Read two lines aloud over `music-vocal-scanner-station` at table volume: can everyone hear you?
+  6. **Reload `GM-Dashboard.html`** (now `S0-v17`; it starts clean). Press `P`: secret clocks and their log lines blur.
+  7. Click *Copy end-of-session snapshot* once (macOS may ask about the clipboard).
 - [ ] Decide when to **push** (a large set of campaign and site changes is waiting; push only when you say "push").
 
 ## Optional before Session 0 (nice to have)

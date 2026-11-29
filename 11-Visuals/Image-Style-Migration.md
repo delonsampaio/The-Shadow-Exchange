@@ -1,6 +1,6 @@
 ---
 entity_type: Task
-status: OPEN — decided by the GM 2026-11-23: move all campaign images from photoreal to a cartoon style. **Style B (painted storybook noir) chosen 2026-11-23 after the Merton, Gerald and Merton-Surge tests (saved in `_Saved-Images/_style-tests/`); one interior test left (the bookshop, which doubles as the first real image).**
+status: DONE 2026-11-24 (every campaign image is in the painted style; see "Done so far" below) — decided by the GM 2026-11-23: move all campaign images from photoreal to a cartoon style. **Style B (painted storybook noir) chosen 2026-11-23 after the Merton, Gerald and Merton-Surge tests (saved in `_Saved-Images/_style-tests/`); one interior test left (the bookshop, which doubles as the first real image).**
 purpose: "One place for the plan, the order, the rules and the test prompts for the style change. Tick items off here."
 ---
 

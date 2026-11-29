@@ -58,7 +58,7 @@ window.SCENE = {
   image: "_Saved-Images/location-curios-exterior.png",
   caption: "Curios & Chronicles",           // lower-third title
   subcaption: "Old City · raining",          // optional italic line
-  nowPlaying: "music-bookshop-loop",         // cosmetic label; audio is fade-switch.sh
+  nowPlaying: "music-bookshop-loop",         // file name; the TV shows its public title (Wiki-Soundtrack.md); audio is fade-switch.sh
   clocks: [{ name: "Detection", total: 4, cur: 1, color: "#dc2626" }],  // PUBLIC clocks only
   card: null,                                // or { style:"contract"|"newspaper"|"note"|"fortune"|"sign"|"recap", title:"…", lines:["…"], bullets:["…"] }
   crew: null,                                // optional: { heat: 2, coin: 3, rep: 4 } — public crew numbers only; null during scores

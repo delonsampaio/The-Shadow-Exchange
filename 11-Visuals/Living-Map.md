@@ -128,15 +128,15 @@ Keep the thin frame line. 16:9 landscape. No watermark, no logo, no signatures.
 ```
 
 ### Regional map — `map-region-s04.png` *(first time the crew goes outside the city; Harlan's diner)*
-Attach `map-city-s03.png` (or the latest city map).
+Attach `map-city-s03.png` (or the latest city map). Paste the style block from `Image-Style-Guide.md` first; the painted city map is the style reference.
 ```
-Using the attached city map as a reference for the style only, draw a larger REGIONAL map in the same aged-cream-paper, dark-ink, hand-drawn style: the whole city shown as one small walled-looking cluster near the lower-left, with the surrounding countryside beyond it. Show a few main roads running out of the city, small hand-drawn villages, fields, a river or two, a rail line, hills drawn with hatching, and a distant coast at the top right in blue watercolor. Label only: the city as "The City" in the same serif lettering, and one small place on a road leaving the city to the east, drawn as a single tiny building by the roadside with a red X and the small hand-lettered label "Okafor's Diner". Nothing else is labelled.
+Using the attached city map as a reference for the style only, draw a larger REGIONAL map in the same aged-cream-paper, dark-ink, hand-drawn style: the whole city shown as one small walled-looking cluster near the lower-left, with the surrounding countryside beyond it. Show a few main roads running out of the city, small hand-drawn villages, fields, a river or two, a rail line, hills drawn with hatching, and a distant coast at the top right in blue watercolor. Label only: the city as "The City" in the same serif lettering, and one small place on a road leaving the city to the east, drawn as a single tiny building by the roadside with a red X and the small hand-lettered label "Harlan's Diner". Nothing else is labelled.
 The look of a map drawn by someone who knows the roads from driving them. Keep a thin frame line. 16:9 landscape. No compass rose, no legend, no watermark, no logo, no signatures.
 ```
 *(Later regional maps: attach the previous regional map and say "change nothing except", as with the city map.)*
 
 ### S4 and later
-Copy the S3 prompt, attach the previous map, and replace item 2 onward with the new pins from the ledger. Keep "change nothing except" and the exact labels.
+City pins are drawn by `docs/tools/map_pins.py`, never by Gemini (see the note at the top of this section): add the new places to `PINS` and the stage to `STAGES` (labels at size 38 or larger, rule 9a), run it on `_anchors/map-city-s00-base-for-pins.png`, and check the result before saving. The red pins are worked out from the previous stage automatically.
 
 ---
 
@@ -148,7 +148,7 @@ Copy the S3 prompt, attach the previous map, and replace item 2 onward with the 
 | Priority | Map File / Group | Category | What It Must Show | Trigger (When Needed) |
 |---|---|---|---|---|
 | **1 — Every Session** | `map-city-s04.png` … `s28+` | Cumulative City Map | Previous session's map with prior pins re-inked dark brown + new session pins in red (per `Living-Map.md` pin ledger). Never draw the Ring El here. | End of every session (prep for next session) |
-| **2 — Immediate (High)** | `map-region-s04.png` | Regional Map | City small in lower-left, coast top-right, main roads, hatched hills, river, outer rail line, **Okafor's Diner** pinned red (cumulative for later out-of-town pins). | **Session 4** (Harlan's Diner debut) |
+| **2 — Immediate (High)** | `map-region-s04.png` | Regional Map | City small in lower-left, coast top-right, main roads, hatched hills, river, outer rail line, **Harlan's Diner** pinned red (cumulative for later out-of-town pins). | **Session 4** (Harlan's Diner debut) |
 | **3 — High (Score Site Plans)** | `map-site-curios.png` | Site Floor Plan | Cutaway of C&C: Front Shop + Zoltar, 11 iron steps down to 1-floor Containment Suite (Vault, Cold Storage, Post-Op, Scanner, Trophy Wall), 2nd-floor Annex, 3rd-floor Lofts, Roof Hatch. | S1–S4 (for reference / S27 Siege of Old City) |
 | **3 — High (Score Site Plans)** | `map-site-fairground-grand.png` | Site Floor Plan | Lobby, auditorium, backstage, basement (Locker 7), and sunken **pump room** (no second basement!), plus roof access for Bernard. | S1 (or callback score) |
 | **3 — High (Score Site Plans)** | `map-site-ashby-house.png` | Site Floor Plan | 14 Calloway St (parlor, kitchen, stopped clocks, Grief Jars shelf, porch) + 12 Calloway St (Agnes) + Calloway Alley behind. | S3 (or Mini-Arc C callback) |

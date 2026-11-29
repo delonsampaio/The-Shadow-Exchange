@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'><title>The Shadow Exchange · Player Reference</title><style>
-@page { size: letter; margin: 0.55in; }
+@page { size: letter; margin: 0.5in; }
 :root { --amber:#b45309; --ink:#111; --soft:#555; --line:#bbb; }
 * { box-sizing:border-box; }
 body { margin:0; font-family:'Helvetica Neue',Arial,sans-serif; font-size:10.4pt; line-height:1.38; color:var(--ink); }
@@ -13,16 +13,16 @@ p { margin:4px 0; } ul, ol { margin:3px 0; padding-left:20px; } li { margin:2px 
 table { border-collapse:collapse; width:100%; margin:6px 0; break-inside:avoid; }
 th, td { border:1px solid var(--line); text-align:left; vertical-align:top; padding:3px 6px; }
 th { background:#f4efe6; font-size:9pt; text-transform:uppercase; letter-spacing:.05em; }
-hr { border:0; border-top:1px solid var(--line); margin:10px 0; }
+hr { display:none; }   /* the h2 rules already separate sections; the extra lines pushed Player-Reference onto a 4th page */
 blockquote { margin:6px 0; padding:2px 10px; border-left:3px solid var(--amber); color:#333; }
 code { font-family:Menlo,monospace; font-size:9pt; }
-</style></head><body><header><b>Player Reference</b><span>Blades in the Dark for D&D players</span></header><h1>Player Reference — <em>The Shadow Exchange</em></h1>
+</style></head><body><header><b>Player Reference</b><span>Blades in the Dark for D&amp;D players</span></header><h1>Player Reference — <em>The Shadow Exchange</em></h1>
 <p>Print one per player. Keep it next to your character sheet.</p>
 <hr />
 <p><strong>Free official playbook sheets and rules:</strong> see the player site's <em>Official Resources</em> page (links to every playbook PDF and the official rules on bladesinthedark.com).</p>
 <hr />
 <h2>The 12 actions at a glance</h2>
-<p><strong>INSIGHT (thinking):</strong> Hunt (track/shoot) · Study (research/read people) · Survey (spot trouble) · Tinker (gadgets, locks, field surgery). <strong>PROWESS (body):</strong> Finesse (sleight of hand, driving) · Prowl (sneak) · Skirmish (brawl) · Wreck (smash). <strong>RESOLVE (will):</strong> Attune (sense the supernatural) · Command (intimidate) · Consort (friends &amp; contacts) · Sway (lie, charm). <em>(An attribute's rating = how many of its four actions have at least 1 dot.)</em> <em>(Full descriptions in the wiki's Rules and Mechanics page.)</em></p>
+<p><strong>INSIGHT (thinking):</strong> Hunt (track/shoot) · Study (research/read people) · Survey (spot trouble) · Tinker (gadgets, locks; treating wounds needs the Leech's <em>Physicker</em>). <strong>PROWESS (body):</strong> Finesse (sleight of hand, driving) · Prowl (sneak) · Skirmish (brawl) · Wreck (smash). <strong>RESOLVE (will):</strong> Attune (sense the supernatural) · Command (intimidate) · Consort (friends &amp; contacts) · Sway (lie, charm). <em>(An attribute's rating = how many of its four actions have at least 1 dot.)</em> <em>(Full descriptions in the wiki's Rules and Mechanics page.)</em></p>
 <hr />
 <h2>What's different from D&amp;D</h2>
 <p>You play a small monster-hunting firm operating under a government cover-up. The world believes monsters aren't real. They are. You hunt them, catalogue them, sometimes sell their parts on the black market — and you keep the public believing the cover story.</p>
@@ -52,7 +52,7 @@ code { font-family:Menlo,monospace; font-size:9pt; }
 </tr>
 <tr>
 <td>GM rolls vs you</td>
-<td>GM never rolls. All rolls are yours.</td>
+<td>The GM never rolls against you: every action and resistance roll is yours. (The GM rolls only Entanglements and fortune rolls for NPCs and clocks.)</td>
 </tr>
 <tr>
 <td>Loot is loot</td>
@@ -66,7 +66,7 @@ code { font-family:Menlo,monospace; font-size:9pt; }
 <p>You will be in the middle of the heist before you've finished planning. That's the design. Anything you needed to prep — <em>you can flash back to having done it.</em></p>
 <hr />
 <h2>Action rolls</h2>
-<p>Roll a number of <strong>d6</strong> equal to your action rating.</p>
+<p>Roll a number of <strong>d6</strong> equal to your action rating. <strong>0 dots:</strong> roll 2d6 and keep the <em>lowest</em>.</p>
 <table>
 <thead>
 <tr>
@@ -105,7 +105,7 @@ code { font-family:Menlo,monospace; font-size:9pt; }
 <li><strong>Flash back.</strong> Spend 0 / 1 / 2 stress to retroactively have done a thing.</li>
 <li><strong>Desperate = XP.</strong> Every time you roll a <em>desperate</em> action, you mark 1 XP in that action's attribute — win or lose. Daring is rewarded.</li>
 </ul>
-<p>Max stress: <strong>9.</strong> When you hit 9, you take a <strong>Trauma</strong> and reset to 0.</p>
+<p>Max stress: <strong>9.</strong> When you hit 9, you take a <strong>Trauma</strong>, drop out of the current scene, and come back later with Stress at 0.</p>
 <hr />
 <h2>Trauma</h2>
 <p>Trauma is <em>good</em> mechanically. You earn XP for playing it in a way that hurts your character's interests. Don't avoid it — play into it.</p>
@@ -136,7 +136,7 @@ code { font-family:Menlo,monospace; font-size:9pt; }
 <li><strong>Indulge Vice</strong> — roll your <em>lowest</em> attribute; clear Stress equal to your highest die. Overindulge = trouble. <em>(This is one of your two.)</em></li>
 <li><strong>Acquire Asset</strong> · <strong>Long-Term Project</strong> · <strong>Reduce Heat</strong> · <strong>Recover</strong> · <strong>Train</strong></li>
 </ul>
-<p>Plus: an <strong>Entanglement</strong> is rolled after every score (your Heat decides how bad it can get).</p>
+<p>Plus: an <strong>Entanglement</strong> is rolled after every score (your Wanted level sets the dice; your Heat sets how bad it can get).</p>
 <p>This is where character growth happens. <em>Don't skip downtime.</em></p>
 <hr />
 <h2>What the GM will keep saying</h2>
@@ -167,6 +167,6 @@ code { font-family:Menlo,monospace; font-size:9pt; }
 <h2>Your Lair — Curios &amp; Chronicles</h2>
 <p>Your characters know this space before Session 0. See the player site's <strong>Our Lair</strong> page for the full tour.</p>
 <p><strong>The Front Shop:</strong> The public bookstore (a former savings bank). Rotary phone, reading chair, cat named Consequence. Real books, real cover. An old Zoltar fortune-teller machine in the back corner — unplugged for decades; push the crew's coin sequence and the wall behind him slides open.</p>
-<p><strong>The Containment Suite (behind Zoltar):</strong> eleven iron steps down into one long, cold room — Post-Op Table, Hunter's Journal, Scanner Station (shortwave radios + a Resonance detector, two-block radius, green lamp always on), Trophy Wall, Cold Storage Locker (keeps things cold), Lead-Lined Vault (Resonance-dark storage; combination known to the full crew), and the <strong>Wall of Rules</strong>.</p>
+<p><strong>The Containment Suite (behind Zoltar):</strong> eleven iron steps down into one long, cold room — Post-Op Table, Hunter's Journal, Scanner Station (shortwave radios + a Resonance detector, two-block radius, green lamp always on), Trophy Wall, Cold Storage Locker (keeps things cold), Lead-Lined Vault (Resonance-dark storage, and the crew's Coin, up to 8; combination known to the full crew), and the <strong>Wall of Rules</strong>.</p>
 <p><strong>Upstairs:</strong> the Annex (kitchenette, armchairs) and the Lofts (three bunks).</p>
 <p>Your characters have worked here for two years. Ask the GM about any object in the shop — you would know what it does.</p></body></html>

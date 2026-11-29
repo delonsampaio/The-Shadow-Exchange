@@ -1,73 +1,53 @@
 #!/bin/bash
-# fade-switch.sh — fade out, switch track in QuickTime Player, fade back in
-# Usage: bash fade-switch.sh "path/to/track.mp3" [auto|loop|once]
-# STINGS (name contains "sting": SFX, spoken lines, comic stings) OVERLAY the playing scene music — the loop is never interrupted.
-# Every other track is a scene song: it LOOPS until the next fade-switch (replacing the previous track).
+# fade-switch.sh — fade out the playing track, switch track in QuickTime Player, fade the new one in.
+# Usage: bash fade-switch.sh "path/to/track.mp3" [once]
+# Every track LOOPS until the next fade-switch, unless the cue says `once` (plays one time, then silence).
+# The fade uses QuickTime's own player volume, never the Mac's system volume: an HDMI/TV output has no
+# system volume, and an interrupted fade can't leave the Mac muted. Set the room volume on the TV/speakers.
+# (Stings and sound effects were dropped 2026-11-24, so there is no overlay mode any more.)
 
-NEW_TRACK="$1"
-[ -f "$NEW_TRACK" ] || { echo "Missing track: $NEW_TRACK (the current music keeps playing)" >&2; exit 1; }
-MODE="${2:-auto}"   # auto | loop | once | overlay   (auto: stings overlay; every other track loops)
+[ -n "$1" ] || { echo "Usage: bash fade-switch.sh <track.mp3> [once]" >&2; exit 2; }
+[ -f "$1" ] || { echo "Missing track: $1 (the current music keeps playing)" >&2; exit 1; }
+NEW_TRACK="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")"   # QuickTime needs an absolute path
+LOOP=true; [ "$2" = "once" ] && LOOP=false
 
-# --- OVERLAY: any file with "sting" in its name (SFX, spoken lines, comic stings) is laid OVER the
-# scene music. The loop keeps playing (ramped down to ~4% while the sting plays so the two never clash, then ramped back up) — it is
-# never stopped, so no "music back" is needed. If nothing is playing, the sting just plays alone.
-IS_STING=false
-case "$(basename "$NEW_TRACK")" in *sting*) IS_STING=true ;; esac
-if [ "$MODE" = "overlay" ] || { [ "$MODE" = "auto" ] && [ "$IS_STING" = true ]; }; then
-  (
-    PREV=$(osascript -e 'tell application "System Events" to set r to (exists process "QuickTime Player")' -e 'if r then' -e 'tell application "QuickTime Player"' -e 'if (count of documents) > 0 then return audio volume of document 1' -e 'end tell' -e 'end if' -e 'return "none"' 2>/dev/null)
-    if [ -n "$PREV" ] && [ "$PREV" != "none" ]; then
-      # ramp the loop DOWN to ~4% (0.4 s), play the sting alone, ramp the loop back UP (1 s)
-      for f in 0.7 0.4 0.2 0.04; do
-        osascript -e "tell application \"QuickTime Player\" to set audio volume of document 1 to $(python3 -c "print(round($PREV*$f,3))")" 2>/dev/null
-      done
-      afplay "$NEW_TRACK"
-      for f in 0.2 0.45 0.7 1.0; do
-        osascript -e "tell application \"QuickTime Player\" to set audio volume of document 1 to $(python3 -c "print(round($PREV*$f,3))")" 2>/dev/null
-        sleep 0.25
-      done
-    else
-      afplay "$NEW_TRACK"
-    fi
-  ) >/dev/null 2>&1 &
-  disown 2>/dev/null
-  exit 0
-fi
-LOOP=true
-[ "$MODE" = "once" ] && LOOP=false   # explicit override only; scene songs always loop
-STEPS=8
-INTERVAL=0.08
-
-# Get current system volume
-CURRENT_VOL=$(osascript -e "output volume of (get volume settings)")
-
-# Fade out
-for i in $(seq "$STEPS" -1 0); do
-    VOL=$(( CURRENT_VOL * i / STEPS ))
-    osascript -e "set volume output volume $VOL"
-    sleep "$INTERVAL"
-done
+# One switch at a time: a newer call stops an older one that is still fading.
+PIDF="${TMPDIR:-/tmp}/shadow-fade-switch.pid"
+OLD=$(cat "$PIDF" 2>/dev/null)
+if [ -n "$OLD" ] && [ "$OLD" != "$$" ]; then pkill -P "$OLD" 2>/dev/null; kill "$OLD" 2>/dev/null; fi
+echo $$ > "$PIDF"
+trap '[ "$(cat "$PIDF" 2>/dev/null)" = "$$" ] && rm -f "$PIDF"' EXIT
 
 # Make sure QuickTime Player is running (AppleScript alone can fail with -600 if it was quit)
 if ! pgrep -x "QuickTime Player" >/dev/null; then open -g -a "QuickTime Player"; sleep 2; fi
 
-# Open new track in QuickTime Player (looping, minimized)
-osascript << APPLESCRIPT
-tell application "QuickTime Player"
-    close every document
-    open POSIX file "$NEW_TRACK"
+osascript - "$NEW_TRACK" "$LOOP" <<'APPLESCRIPT'
+on run argv
+  set trackFile to POSIX file (item 1 of argv)
+  set doLoop to ((item 2 of argv) is "true")
+  tell application "QuickTime Player"
+    if (count of documents) > 0 then
+      try
+        set v to audio volume of document 1
+        repeat with i from 7 to 0 by -1
+          set audio volume of document 1 to v * i / 8
+          delay 0.08
+        end repeat
+      end try
+    end if
+    close every document saving no
+    open trackFile
     delay 1
-    set looping of document 1 to $LOOP
+    set looping of document 1 to doLoop
+    set audio volume of document 1 to 0
     play document 1
-    set miniaturized of window 1 to true
-end tell
+    try
+      set miniaturized of window 1 to true
+    end try
+    repeat with i from 1 to 8
+      set audio volume of document 1 to i / 8
+      delay 0.08
+    end repeat
+  end tell
+end run
 APPLESCRIPT
-
-# Fade in
-for i in $(seq 0 "$STEPS"); do
-    VOL=$(( CURRENT_VOL * i / STEPS ))
-    osascript -e "set volume output volume $VOL"
-    sleep "$INTERVAL"
-done
-
-osascript -e "set volume output volume $CURRENT_VOL"

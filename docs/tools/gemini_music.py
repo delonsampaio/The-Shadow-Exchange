@@ -75,25 +75,34 @@ def main():
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--name", required=True)
     ap.add_argument("--model", default="full", choices=list(MODELS), help="full = lyria-3.5 (default, minutes long); clip = fixed 30 s only; pro = redo if not good enough")
-    ap.add_argument("--n", type=int, default=1, help="number of candidates (a, b, c ...); default one, redo with --model pro if not good enough")
+    ap.add_argument("--n", type=int, default=1, choices=range(1, 9), help="number of candidates a-h; default one, redo with --model pro if not good enough")
+    ap.add_argument("--allow-vocals", action="store_true", help="for vocal tracks: don't prepend the strictly-instrumental instruction")
+    ap.add_argument("--overwrite", action="store_true", help="replace an existing candidate file of the same name")
     a = ap.parse_args()
 
     key = load_key()
-    prompt = PREFIX + open(a.prompt_file, encoding="utf-8").read().strip()
+    prompt = ("" if a.allow_vocals else PREFIX) + open(a.prompt_file, encoding="utf-8").read().strip()
+    ok = 0
     os.makedirs(a.out_dir, exist_ok=True)
     for i in range(a.n):
         tag = "abcdefgh"[i]
+        path = os.path.join(a.out_dir, "%s-%s.mp3" % (a.name, tag))
+        if os.path.exists(path) and not a.overwrite:
+            print("%s SKIPPED: %s exists (pass --overwrite to replace it)" % (tag, path))
+            continue
         try:
             audio, text = generate(key, MODELS[a.model], prompt)
         except Exception as e:
             print("%s FAILED: %s" % (tag, str(e).replace(key, "<key>")[:500]))
             continue
-        path = os.path.join(a.out_dir, "%s-%s.mp3" % (a.name, tag))
         open(path, "wb").write(audio)
+        ok += 1
         d = duration(path)
         print("%s ok: %s  %.0f KB  %s" % (tag, path, len(audio) / 1024.0, ("%.1f s" % d) if d else "duration n/a"))
         if text.strip():
             print("   returned text (check for lyrics): " + text.strip()[:200].replace("\n", " | "))
+    if not ok:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

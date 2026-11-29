@@ -15,7 +15,7 @@ Print one per player. Keep it next to your character sheet.
 ---
 
 ## The 12 actions at a glance
-**INSIGHT (thinking):** Hunt (track/shoot) · Study (research/read people) · Survey (spot trouble) · Tinker (gadgets, locks, field surgery). **PROWESS (body):** Finesse (sleight of hand, driving) · Prowl (sneak) · Skirmish (brawl) · Wreck (smash). **RESOLVE (will):** Attune (sense the supernatural) · Command (intimidate) · Consort (friends & contacts) · Sway (lie, charm). *(An attribute's rating = how many of its four actions have at least 1 dot.)* *(Full descriptions in the wiki's Rules and Mechanics page.)*
+**INSIGHT (thinking):** Hunt (track/shoot) · Study (research/read people) · Survey (spot trouble) · Tinker (gadgets, locks; treating wounds needs the Leech's *Physicker*). **PROWESS (body):** Finesse (sleight of hand, driving) · Prowl (sneak) · Skirmish (brawl) · Wreck (smash). **RESOLVE (will):** Attune (sense the supernatural) · Command (intimidate) · Consort (friends & contacts) · Sway (lie, charm). *(An attribute's rating = how many of its four actions have at least 1 dot.)* *(Full descriptions in the wiki's Rules and Mechanics page.)*
 
 ---
 
@@ -29,7 +29,7 @@ You play a small monster-hunting firm operating under a government cover-up. The
 | HP attrition | **Stress** (rerolls / pushes / resistance) and **Harm** (slow). |
 | Class features and spell slots | **Action ratings** (broad categories) and **special abilities** (playbook). |
 | Plan before acting | **Engagement roll** drops you into the score. Plan retroactively via flashback. |
-| GM rolls vs you | GM never rolls. All rolls are yours. |
+| GM rolls vs you | The GM never rolls against you: every action and resistance roll is yours. (The GM rolls only Entanglements and fortune rolls for NPCs and clocks.) |
 | Loot is loot | Some loot has a name. The Anchor Item of a disguised monster *is* a person's tether to the human world. **Biologicals** are perishable monster parts and **Relics** are cursed objects with powers: sell them, use one once on a score (bring one kept item per job), or trade and bribe with them. Anchors are never sold. |
 
 ---
@@ -44,7 +44,7 @@ You will be in the middle of the heist before you've finished planning. That's t
 
 ## Action rolls
 
-Roll a number of **d6** equal to your action rating.
+Roll a number of **d6** equal to your action rating. **0 dots:** roll 2d6 and keep the *lowest*.
 
 | Highest die | Result |
 |---|---|
@@ -69,7 +69,7 @@ Stress is your reroll currency. Spend it to:
 - **Flash back.** Spend 0 / 1 / 2 stress to retroactively have done a thing.
 - **Desperate = XP.** Every time you roll a *desperate* action, you mark 1 XP in that action's attribute — win or lose. Daring is rewarded.
 
-Max stress: **9.** When you hit 9, you take a **Trauma** and reset to 0.
+Max stress: **9.** When you hit 9, you take a **Trauma**, drop out of the current scene, and come back later with Stress at 0.
 
 ---
 
@@ -114,7 +114,7 @@ Each PC gets **two free downtime activities** (extras cost 1 Coin or 1 Rep). Cho
 - **Indulge Vice** — roll your *lowest* attribute; clear Stress equal to your highest die. Overindulge = trouble. *(This is one of your two.)*
 - **Acquire Asset** · **Long-Term Project** · **Reduce Heat** · **Recover** · **Train**
 
-Plus: an **Entanglement** is rolled after every score (your Heat decides how bad it can get).
+Plus: an **Entanglement** is rolled after every score (your Wanted level sets the dice; your Heat sets how bad it can get).
 
 This is where character growth happens. *Don't skip downtime.*
 
@@ -158,7 +158,7 @@ Your characters know this space before Session 0. See the player site's **Our La
 
 **The Front Shop:** The public bookstore (a former savings bank). Rotary phone, reading chair, cat named Consequence. Real books, real cover. An old Zoltar fortune-teller machine in the back corner — unplugged for decades; push the crew's coin sequence and the wall behind him slides open.
 
-**The Containment Suite (behind Zoltar):** eleven iron steps down into one long, cold room — Post-Op Table, Hunter's Journal, Scanner Station (shortwave radios + a Resonance detector, two-block radius, green lamp always on), Trophy Wall, Cold Storage Locker (keeps things cold), Lead-Lined Vault (Resonance-dark storage; combination known to the full crew), and the **Wall of Rules**.
+**The Containment Suite (behind Zoltar):** eleven iron steps down into one long, cold room — Post-Op Table, Hunter's Journal, Scanner Station (shortwave radios + a Resonance detector, two-block radius, green lamp always on), Trophy Wall, Cold Storage Locker (keeps things cold), Lead-Lined Vault (Resonance-dark storage, and the crew's Coin, up to 8; combination known to the full crew), and the **Wall of Rules**.
 
 **Upstairs:** the Annex (kitchenette, armchairs) and the Lofts (three bunks).
 

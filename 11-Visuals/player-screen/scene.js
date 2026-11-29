@@ -3,7 +3,7 @@
 //
 // image      : path relative to 11-Visuals/  e.g. "_Saved-Images/location-curios-exterior.png"  (null = title card)
 // caption    : lower-third title (location / NPC name); subcaption = optional italic line
-// nowPlaying : track filename shown small bottom-right (cosmetic only — audio is played by fade-switch.sh)
+// nowPlaying : track file name; the TV shows its PUBLIC title from track-titles.js (no row = no label). Audio is played by fade-switch.sh
 // clocks     : PUBLIC clocks only — [{ name, total, cur, color }]   (never the Omen)
 // card       : null | { style: "contract"|"newspaper"|"note"|"fortune"|"sign"|"recap", title, lines:[...], bullets:[...] }
 //              ("recap" = session-start "Previously…": 1–2 short lines + max 2 bullets, from the PUBLIC player recap only. Keep every card to ~8 short lines — long cards spill.)

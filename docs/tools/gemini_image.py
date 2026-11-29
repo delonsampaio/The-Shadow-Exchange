@@ -84,6 +84,7 @@ def main():
     ap.add_argument("--name", required=True)
     ap.add_argument("--aspect", default="16:9", help="16:9 or 3:2 etc.")
     ap.add_argument("--size", default="1K", help="1K or 2K")
+    ap.add_argument("--overwrite", action="store_true", help="replace an existing candidate file of the same name")
     ap.add_argument("--models", default="flash", help="comma list from: pro, flash (default: one cheap Flash image; redo with pro if it is not good enough)")
     a = ap.parse_args()
 
@@ -91,15 +92,24 @@ def main():
     prompt = open(a.prompt_file, encoding="utf-8").read().strip()
     os.makedirs(a.out_dir, exist_ok=True)
 
+    ok = 0
     for tag in [t.strip() for t in a.models.split(",") if t.strip()]:
+        path = os.path.join(a.out_dir, "%s-%s.png" % (a.name, tag))
+        if os.path.exists(path) and not a.overwrite:
+            print("%s SKIPPED: %s exists (pass --overwrite to replace it)" % (tag, path))
+            continue
         try:
             img = generate(key, MODELS[tag], prompt, a.ref, a.aspect, a.size)
         except Exception as e:  # never leak the key
             print("%s FAILED: %s" % (tag, str(e).replace(key, "<key>")[:500]))
             continue
-        path = os.path.join(a.out_dir, "%s-%s.png" % (a.name, tag))
         img.save(path)
+        ok += 1
         print("%s ok: %s  %dx%d" % (tag, path, img.width, img.height))
+        if a.size.upper() == "2K" and img.width < 2000:
+            print("   WARNING: asked for 2K but got %dx%d; TV scenes need 2K (try --models pro)" % (img.width, img.height))
+    if not ok:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

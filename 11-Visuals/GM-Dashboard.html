@@ -22,7 +22,8 @@
 
     // Bump SAVE_VERSION whenever the INIT_* constants below are updated at end of session.
     // The dashboard auto-saves to this browser; a refresh will NOT lose state mid-session.
-    const SAVE_VERSION = 'S0-v16';
+    const SAVE_VERSION = 'S0-v17';
+    try { Object.keys(localStorage).filter(k => k.startsWith('se_') && !k.startsWith('se_' + SAVE_VERSION + '_')).forEach(k => localStorage.removeItem(k)); } catch (e) {}   // drop old versions' saves
     function usePersist(key, init) {
       const k = 'se_' + SAVE_VERSION + '_' + key;
       const [v, setV] = useState(() => {
@@ -297,6 +298,7 @@
 
       // ── Live feed from the Co-GM (dashboard-feed/feed.js) ─────────────────────
       const [feedLog, setFeedLog] = usePersist('feedlog', []);
+      const [feedErr, setFeedErr] = useState(false);
       const [scene, setScene] = usePersist('scene', { beat: '—', title: 'Waiting for the session to start', next: '' });
       const describe = (o) => o.note || ({
         scene: `Now: ${o.beat !== undefined ? o.beat : ''} ${o.title !== undefined ? o.title : ''}${o.next ? ' → next ' + o.next : ''}`,
@@ -314,6 +316,20 @@
         anchor_status: `${o.name} → ${ANCHOR_STATUSES[o.status]}`,
         gag: `Note: ${o.label || o.id}`
       }[o.op] || o.op);
+      // A mistyped op must never fail silently: it is logged in red and not applied (push.sh rejects most of these first).
+      const opProblem = (o) => {
+        const pcOk = INIT_PCS.some(p => p.id === o.pc);
+        switch (o.op) {
+          case 'crew':    return Object.prototype.hasOwnProperty.call(INIT_CREW, o.key) ? null : 'unknown crew key "' + o.key + '"';
+          case 'clock':   return INIT_CLOCKS.some(c => c.id === o.id) ? null : 'unknown clock id "' + o.id + '"';
+          case 'stress': case 'harm': case 'pc': case 'pcinfo': return pcOk ? null : 'unknown pc ' + o.pc;
+          case 'tell':    return INIT_TELLS.some(t => t.id === o.id) ? null : 'unknown tell id ' + o.id;
+          case 'taught':  return INIT_TAUGHT.some(t => t.id === o.id) ? null : 'unknown taught id "' + o.id + '"';
+          case 'faction': return INIT_FACTIONS.some(f => f.id === o.id) ? null : 'unknown faction id ' + o.id;
+          case 'gag': case 'anchor_add': case 'anchor_status': case 'npc_add': case 'scene': return null;
+          default:        return 'unknown op "' + o.op + '"';
+        }
+      };
       const applyOp = (o) => {
         const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
         switch (o.op) {
@@ -339,15 +355,17 @@
         const poll = () => {
           const sc = document.createElement('script');
           sc.src = 'dashboard-feed/feed.js?t=' + Date.now();
+          window.DASH_FEED = null;                       // a feed.js that fails to run leaves this null instead of the old ops
           sc.onload = () => {
             try {
+              setFeedErr(!(window.DASH_FEED && Array.isArray(window.DASH_FEED.ops)));
               const ops = (window.DASH_FEED && window.DASH_FEED.ops) || [];
               let last = 0; try { last = parseInt(localStorage.getItem(seqKey) || '0', 10); } catch (e) {}
               const maxSeq = ops.reduce((m, o) => Math.max(m, o.seq || 0), 0);
               if (maxSeq < last) { last = 0; try { localStorage.setItem(seqKey, '0'); } catch (e) {} }   // feed.js was reset
               const fresh = ops.filter(o => o.seq > last).sort((a, b) => a.seq - b.seq);
               if (fresh.length) {
-                fresh.forEach(applyOp);
+                fresh.forEach(o => { if (!opProblem(o)) applyOp(o); });
                 try { localStorage.setItem(seqKey, String(fresh[fresh.length - 1].seq)); } catch (e) {}
                 const t = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
                 const touched = {};
@@ -361,16 +379,18 @@
                   else if (o.op === 'faction') touched['faction:' + o.id] = 1;
                 });
                 setFlash(touched); setTimeout(() => setFlash({}), 3500);
-                const entries = [...fresh].reverse().map(o => ({
-                  t, secret: o.op === 'tell' || o.id === 'omen' || o.pattern !== undefined || o.stage !== undefined,
-                  text: describe(o)
-                }));
+                const entries = [...fresh].reverse().map(o => {
+                  const bad = opProblem(o);
+                  return { t, bad: !!bad,
+                    secret: o.op === 'tell' || (o.op === 'clock' && INIT_CLOCKS.some(c => c.id === o.id && c.secret)) || o.pattern !== undefined || o.stage !== undefined,
+                    text: bad ? '⚠ NOT APPLIED (' + bad + '): ' + describe(o) : describe(o) };
+                });
                 setFeedLog(p => [...entries, ...p].slice(0, 60));
               }
             } catch (e) {}
             sc.remove();
           };
-          sc.onerror = () => sc.remove();
+          sc.onerror = () => { setFeedErr(true); sc.remove(); };
           document.head.appendChild(sc);
         };
         poll(); const id = setInterval(poll, 2000); return () => clearInterval(id);
@@ -527,16 +547,20 @@
             <section>
               <div className="bg-zinc-900/30 border border-emerald-900/40 rounded-xl p-3 h-full max-h-32 overflow-y-auto">
                 <div className="flex items-center justify-between mb-1">
-                  <span className="text-[12px] font-black uppercase tracking-[0.2em] text-emerald-400 flex items-center gap-1.5">
-                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> Co-GM Updates · live
-                  </span>
+                  {feedErr
+                    ? <span className="text-[12px] font-black uppercase tracking-[0.2em] text-red-400 flex items-center gap-1.5">
+                        <span className="w-2 h-2 rounded-full bg-red-500" /> ⚠ feed.js broken: tell the Co-GM
+                      </span>
+                    : <span className="text-[12px] font-black uppercase tracking-[0.2em] text-emerald-400 flex items-center gap-1.5">
+                        <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> Co-GM Updates · live
+                      </span>}
                   <span className="text-[11px] font-mono text-zinc-500">{feedLog[0] ? 'Last: ' + feedLog[0].t : 'Idle'}</span>
                 </div>
                 {feedLog.length === 0 && <p className="text-[13px] font-mono text-zinc-500 italic">Waiting for Co-GM feed ops…</p>}
                 {feedLog.map((f, i) => (
                   <div key={i} className="flex gap-2 text-[13px] font-mono leading-snug">
                     <span className="text-zinc-500 flex-shrink-0">{f.t}</span>
-                    <span className={`${i === 0 ? 'text-emerald-300 font-bold' : 'text-zinc-400'} ${f.secret ? veilCls : ''}`}>{f.text}</span>
+                    <span className={`${f.bad ? 'text-red-400 font-bold' : i === 0 ? 'text-emerald-300 font-bold' : 'text-zinc-400'} ${f.secret ? veilCls : ''}`}>{f.text}</span>
                   </div>
                 ))}
               </div>
@@ -602,7 +626,7 @@
 
               <section className="lg:col-span-7">
                 <h2 className="text-[12px] font-black uppercase tracking-[0.2em] text-zinc-500 mb-2">Active Clocks</h2>
-                <div className="grid grid-cols-4 lg:grid-cols-7 gap-2">
+                <div className="grid grid-cols-4 xl:grid-cols-8 gap-2">
                   {clocks.map(c => <Clock key={c.id} c={c} onSet={setClock} hot={!!flash['clock:' + c.id]} veilCls={veilCls} />)}
                 </div>
                 <div className="mt-3">
@@ -733,7 +757,7 @@
         </button>
       </div>
     ))}
-    <p className="text-[12px] text-zinc-500 font-mono pt-1">Caught ≥3 and told someone → the Understudied accelerates.</p>
+    <p className="text-[12px] text-zinc-500 font-mono pt-1">Caught ≥3 + told someone: before S12 it sows doubt (clean Apex scan + a real tip); from S12 it accelerates.</p>
   </div>
 </section>
             <section>

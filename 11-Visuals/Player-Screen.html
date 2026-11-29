@@ -56,7 +56,7 @@
   #card { position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
     background:rgba(0,0,0,.62); opacity:0; pointer-events:none; transition:opacity .6s; }
   #card.show { opacity:1; }
-  .sheet { max-width:62vw; max-height:80vh; padding:5vh 4vw; box-shadow:0 20px 80px #000; transform:rotate(-1.2deg);
+  .sheet { max-width:62vw; padding:5vh 4vw; box-shadow:0 20px 80px #000; transform:rotate(-1.2deg);
     animation: land .55s cubic-bezier(.2,.9,.3,1.2); }
   @keyframes land { from { transform:translateY(30px) rotate(-5deg); opacity:0 } to { transform:rotate(-1.2deg); opacity:1 } }
   .sheet h1 { margin:0 0 2vh; font-size:4vh; letter-spacing:.06em; }
@@ -70,6 +70,8 @@
   .sheet.note p, .sheet.note h1 { font-family:inherit; }
   .sheet.note p { font-size:3.4vh; }
   .sheet.dense p { font-size:2.3vh; margin:.7vh 0; } .sheet.dense h1 { font-size:3.2vh; }
+  .sheet.xdense { padding:3vh 3vw; } .sheet.xdense p, .sheet.xdense ul { font-size:1.9vh; margin:.4vh 0; line-height:1.3; } .sheet.xdense h1 { font-size:2.8vh; margin-bottom:1vh; }
+  body.card-open #caption { opacity:0; }   /* a card replaces the caption; never show both */
   .sheet.fortune { background:#2a0f3a; color:#fbbf24; border:.8vh double #fbbf24; text-align:center; max-width:44vw; }
   .sheet.fortune h1 { font-size:3vh; letter-spacing:.3em; }
   .sheet.fortune p { font-size:3.2vh; font-weight:700; letter-spacing:.06em; }
@@ -113,6 +115,7 @@
   <div id="np"></div>
   <div id="card"></div>
   <div id="banner"></div>
+<script src="player-screen/track-titles.js"></script>
 
 <script>
 /* ---- config ---- */
@@ -141,7 +144,13 @@ function setImage(src){
     const olds = [...stage.children].filter(c => c !== l);
     olds.forEach(o => { o.classList.remove('show'); setTimeout(() => o.remove(), 1600); });
   };
-  probe.onerror = () => { console.warn('Player Screen: missing image', src); };   // keep the current picture
+  probe.onerror = () => {                           // missing or unreadable: never leave the last place's picture up
+    console.warn('Player Screen: missing image', src);
+    if(tok !== imgTok) return;
+    lastImg = '__retry__';                           // the next rev retries the same file
+    [...stage.children].forEach(c => c.classList.remove('show'));
+    $('blank').style.opacity = $('caption').classList.contains('show') ? .25 : 1;
+  };
   probe.src = src;
 }
 
@@ -159,12 +168,13 @@ function drawClock(c){
 
 function setCard(card){
   const el = $('card');
-  if(!card){ el.classList.remove('show'); return; }
+  if(!card){ el.classList.remove('show'); document.body.classList.remove('card-open'); return; }
   const lines = (card.lines || []).map(l => `<p>${esc(l)}</p>`).join('');
   const bullets = (card.bullets || []).length ? `<ul>${card.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : '';
-  const dense = ((card.lines||[]).length + (card.bullets||[]).length > 7 || (card.title||'').length > 40) ? ' dense' : '';
+  const n = (card.lines||[]).length + (card.bullets||[]).length;
+  const dense = n > 10 ? ' xdense' : (n > 7 || (card.title||'').length > 40) ? ' dense' : '';
   el.innerHTML = `<div class="sheet ${esc(card.style || 'contract')}${dense}">${card.title ? `<h1>${esc(card.title)}</h1>` : ''}${lines}${bullets}</div>`;
-  el.classList.add('show');
+  el.classList.add('show'); document.body.classList.add('card-open');
 }
 
 function popBanner(text){
@@ -189,7 +199,8 @@ function apply(s){
     cw.innerHTML = `<div><div class="k">Heat</div><div class="v${cr.heat >= 6 ? ' hot' : ''}">${num(cr.heat)}</div></div><div><div class="k">Coin</div><div class="v">${num(cr.coin)}</div></div><div><div class="k">Rep</div><div class="v">${num(cr.rep)}</div></div>`;
     cw.classList.add('show');
   } else cw.classList.remove('show');
-  const np = $('np'); if(s.nowPlaying){ const t = '♪ ' + s.nowPlaying.replace(/^music-/, '').replace(/\.mp3$/, '').replace(/-/g, ' ').replace(/\bloop\b/i, '').trim(); if(np.textContent !== t){ np.textContent = t; np.classList.remove('dim'); clearTimeout(window._npT); window._npT = setTimeout(() => np.classList.add('dim'), 15000); } np.classList.add('show'); } else np.classList.remove('show');
+  const np = $('np'), title = s.nowPlaying && (window.TRACK_TITLES || {})[s.nowPlaying.replace(/\.mp3$/, '')];   // public titles only, never the file name
+  if(title){ const t = '♪ ' + title; if(np.textContent !== t){ np.textContent = t; np.classList.remove('dim'); clearTimeout(window._npT); window._npT = setTimeout(() => np.classList.add('dim'), 15000); } np.classList.add('show'); } else np.classList.remove('show');
   const ck = JSON.stringify(s.card || null);
   if(ck !== lastCard){ lastCard = ck; setCard(s.card || null); } // don't re-animate an unchanged card
   const bk = s.banner ? (s.banner + '|' + (s.bannerId || 0)) : null;

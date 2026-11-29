@@ -25,7 +25,7 @@ Google's Gemini API terms (checked 2026-11-24): Google claims no ownership of ge
 | music-theater-loop | The Fairground Grand | S1 | — | — | |
 | music-s01-mertons-locker | The Locker | S1 | — | — | |
 | music-s01-true-form-reveal | Night Shift | S1 | — | outcome | the cover shows the collar in his hands |
-| music-s01-merton-fight | Lights Out | S1 | — | — | |
+| music-s01-merton-fight | Lights Out | S1 | — | never | the cover shows two men brawling and the collar on the floor, not the stage Surge |
 | music-aftermath | Afterwards | S1 | — | — | |
 | music-s01-the-choice | The Choice | S1 | — | outcome | the cover shows the collar beside a jar |
 | music-s01-elias-thorne | The Stage Door | S1 | — | never | the cover doubles him in a reflection, which hints at his secret |

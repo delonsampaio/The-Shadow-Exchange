@@ -8,6 +8,9 @@ Checks (exit 1 if any fail):
   E. no secret word from docs/tools/spoiler-words.txt appears in the players' site
   F. comedy beats in the preps are labelled read-aloud
   G. no canon NPC name (03-NPCs/NPC-Index.md) appears in 10-Generators/Names-and-Looks.md
+  H. every image/music cue in the Session 0-9 preps exists; every cued track has a public title; the TV's
+     track-title map (player-screen/track-titles.js) matches 11-Visuals/Wiki-Soundtrack.md
+(D also scans the TV, the dashboard and the printed handouts' HTML.)
 """
 import os, re, sys
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'))
@@ -66,7 +69,9 @@ report('C. files not named in 00-Canon/File-Index.md',cm)
 sp=[]
 sf=os.path.join(ROOT,'docs/tools/stale-phrases.txt')
 phr=[l.rstrip('\n').split(' :: ',1) for l in open(sf,encoding='utf-8') if l.strip() and not l.startswith('#')]
-for p in files:
+html_files=[os.path.join(ROOT,'11-Visuals',f) for f in ('GM-Dashboard.html','Player-Screen.html')]
+html_files+=[os.path.join(ROOT,'11-Visuals/handouts',f) for f in sorted(os.listdir(os.path.join(ROOT,'11-Visuals/handouts'))) if f.endswith('.html')]
+for p in files+[h for h in html_files if os.path.exists(h)]:
     if rel(p).startswith('docs/tools'): continue
     txt=open(p,encoding='utf-8',errors='ignore').read()
     for ph in phr:
@@ -111,5 +116,21 @@ if os.path.exists(gen):
             for w in re.findall(r"[A-Z][a-z]{3,}",l.split(':**',1)[-1].split('*(')[0]):
                 if w in canon: gn.append(f'10-Generators/Names-and-Looks.md: {w}')
 report('G. canon NPC names in the random-name generator',gn)
+# H. cues point at real files; the TV shows public titles, never file names
+hc=[]
+titles={m.group(1) for m in re.finditer(r'^\|\s*(music-[a-z0-9-]+)\s*\|',open(os.path.join(ROOT,'11-Visuals/Wiki-Soundtrack.md'),encoding='utf-8').read(),re.M)}
+for n in range(0,10):
+    pth=os.path.join(ROOT,f'05-Sessions/Session-0{n}-Prep.md')
+    if not os.path.exists(pth): continue
+    for i,l in enumerate(open(pth,encoding='utf-8').read().split('\n')):
+        if '❌' in l or 'not yet' in l: continue
+        for kind,f in re.findall(r'\[(IMAGE|MUSIC) CUE:\s*([A-Za-z0-9._-]+\.(?:png|mp3))',l):
+            d='11-Visuals/_Saved-Images' if kind=='IMAGE' else '11-Visuals/_Saved-Music'
+            if not os.path.exists(os.path.join(ROOT,d,f)): hc.append(f'{rel(pth)}:{i+1}: {f} is not in {d}')
+            elif kind=='MUSIC' and f[:-4] not in titles: hc.append(f'{rel(pth)}:{i+1}: {f} has no row in 11-Visuals/Wiki-Soundtrack.md (the TV would show no title)')
+import subprocess
+if subprocess.run([sys.executable,'-I',os.path.join(ROOT,'docs/tools/tv_track_titles.py'),'--check']).returncode:
+    hc.append('11-Visuals/player-screen/track-titles.js is out of date: run python3 -I docs/tools/tv_track_titles.py')
+report('H. cue files and TV track titles',sorted(set(hc)))
 print('\nRESULT:','CLEAN' if bad==0 else f'{bad} issue(s)')
 sys.exit(1 if bad else 0)

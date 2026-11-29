@@ -16,7 +16,9 @@ Run with the venv that has pillow (ffmpeg must be on PATH):
 Never run it for a mock. It changes only the players' repo; nothing is committed.
 """
 import argparse
+import html
 import os
+import shutil
 import re
 import subprocess
 import sys
@@ -92,6 +94,8 @@ def main():
         blocks.append((name, row["title"], src, cover if use_cover else None))
         print("add   %s as \"%s\"%s" % (name, row["title"], "" if use_cover else "  (no cover: %s)" % (hold if os.path.exists(cover) else "missing")))
 
+    if not shutil.which("ffmpeg"):
+        problems.append("ffmpeg is not on PATH (it makes the web copies of the tracks)")
     if problems:
         print("\nNOT DONE. Fix these first:\n  " + "\n  ".join(problems))
         sys.exit(1)
@@ -115,7 +119,7 @@ def main():
             img = '<img src="../assets/music/cover-%s.jpg" alt="" width="96" height="96" loading="lazy">' % name.removeprefix("music-")
         out.append('<div class="track">%s<div><strong>%s</strong><br>'
                    '<audio controls preload="none" src="../assets/music/%s.mp3"></audio></div></div>'
-                   % (img, title, name))
+                   % (img, html.escape(title), name))
         print("wrote %s (%.1f MB)" % (os.path.relpath(dst, a.players), os.path.getsize(dst) / 1e6))
     section = "\n".join(out[1:]) + "\n"
     first = re.search(r"^## Session ", page, re.M)

@@ -24,12 +24,13 @@ INK_EDGE = {RED: (112, 14, 18), BROWN: (52, 28, 14)}
 
 # name: (X centre, label centre, label lines, label font size)
 PINS = {
-    "fairground_grand": ((1620, 700), (1405, 692), ["THE FAIRGROUND", "GRAND"], 28),
+    "fairground_grand": ((1620, 700), (1365, 668), ["THE FAIRGROUND", "GRAND"], 38),
     "emmerich": ((1955, 865), (2215, 862), ["EMMERICH &", "DAUGHTER"], 38),
     "eastern_pier": ((2441, 1239), (2585, 1160), ["EASTERN", "PIER"], 38),
     "ashby_house": ((1843, 198), (1990, 178), ["ASHBY", "HOUSE"], 38),
 }
-# stage -> pins in order of arrival
+# stage -> pins in order of arrival; a stage's red pins are the ones the previous stage didn't have.
+# Labels are never smaller than 38 (Living-Map rule 9a).
 STAGES = {
     "s01": ["fairground_grand"],
     "s02": ["fairground_grand", "emmerich"],
@@ -88,18 +89,21 @@ def draw_label(img, lines, cx, cy, size):
     img.alpha_composite(txt)
 
 
-def build(base_path, pins):
+def new_pins(stage):
+    order = list(STAGES)
+    prev = set(STAGES[order[order.index(stage) - 1]]) if order.index(stage) else set()
+    return set(STAGES[stage]) - prev
+
+
+def build(base_path, pins, new=None):
     img = Image.open(base_path).convert("RGBA")
-    for i, name in enumerate(pins):
-        newest = i >= len(pins) - NEW_COUNT.get(len(pins), 1)
+    new = set(pins[-1:]) if new is None else new
+    for name in pins:
+        newest = name in new
         (xc, yc), (lx, ly), lines, size = PINS[name]
         draw_x(img, xc, yc, RED if newest else BROWN, seed=sum(ord(c) for c in name))
         draw_label(img, lines, lx, ly, size)
     return img.convert("RGB")
-
-
-# how many of the last pins in a stage are new (red)
-NEW_COUNT = {1: 1, 2: 1, 4: 2}
 
 
 def main():
@@ -111,7 +115,7 @@ def main():
     os.makedirs(a.out_dir, exist_ok=True)
     for st in a.stages.split(","):
         out = os.path.join(a.out_dir, "map-city-%s.png" % st)
-        build(a.base, STAGES[st]).save(out)
+        build(a.base, STAGES[st], new_pins(st)).save(out)
         print("wrote", out)
 
 

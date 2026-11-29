@@ -219,7 +219,7 @@ Save as: `npc-mara-halliday.png`
 
 ```
 A young woman in a worn canvas jacket pausing at a rain-slicked street corner at night, three-quarter frame. A canvas bag over one shoulder. A small notebook open in her hand, not being written in — she is looking at something just outside the right edge of the frame with an expression that is calculating, not frightened.
-Amber streetlamp from the left creating warm sidelight on her face and the open notebook page. Rain on her jacket shoulders. The street behind her receding in cold blue and reflective wet pavement. Her expression is clearly lit — this is the moment a pattern clicks into place.
+Seen from behind and slightly to one side: her face is never shown (the saved image keeps it hidden; her look is revealed later). Amber streetlamp from the left lights the open notebook page. Rain on her jacket shoulders. The street ahead of her recedes in cold blue and reflective wet pavement — this is the moment a pattern clicks into place.
 Worn canvas jacket with fieldwork stains at the elbows and cuffs, notebook pages with dense small handwriting visible at the edges but not readable, damp hair, the posture of someone who has just found the thread and is deciding whether to pull it. Curiosity that has just become something more dangerous than curiosity.
 Clean composition, no text, no watermarks, no signatures.
 ```
@@ -299,7 +299,7 @@ Save as: `npc-crossroads-broker.png`
 *(Revised 2026-11-20: 16:9, explicitly ordinary — his one Session 2 line carries the menace — and tied to the Subway hall.)*
 
 ```
-A wide 16:9 landscape. A man in a gray suit and narrow tie sits alone in a back booth of a large underground hall, facing the camera. A drink stands on the table in front of him, untouched, with condensation forming on the glass. He is looking up and slightly to one side, towards someone approaching. His expression is that of someone who knows how this conversation ends, has had it before, and has no impatience about it. He is a perfectly ordinary-looking man of no particular age, with neat grey-brown hair and a calm, open face; nothing about him looks sinister, supernatural or dramatic.
+A wide 16:9 landscape. A man in a gray suit and narrow tie sits alone in a back booth of a large underground hall, facing the camera. A closed, worn leather attaché case lies on the table in front of him, one hand resting beside it (no drink). He is looking up and slightly to one side, towards someone approaching. His expression is that of someone who knows how this conversation ends, has had it before, and has no impatience about it. He is a perfectly ordinary-looking man of no particular age, with neat grey-brown hair and a calm, open face; nothing about him looks sinister, supernatural or dramatic.
 A single warm lamp above the booth, focused like a booth lamp. The hall behind him is darker and less defined, with a faint cool green light at a distance and a few vague figures far off. His face is fully and evenly lit, with no shadows hiding his expression. The untouched drink catches the lamp's reflection.
 A gray suit with the slight sheen of fabric that has held its press for forty years, a narrow tie of a period that has passed, the condensation ring beginning on the table beneath the glass, hands resting flat on the table, not clasped, not tense. Calm authority that predates the room. A man who arrived before the idea of this meeting existed.
 Clean composition, no text, no watermarks, no logos, no signatures.
@@ -347,15 +347,7 @@ Clean composition, no text, no watermarks, no signatures.
 
 ## Maps
 
-### City District Overview
-Save as: `map-city-districts.png`
-
-```
-A hand-drawn city map filling the full frame — five districts labeled in clean serif type: Old City (narrow historic street grid), The Meridian (glass tower district), The Fairground District (theaters and entertainment), The Docks (industrial waterfront), The Overhang (dense residential). A small precise dot marking one location in Old City. The map drawn as if by someone who knows the city from the inside rather than from above.
-Flat document lighting — as if photographed on a light table, slight amber warmth to the aged paper. Ink rendering dark and clear. Paper texture visible across the surface.
-Aged paper with slight yellowing at the edges and fold lines, ink lines with varying weight suggesting the map was drawn in multiple sessions over time, muted amber and grey color palette with occasional cool blue for water features along the Docks edge. No compass rose — the city doesn't need one. A document that is official in format and personal in execution.
-Clean composition, no text, no watermarks, no signatures.
-```
+The city maps (`map-city-base.png`, `map-city-s00` … `s03`) and their prompts live in `Living-Map.md`; pins are drawn by `docs/tools/map_pins.py`. The old `map-city-districts*.png` were retired and deleted (2026-11-28).
 
 ---
 
@@ -382,7 +374,7 @@ Save as: `location-ashby-interior.png`
 Using the room in the attached image as the exact reference — the same floral wallpaper, the same carved wooden armchair with its upholstered back, the same wicker knitting basket with yarn and needles, the same floor lamp, bookshelves, framed black-and-white photographs, lace doilies and curtains — create a wide 16:9 landscape image of this Victorian parlor with nobody in it, as it looks to someone just stepping through the door. The room feels frozen in the mid-1980s. A mantelpiece clock on the mantel is stopped. The armchair by the window has its knitting basket beside it, the needles mid-row, as if someone stepped away and will return. On a small side table, a tea tray with two cups, one with a little steam rising. Bookshelves along one wall.
 Warm, low interior light: the floor lamp in one corner, amber-toned, casting soft shadows, with the tint of the room warmer than in the attached image. The clock's glass face catches the lamp. The steam from the one cup is backlit by the lamp.
 Heavy fabric textures — curtains, upholstery, a braided rug — all maintained and clean, nothing neglected. Amber and cream palette with dark wood. The room has been kept as if someone intends to return.
-Clean composition, no readable text, no clock numbers or hands legible, no watermarks, no logos, no signatures.
+Clean composition, no readable text, every clock shows its hands at 11:47 (the saved image was repainted to 11:47), no watermarks, no logos, no signatures.
 ```
 
 ---
@@ -470,7 +462,7 @@ Clean composition, no other legible text, no real city names, no watermarks, no 
 ### The Subway Entrance — the Railing in the Alley *(Session 2 — the big reveal)*
 Save as: `location-subway-entrance.png`
 ```
-A narrow city alley at dusk in a wide 16:9 composition, viewed from the street end looking toward a dead end of wet brick. Near the far end, a waist-high green-painted iron railing is set into the concrete and leads down a steep stairwell into darkness. Above the stairwell, a sign tiled in white ceramic, in the style of an old municipal subway station from the 1920s, reads "LINE 0 — ETHEREAL EXPRESS". In the middle distance, a businessman in a dark suit, seen from behind, walks at full stride with a phone to his ear straight through the railing and the sign, slightly translucent where the iron passes through him, completely unaware. The alley is otherwise empty and ordinary: a dumpster, a downspout, a puddle.
+A narrow city alley at dusk in a wide 16:9 composition, viewed from the street end looking toward a dead end of wet brick. Near the far end, a waist-high green-painted iron railing is set into the concrete and leads down a steep stairwell into darkness. Above the stairwell, a sign tiled in white ceramic, in the style of an old municipal subway station from the 1920s, reads "LINE 0 — ETHEREAL EXPRESS". The alley is empty (no people; the walk-through figure was removed in batch 3) and ordinary: a dumpster, a downspout, a puddle.
 The only real light is a flat sodium-orange streetlamp behind the camera, lighting the brick and the wet concrete. The railing and the sign receive almost none of it. They look lit from within, with a cold, sourceless green on the tile that lights nothing around it. The green is faint and exact, not a glow or fog.
 Cold-painted iron with tiny rust freckles, white tiles with hairline cracks and no manufacturer's mark, wet brick, a slick of orange reflections on the concrete. Green-white sign against orange dusk. A thing that should not be here, looking like it has always been.
 Clean composition; the only legible text is the white-tile sign reading LINE 0 — ETHEREAL EXPRESS; no other text, no watermarks, no signatures.
@@ -488,7 +480,7 @@ Clean composition, no text, no watermarks, no signatures.
 ### Zoltar — The Machine *(Session 0, beat 3b — on the TV during the read-aloud)*
 Save as: `location-zoltar-machine.png`
 ```
-A tall, floor-standing fortune-teller booth, roughly seven feet high and about the width of a phone box — taller than a grown man — shown full-length from its base to its carved pediment, standing flush against a plain plaster wall in the back corner of a dusty second-hand bookshop. Shot from a wide, slightly low angle at roughly standing eye level, pulled back far enough to show the wooden floorboards, the booth's heavy plinth base, and the full height of the wall above it. Behind the front glass: a robed automaton in a turban with a painted beard, seated, brass hands resting on a velvet pedestal where fortune cards used to lie, glass eyes facing the viewer. Below the glass, a hip-height panel with a narrow brass coin slot giving off a very thin green glow and an empty card tray. The wall behind the booth is smooth and seamless except for a faint vertical seam on either side of the booth, as if the whole wall could slide back. An unplugged power cord coils on the floor. Atlases are stacked beside it, small and ordinary against the booth's height, and a bookshelf with hand-lettered OCCULT and FOLKLORE labels stands to one side.
+A tall, floor-standing fortune-teller booth, roughly seven feet high and about the width of a phone box — taller than a grown man — shown full-length from its base to its carved pediment, standing flush against a plain plaster wall in the back corner of a dusty second-hand bookshop. Shot from a wide, slightly low angle at roughly standing eye level, pulled back far enough to show the wooden floorboards, the booth's heavy plinth base, and the full height of the wall above it. Behind the front glass: a robed automaton in a turban with a painted beard, seated, brass hands resting on a velvet pedestal where fortune cards used to lie, glass eyes facing the viewer. Below the glass, a hip-height panel with a narrow brass coin slot giving off a very thin green glow and a small card tray; inside the glass, one fortune card lies on the velvet in front of the figure's hands. The wall behind the booth is smooth and seamless except for a faint vertical seam on either side of the booth, as if the whole wall could slide back. An unplugged power cord coils on the floor. Atlases are stacked beside it, small and ordinary against the booth's height, and a bookshelf with hand-lettered OCCULT and FOLKLORE labels stands to one side.
 A single warm amber lamp from the bookshop behind the viewer, casting a soft pool on the glass and leaving the corners dark. A thin, steady line of green light along the coin slot — the only green in the frame. Dust motes drift in the amber light. Faint reflections of bookshelves ripple across the glass front.
 Cracked and flaking paint on the automaton's cheeks, a hand-painted beard with individual strokes visible, brass fingers worn bright where hands once rested, sun-faded red velvet, thick dust on the glass with one clean finger-streak near the slot, curling old gold lettering on the booth's frame too worn to read. A fortune that has not been told yet. Wry, patient, slightly menacing — a machine that has been waiting to be asked.
 Clean composition, no text, no watermarks, no signatures.
@@ -630,9 +622,9 @@ Clean composition, no text, no watermarks, no signatures.
 ```
 Save as: `npc-ottilie-brand.png`
 ```
-A sunny, reckless young hunter in a battered canvas jacket leaning on a Subway pillar and grinning, a pocket notebook (her scorecard) in one hand, a worn hunting knife and a sprig of dried herbs at her belt.
-Warm amber from a café stall beside her; cold green Subway light behind.
-Scuffed boots, a patch on her sleeve (a small brass lantern), an expression of happy competition. A person who keeps score and means it kindly.
+A sunny, reckless hunter in her mid-twenties (a grown adult: adult proportions and face, freckles, a long red braid) in a battered khaki canvas jacket, leaning on a cracked green-tiled Subway pillar and grinning, a small closed pocket notebook (her scorecard) in one hand, a leather-sheathed hunting knife and a sprig of dried herbs at her belt.
+Warm amber from a small unlettered wooden coffee stall beside her (no barrels, no sign); cold green Subway light and tiled arches behind.
+Scuffed boots, a FLAT embroidered cloth patch of a brass lantern on her sleeve, an expression of happy competition. *(Remade 2026-11-28 with Pro at 2K: the first version read as a child.)* A person who keeps score and means it kindly.
 Clean composition, no text, no watermarks, no signatures.
 ```
 
@@ -701,10 +693,10 @@ Clean composition, no text, no watermarks, no signatures. (All handwriting is ab
 
 ### Greta Fenn — wiki portrait  *(generate FIRST — this fixes her face for every later image)*
 **Consistency workflow:** generate this portrait until you love it. Then **stay in the same Gemini chat**, attach this portrait, and generate the bookshop scene below with *"Use this woman as the character reference — same face, hair, glasses, red pen and coat."* Re-attach the portrait for any later Greta image.
-**Greta look block (reuse verbatim in every Greta prompt):** a woman in her mid-fifties with a neat, chin-length silver-grey bob with a side part; a long, lined, intelligent face with straight dark eyebrows and a firm, patient mouth; thin brass-rimmed reading glasses hanging on a black cord on her chest; a red pen tucked behind one ear; a Ministry badge on a lanyard with the photo and print too small to read; a heavy double-breasted Ministry-grey wool coat with wide notched lapels and dark buttons; a wooden clipboard.
+**Greta look block (reuse verbatim in every Greta prompt):** a woman in her mid-fifties with silver-grey hair in a high, neat knotted bun (as in `npc-greta-fenn.png`, the image the table sees first; attach it); a long, lined, intelligent face with straight dark eyebrows and a firm, patient mouth; thin brass-rimmed reading glasses hanging on a black cord on her chest; a red pen tucked behind one ear; a plain clip-on badge with no lettering; a heavy double-breasted Ministry-grey wool coat with wide notched lapels and dark buttons; a wooden clipboard.
 Save as: `wiki-greta-fenn.png`
 ```
-A 3:2 landscape waist-up portrait of a woman in her mid-fifties with a neat, chin-length silver-grey bob with a side part; a long, lined, intelligent face with straight dark eyebrows and a firm, patient mouth; thin brass-rimmed reading glasses hanging on a black cord on her chest; a red pen tucked behind one ear; a Ministry badge on a lanyard with the photo and print too small to read; a heavy double-breasted Ministry-grey wool coat with wide notched lapels and dark buttons; a wooden clipboard. She holds the clipboard against her chest with both hands and faces the viewer with the calm, slightly weary expression of someone who has found everything manageable. Subject centered, head about one-third from the top. Plain softly-lit pale institutional wall behind her, nothing else in frame, no props that carry plot.
+A 3:2 landscape waist-up portrait of a woman in her mid-fifties with silver-grey hair in a high, neat knotted bun (as in `npc-greta-fenn.png`, the image the table sees first; attach it); a long, lined, intelligent face with straight dark eyebrows and a firm, patient mouth; thin brass-rimmed reading glasses hanging on a black cord on her chest; a red pen tucked behind one ear; a plain clip-on badge with no lettering; a heavy double-breasted Ministry-grey wool coat with wide notched lapels and dark buttons; a wooden clipboard. She holds the clipboard against her chest with both hands and faces the viewer with the calm, slightly weary expression of someone who has found everything manageable. Subject centered, head about one-third from the top. Plain softly-lit pale institutional wall behind her, nothing else in frame, no props that carry plot.
 Soft flat overcast-window light from the left, even on her face, gentle shadow on the right. No dramatic lighting.
 Wool coat with a faint nap, the lanyard slightly twisted, a pen clipped to the clipboard, a faint crease between the eyebrows. Professional detachment as a complete worldview.
 Clean composition, no text, no watermarks, no signatures.

@@ -39,7 +39,7 @@ last_updated: 2026-11-28
 
 | Tag in prep file | What you do |
 |---|---|
-| *Every music cue* | Also set `nowPlaying` in `scene.js` to the new file name in the same change, and bump `rev`, or the TV label goes stale. |
+| *Every music cue* | Also set `nowPlaying` in `scene.js` to the new file name in the same change, and bump `rev`, or the TV label goes stale. The TV shows the track's **public title** from `Wiki-Soundtrack.md` (via `player-screen/track-titles.js`), never the file name; a track with no row shows no label. |
 | `[MUSIC CUE: file.mp3]` *(no marker)* | **Wait for the GM to say "go"** (they've finished reading aloud), then fire it. Never in the same response as the text it follows. **A cue placed at the top of a beat** (above the beat's first text, or marked "on 'go'" / "switch when … ends") fires on the "go" that opens that beat, in the same response as the beat's text. |
 | `[MUSIC CUE: file.mp3]` marked **(inline)**, "fire now", "start before", "start just before the read-aloud", "on the first line" | Fire it **first**, then present the text in the same response. No "go" pause. |
 | `[IMAGE CUE: file.png]` | Same timing as music. **How:** (a) `Read` the image for the GM's private preview; (b) update `11-Visuals/player-screen/scene.js` (see Core → *Player Screen — Live TV Protocol*). **Never leave a stale image up:** when the location changes and the Run Sheet has no image for the new place, set `image: null` and a `caption` for the new place (title-card look). |
@@ -92,7 +92,7 @@ bash "…/11-Visuals/dashboard-feed/push.sh" \
   '{"op":"scene","beat":"3a","title":"The Shop","next":"Coin Code → Zoltar opens","note":"Now: Beat 3a — The Shop"}' \
   '{"op":"clock","id":"det","value":1,"note":"Detection 1/4"}'
 ```
-The dashboard polls every 2 s, applies each op once, and shows a **"Co-GM Updates · live"** log (plus a **Now / Next** bar) so the GM sees what changed. **One `push.sh` call per beat** — batch all that beat's ops in it.
+The dashboard polls every 2 s, applies each op once, and shows a **"Co-GM Updates · live"** log (plus a **Now / Next** bar) so the GM sees what changed. **One `push.sh` call per beat** — batch all that beat's ops in it. `push.sh` checks every op and id first: if it prints **NOT PUSHED**, nothing was written; fix the op and push again. The dashboard logs anything it can't apply in red, and its header turns red if `feed.js` stops parsing.
 
 **Do it at these moments (event → ops):**
 
@@ -231,14 +231,14 @@ The Co-GM can make an image through the Gemini API (`docs/tools/gemini_image.py`
 
 0. *(Finished sessions only; a Pause runs Ritual §0b and nothing else in this section.)* Run `00-Canon/End-of-Session-Ritual.md` first (the Zoltar card fires at the close, before XP; XP every session from S1; the three-minute retrospective), then continue. Also update `03-NPCs/NPC-Index.md` (who was met, who died).
 1. Ask the GM for final values (Heat/Coin/Rep/Tier, PC Stress/Harm, clocks, Thorne tells planted/caught, gags, **mechanics taught — introduced vs understood**). **Shortcut:** the dashboard footer has a **“Copy end-of-session snapshot”** button — ask the GM to press it and paste the JSON; it captures any manual clicks you couldn't see.
-2. `GM-Dashboard.html`: update `INIT_*` constants; **bump `SAVE_VERSION`**.
+2. `GM-Dashboard.html`: update `INIT_*` constants; **bump `SAVE_VERSION`**, and in the same step **reset `dashboard-feed/feed.js` to its header only** (the 3 comment lines + `window.DASH_FEED = { ops: [] };`); otherwise a dashboard reload replays the old ops onto the new state.
 3. `05-Sessions/Campaign-Current-State.md`; `07-Clocks/Active-Clocks.md`; `08-Loot-and-Anchors/Anchor-Ledger.md` + `Inventory.md`; `02-Factions/Faction-Tracker.md`; `09-Threads/*` (tells, plants); `Campaign-Arc.md` (check triggers).
 4. **Update the living map** (`11-Visuals/Living-Map.md`): add the next session's pins to the ledger and give the GM the Gemini prompt for `map-city-s(N+1).png`; name the file on that prep's Run Sheet.
 4a. **Propagate every change (always):** work down `05-Sessions/Live-Ledger.md` with `00-Canon/Change-Propagation-Map.md` (each change → every file that mentions it, in order, including File-Index, Dictionary, NPC-Index, Score-Catalog). Then run **`python3 -I docs/tools/consistency_check.py`** and fix everything it reports until it prints CLEAN. Say in one line what you updated, what the check said, and what is NOT PUSHED. Then clear the ledger.
 4a-ii. The Night Log row is written in the Ritual (§1b); don't ask its questions twice.
 4b. **Generate the next session's Cold Open** (spec: `00-Canon/End-of-Session-Ritual.md` §4) into the prep file.
 5. **Update the player-facing wiki** — follow `00-Canon/Wiki-Update-Protocol.md` exactly: draft the recap in `Public-Wiki/Session-Recaps/`, run the **spoiler check**, then add the recap + update `Session-Recaps`, `The-Anchor-Ledger`, `Known-Contacts` (and `Our-Lair` / `Home` if changed), plus the session's tracks on the Soundtrack page, the newest map on Our Map, the recap banner and any Anchor cards (protocol §3c–3f), in `The-Shadow-Exchange-Players/docs/` (the player website; a push republishes it). Push only if the GM asks.
-6. Reset `player-screen/scene.js` to the title card (`rev` + 1) **and reset `dashboard-feed/feed.js` to its header only (the 3 comment lines + `window.DASH_FEED = { ops: [] };`)** (after you've written the confirmed final values into the `INIT_*` constants and bumped `SAVE_VERSION`).
+6. Reset `player-screen/scene.js` to the title card (`rev` + 1). (`feed.js` was already reset in step 2.)
 7. Commit: `chore: update state after session N` (**only** if the GM asks to commit).
 
 *(Where things live: `CLAUDE.md` → "Find things fast" and `00-Canon/File-Index.md`.)*

@@ -74,9 +74,9 @@ last_updated: 2026-11-28
 ## Screens, images, music
 | I need… | Read |
 |---|---|
-| TV scene control | `11-Visuals/player-screen/scene.js`, `Player-Screen.html` |
+| TV scene control | `11-Visuals/player-screen/scene.js`, `Player-Screen.html`; the TV's track titles: `11-Visuals/player-screen/track-titles.js` (made by `docs/tools/tv_track_titles.py` from `Wiki-Soundtrack.md`) |
 | GM dashboard feed | `11-Visuals/dashboard-feed/feed.js`, `GM-Dashboard.html` |
-| The map and its pins | `11-Visuals/Living-Map.md` |
+| The map and its pins | `11-Visuals/Living-Map.md`; pins are drawn by `docs/tools/map_pins.py` |
 | The photoreal-to-cartoon image change (plan, test prompts, order) | `11-Visuals/Image-Style-Migration.md` |
 | The image style (the style block, rules, how to keep characters consistent) | `11-Visuals/Image-Style-Guide.md` |
 | Missing images/music | `11-Visuals/ASSET-TODO.md`, `Music-Prompts.md`; saved assets in `_Saved-Images/`, `_Saved-Music/` |

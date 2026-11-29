@@ -166,7 +166,7 @@ Painted storybook-noir illustration: gouache and ink, visible brushwork, thick d
 ## 13. Gerald the dog — wiki portrait  → `wiki-gerald.png`   *(publish only after the crew has seen his hands, Session 1)*
 (Attach `npc-gerald-dog.png`.)
 ```
-Using the bulldog in the attached image as the exact character — the same fawn English bulldog with two pale human hands where his front paws should be — create a 3:2 landscape portrait of him sitting very upright, facing the viewer with an expression of great sincerity and goodwill, one human hand raised in a polite wave and the other resting on his knee. Subject centered, head about one-third from the top. Plain softly-lit warm cream wall behind him, nothing else in frame — no stool, no basement, no ghost light, no props that carry plot.
+Using the bulldog in the attached image as the exact character — the same fawn English bulldog with TWO PALE HUMAN HANDS where his front paws should be (five fingers each; his back legs stay dog legs; the first version drew plain paws, so say it twice) — create a 3:2 landscape portrait of him sitting very upright, facing the viewer with an expression of great sincerity and goodwill, one human hand raised in a polite wave and the other resting on his knee. Subject centered, head about one-third from the top. Plain softly-lit warm cream wall behind him, nothing else in frame — no stool, no basement, no ghost light, no props that carry plot.
 Soft warm even light from the front-left, gentle shadow on the right.
 Folded skin on the brow, careful human knuckles with a faint tan line at the wrist, a damp black nose. The most sincere creature in the room. Comic and deeply sad at once.
 Clean composition, no text, no watermarks, no signatures.
