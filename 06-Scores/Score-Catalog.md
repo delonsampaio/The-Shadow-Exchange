@@ -8,7 +8,7 @@ last_updated: 2026-11-20
 
 # Score Catalog
 
-**How to use:** this is the GM's master list. After each session: mark the score **PLAYED / NOT CHOSEN**, note what the table did, and choose the next lead for `Bounty-Board.md` from here (the Board is what the crew sees). Details live in `05-Sessions/Season-1-Plan.md`; Urban Legend leads in `10-Generators/Urban-Legends.md`; full write-ups in `06-Scores/Score-NN-*.md` (written one or two sessions ahead). **Dread:** 🟢 comic · 🟡 mixed · 🔴 serious · 🔵 mystery/dread. **Status:** PREP = prep file written · PLAN = outlined only · OPEN = available to drop in.
+**How to use:** this is the GM's master list. After each session: mark the score **PLAYED / NOT CHOSEN**, note what the table did, and choose the next lead for `Bounty-Board.md` from here (the Board is what the crew sees). Details live in `05-Sessions/Season-1-Plan.md`; Urban Legend leads in `10-Generators/Urban-Legends.md`; full write-ups in the session preps `05-Sessions/Session-NN-Prep.md` (written one or two sessions ahead). **Dread:** 🟢 comic · 🟡 mixed · 🔴 serious · 🔵 mystery/dread. **Status:** PREP = prep file written · PLAN = outlined only · OPEN = available to drop in.
 
 ## A. Season 1 spine and mid-arc scores (Sessions 1–28)
 | S | Title | Arc | Target / premise | Choice (cost) | Thread planted | Dread | Status |
@@ -16,7 +16,7 @@ last_updated: 2026-11-20
 | 1 | The Standard Job | Pilot | Merton (Barghest) + Gerald | Collar: Ministry, return it, or Gland (kills him) | Thorne tells 1–2; Mara glimpse | 🟡🔴 | PREP |
 | 2 | The Hollow Pedestrian | Pilot | Emmerich's thimble → first Subway | Seize, warn, or both | Tells 3–4; PTOLEMY; Cosma | 🟡🔴🔵 | PREP |
 | 3 | Tea and Consequences | Pilot | Mabel Ashby's needle | Extract, tell her about Thomas, or leave | Stalls = Apex; tell 5 | 🟢🔴 | PREP |
-| 4 | The Bounty That Wasn't | MA1 Paper Pipeline | Apex sweeps a job first; Harlan's diner debut | — | Wall of the Missing; "Architect" | 🟡 | PLAN |
+| 4 | The Bounty That Wasn't | MA1 Paper Pipeline | Apex sweeps a job first; Harlan's diner debut *(with the prep: add an out-of-town / diner street-scene table to `Improv-Kit.md` §1, batch 7 gap)* | — | Wall of the Missing; "Architect" | 🟡 | PLAN |
 | 5 | *(episode)* | MA1 | Empty Apartment / Night Porter / Mini-Arc A | per episode | per episode | 🔵🟡 | OPEN |
 | 6 | The John Doe | MA1 | Hospital Twice-Born, room 412; Reyes visits | — | Decay goes live | 🔵 | PLAN |
 | 7 | The Shell Game | MA1 climax | Stalls Holdings; Kress's letterhead | Stalls to Reyes, or extort 4 Coin | Kress's name; C&C lease appraisal | 🟡 | PLAN |
@@ -59,7 +59,7 @@ last_updated: 2026-11-20
 | 3 | The Unclaimed Locker at Pier 9 | Docks | Iron-moth artisan sealed in since 1982 | Give his pin to the Ministry or bring him to Cosma | Corvin Pryce's badge number | 🔴 |
 | 4 | The Velvet Booth at The Starlight | Fairground | Memory-siren lounge singer | Seize her record or broker a willing-patron quota | 1969 photo of Harlan's crew | 🔵 |
 | 5 | The Sub-Zero Intern | Meridian | Frost-carrier working for an Apex shell | Extract her or keep her as a mole | Apex sweep memo | 🟢 |
-| 6 | The Wrong Funeral | Old City cemetery | Grief-hounds mourning a forgotten hunter | Harvest a sample or name him on Harlan's Wall | Envelope to C&C pre-dating the crew | 🟡 |
+| 6 | The Wrong Funeral | Old City cemetery | Grief-hounds mourning a forgotten hunter | Harvest a sample or name him on Harlan's Wall | Envelope to C&C pre-dating the crew | 🔵 |
 | 7 | The Elevator That Goes to Basement Two | Meridian | Space-mimic imitating a dry basement | Kill it or evacuate its lost luggage | Luggage tag `PTOLEMY — PROPERTY OF LINE 0` | 🔴 |
 | 8 | The Neighbor's Generator | Overhang | Tinker shielding his granddaughter from scanners | Confiscate it or rebuild it quietly | Underground pulse closing in | 🟢🟡 |
 | 9 | The Trophy Auction *(Away Job)* | Out of town | Crooked ex-hunter fencing real Anchors | Free the wraith or report to Vance | Bidder photographing the bookmobile | 🟢 |
@@ -69,7 +69,7 @@ last_updated: 2026-11-20
 | # | Lead | Used in | Status |
 |---|---|---|---|
 | 1 | The Glass Building Incident | Mini-Arc C | OPEN |
-| 2 | The Fisherman's Report | S9 option (Docks drains) | OPEN |
+| 2 | The Fisherman's Report | flex job (Docks drains) | OPEN |
 | 3 | The Children's Game | Mini-Arc E | OPEN |
 | 4 | The Radio Signal | S9 default (Aldric contact) | OPEN |
 | 5 | The Empty Apartment | S5 option | OPEN |

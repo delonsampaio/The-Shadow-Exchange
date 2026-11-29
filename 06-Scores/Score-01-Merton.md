@@ -3,12 +3,15 @@ entity_type: Score
 score_number: 1
 title: "The Standard Job"
 session: 1
-status: Ready
+status: SUPERSEDED 2026-11-28 by 05-Sessions/Session-01-Prep.md
 client: "[Faction: The Ministry]"
 target: "[NPC: Merton] (Barghest)"
 location: "Fairground District — Local Theater Basement"
 payout: 4 Coin (Standard)
 ---
+
+> **🔒 SUPERSEDED (2026-11-28, batch 7 review):** do not run from this file. It is an early draft and now disagrees with `05-Sessions/Session-01-Prep.md` (plans, payouts, standing changes, clocks). The prep is the only source for this score. Kept for history.
+
 
 # Score 01 — The Standard Job
 

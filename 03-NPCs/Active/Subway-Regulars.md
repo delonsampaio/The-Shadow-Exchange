@@ -17,11 +17,12 @@ see_also: "04-Locations/The-Subway/Living-Subway.md"
 - *At Omen 8:* "All passengers, please remain calm."
 
 ## Dev (Devendra Mensah) — **The Last Stop** (café)
+- **Look:** early thirties, mixed South Asian and West African family, short curly hair, neat beard, green apron.
 - **Voice:** warm, quick, makes eye contact with the thing next to you.
 - **Anchor:** a chipped café mug, 1974.
 - "What can I get you? We're out of *the concept of oat milk.*"
 - *Clears 1 Stress, or a rumor, once per visit.*
-- *🎭 Bit:* makes a flat white for a creature with no mouth — "she just likes to hold it."
+- *🎭 Bit:* makes a flat white for a regular, an ordinary-looking woman in a grey coat who has no mouth — "she just likes to hold it." (She is the customer in `npc-dev-last-stop.png`.)
 
 ## Officer Bram — gargoyle, "Neutral Ground Enforcement"
 - **Voice:** gravel and complaint-letter formality.

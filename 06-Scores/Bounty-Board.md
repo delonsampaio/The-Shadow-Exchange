@@ -1,37 +1,19 @@
 ---
 entity_type: Tracker
 name: "Bounty Board"
+purpose: "The crew's view of the jobs on offer: in-fiction wording only. Rewritten after each session from Score-Catalog.md."
 ---
 
 # The Bounty Board
 
+**🔒 GM rule for this file:** it holds only what the crew could read on a real posting: the contract card's own words, nothing more. No GM notes, no species or true names the crew hasn't learned, no future sessions, no faction secrets (Stalls = Apex, the Mimic, Kress, the Subway). The GM's view, with every secret, is `Score-Catalog.md`. After each session, replace the lead below with the next one (`00-Canon/Change-Propagation-Map.md`, "Score played").
+
 ## Active Leads
+*(Before Session 1 the board is empty: the first job arrives by envelope in Session 1. This is what that envelope's card says, word for word, as in `05-Sessions/Session-01-Prep.md`.)*
 
-### [MIN] Contract: The Standard Job
-* **Client:** **[Faction: The Ministry]**
-* **Target:** **[NPC: Merton]** (Barghest)
-* **Location:** Local Theater Basement
-* **Payout:** 4 Coin (Standard)
-* **Risk:** Low (Ministry Sanctioned)
-
-### [MIN] Contract: Anchor Item Retrieval (Session 2)
-* **Client:** **[Faction: The Ministry]** (liaison routing)
-* **Target:** Secure a "Silver Thimble" from **[NPC: Emmerich]**; detain the entity.
-* **Payout:** 4 Coin (Standard)
-* **Risk:** Medium (Apex patrols; moral weight)
-
-### [MIN] Contract: Haunting Removal, Form 88-D (Session 3)
-* **Client:** Ministry (via property developer **Renwick Stalls** — an Apex shell)
-* **Target:** **[NPC: Mabel Ashby]** (Wraith) — extract one knitting needle.
-* **Payout:** Standard extraction rate + development bonus
-* **Risk:** Low (physical) / High (moral)
-
-### [MIN] Contract: Preservation Order
-* **Client:** **[Faction: The Ministry]**
-* **Target:** Secure and transport Tier 1 Biologicals from the Docks.
-* **Payout:** 2 Coin + 1 Tier Upgrade for **[Location: Cold Storage Locker]**.
-* *(GM-private: this is the fabricated-contract bait that took Vantage & Lowe — Session 10 (Mid-Arc 2, S8–11). See `Rival-Firms.md`.)*
-
-## AI Generation Directives
-* **Source of leads:** draw each new lead from `06-Scores/Score-Catalog.md` (the GM's master list); this Board is only the in-fiction view the crew sees.
-* **Lead Refresh:** After every score, the AI will suggest one new [MIN] or [SUB] lead based on current Faction Standings.
+### Ministry — Pest Control Authorized
+* BIOLOGICAL ANOMALY — RETRIEVAL REQUIRED
+* SUBJECT: ONE (1) BULLDOG, "GERALD", HANDS PRESENT
+* DO NOT DISCUSS WITH MEDIA
+* DO NOT ENGAGE CIVILIANS
+* PAYOUT: MINIMAL

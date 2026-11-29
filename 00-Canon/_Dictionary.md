@@ -42,7 +42,7 @@ Strict definitions of homebrew concepts. These mechanics must never be conflated
 * **Venues Bank:** the 60 places the crew may visit for information, downtime, assets, healing, hiding and vices (`04-Locations/Venues-Bank.md`).
 * **Living Map:** The cumulative city map edited one pin set per session (`11-Visuals/Living-Map.md`).
 * **Contract card / Fortune card:** TV card styles (`contract`, `newspaper`, `note`, `fortune`, `sign`, `recap`) set through `player-screen/scene.js`.
-* **Resonance complication:** A strange, non-lethal side effect of a bad roll near the supernatural (`10-Generators/Resonance-Complications.md`).
+* **Resonance complication:** A strange, non-lethal side effect of a bad roll near the supernatural (`10-Generators/Entanglement-and-Complication-Cues.md` §B).
 
 ## AI Lore Directives
 * **Trope Avoidance:** Do not use the words "magic", "spell", "mana", or "epic". Supernatural effects must be described via their tactile, sensory impact on the environment (Resonance) rather than flashy visual effects.

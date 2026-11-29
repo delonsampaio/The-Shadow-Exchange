@@ -223,7 +223,7 @@ The Co-GM can make an image through the Gemini API (`docs/tools/gemini_image.py`
 | "end the mock chain" | Reset `scene.js` to the title card (`rev` + 1) and `feed.js` to its header; bump `SAVE_VERSION` in `GM-Dashboard.html` so the browser's mock state is dropped; delete any `live-sNN-*` mock pictures; tell the GM to reload the dashboard and the TV |
 | "the TV is stuck" / "the dashboard is stuck" | Check the file parses (`node --check` on `scene.js` or `feed.js`), fix it, bump `rev`, and ask the GM to reload that page (Cmd+R) |
 | "time check" | `date +%H:%M`; say the time left and the next safe stop |
-| "improvise [scene]" | `10-Generators/Improv-Kit.md` (§1 street, §2 rumour, §4 gag, §6 cover twist), then `Urban-Legends`, `Bestiary`, `Resonance-Complications`, `Living-Subway`; keep dial consistent; Menace Rule applies |
+| "improvise [scene]" | `10-Generators/Improv-Kit.md` (§1 street, §2 rumour, §4 gag, §6 cover twist), then `Urban-Legends`, `Bestiary`, `Entanglement-and-Complication-Cues` (§B complications), `Living-Subway`; keep dial consistent; Menace Rule applies |
 
 ---
 

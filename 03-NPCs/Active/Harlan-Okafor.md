@@ -9,7 +9,7 @@ last_seen_session: "00"
 
 # Harlan Okafor
 
-**Look** — A man who looks like he has lived three lives, usually found behind the counter of **[Location: Harlans Diner]** with a grease-stained apron.
+**Look** — A broad-shouldered Black man in his sixties (Nigerian family), grey crop and beard, a scar through the left eyebrow; a man who looks like he has lived three lives, usually found behind the counter of **[Location: Harlans Diner]** with a grease-stained apron.
 **Mannerism** — Wiping a glass that is already clean; looking at the door before he speaks.
 **Drive** — To keep the "old ways" of hunting alive while keeping the new generation from getting killed too quickly.
 **Secret** — He knows more about **[NPC: The Architect]** than he lets on.

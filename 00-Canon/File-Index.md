@@ -31,7 +31,7 @@ last_updated: 2026-11-28
 | Endgame, Thorne tells, trigger rules | `05-Sessions/Campaign-Arc.md` |
 | Finish the story early ("wrap it N") | `05-Sessions/Express-Ending-Kit.md` |
 | Every planned score and episode | `06-Scores/Score-Catalog.md`; the crew-facing board is `06-Scores/Bounty-Board.md` |
-| A one-session monster idea | `10-Generators/Bestiary.md` (40), `10-Generators/Urban-Legends.md`, `Three-Layer-Monster.md`; resonance side effects: `Resonance-Complications.md`; names: `Names-and-Looks.md` |
+| A one-session monster idea | `10-Generators/Bestiary.md` (40), `10-Generators/Urban-Legends.md`, `Three-Layer-Monster.md`; complications and Entanglement cues: `Entanglement-and-Complication-Cues.md` (the old `Resonance-Complications.md` is only a pointer to it); names: `Names-and-Looks.md` |
 | Clocks, Omen, Decay | `07-Clocks/Active-Clocks.md`, `Clock-History.md`, `Clocks-Calendar.md` (planned values by session) |
 | Planted clues and threads | `09-Threads/Foreshadowing.md`, `Plot-Threads.md`, `Secrets-and-Reveals-Schedule.md` (every secret: who knows, clue routes, reveal window; GM-only) |
 | Anchors and loot | `08-Loot-and-Anchors/Anchor-Ledger.md`, `Inventory.md`, `Anchor-and-Heirloom-Catalog.md` (planned Anchor choices; Heirloom patterns) |

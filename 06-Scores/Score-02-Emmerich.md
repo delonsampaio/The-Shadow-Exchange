@@ -3,12 +3,15 @@ entity_type: Score
 score_number: 2
 title: "The Hollow Pedestrian"
 session: 2
-status: Ready
+status: SUPERSEDED 2026-11-28 by 05-Sessions/Session-02-Prep.md
 client: "[Faction: The Ministry] (routed via liaison)"
 target: "[NPC: Emmerich] — Silver Thimble seizure or refusal"
 location: "The Meridian — EMMERICH & DAUGHTER, BESPOKE TAILOR"
 payout: 4 Coin (Ministry) — or 0 Coin and +1 Twice-Born Favor if warned
 ---
+
+> **🔒 SUPERSEDED (2026-11-28, batch 7 review):** do not run from this file. It is an early draft and now disagrees with `05-Sessions/Session-02-Prep.md` (plans, payouts, standing changes, clocks). The prep is the only source for this score. Kept for history.
+
 
 # Score 02 — The Hollow Pedestrian
 

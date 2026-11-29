@@ -98,7 +98,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 - 🔊 **The turnstile exit (roll a d6):** "The turnstile lets you out somewhere different each time." *(Best result: "…your own front door.")*
 - 🎭 **Cosma's coat:** 🔊 "Cosma produces a 1987 transit schedule from a pocket." 🗣 **SAY** *(Cosma — warm, certain)*: *"For exactly this."* 🔊 "It does not come up. Later, a second pocket produces something that does."
 - 🎭 **The Conductor:** 🗣 **SAY** *(a flat, tired tannoy)*: *"Passenger [PC name]: your train is delayed."*
-- 🎭 **Dev's café:** 🔊 "A tiny espresso bar under an archway: Dev behind the counter, who serves a flat white to a creature with no mouth."
+- 🎭 **Dev's café:** 🔊 "A tiny espresso bar under an archway: Dev behind the counter, handing a flat white to a woman in a grey coat. She takes it in both hands. She has no mouth."
 - 🎭 **Officer Bram:** 🔊 "A gargoyle on a pillar, in a hat slightly too small for it, notebook out." 🗣 **SAY** *(Bram — solemn, at length)*: *"Loitering with intent. I have views."*
 - 🎭 **PTOLEMY's second charge (the funny ones now):** 🗣 **SAY** *(PTOLEMY, through the clasps — flat and patient; one per PC)*: *"The ledger charges you: the name of your first pet — and the pet's opinion of you."* · *"…the exact sound you make when you laugh at something you shouldn't."* · *"…the weight of your grudges, in pounds."* · *"…a promise to return a borrowed umbrella to someone you haven't met."*
 - 🔒 **One thing that *costs*:** a rumor, a Favor, or PTOLEMY's second charge. **Reminder:** the Broker is still **not** a deal — one nod, nothing more.

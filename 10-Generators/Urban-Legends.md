@@ -1,7 +1,7 @@
 ---
 entity_type: Generator
 name: "Urban Legends"
-purpose: "Rumor pool for The Ritual downtime activity and GM improvisation."
+purpose: "Ten recurring urban-legend job leads (pair each with its public card in Urban-Legend-Clippings.md) and the gated AM Host fragment pool."
 ---
 
 # Urban Legends — Job Lead Pool
@@ -78,19 +78,17 @@ purpose: "Rumor pool for The Ritual downtime activity and GM improvisation."
 
 ---
 
-## The AM Host — Fragments (Broadcast Pool)
-*(Draw one per session when Resonance is active as ambient texture.)*
+## The AM Host — Fragments (d6 broadcast pool)
+*(🔒 GM ONLY: when the Scanner Station or a car radio is on, roll a d6 once per session and reroll a row whose gate doesn't fit. The voice is never named before S9 (Secrets #15). Aldric's broadcasts stop for good at S25 / Omen 4 (`05-Sessions/Season-1-Plan.md`): from S25 use only row 6.)*
 
-* "Something patient is waiting under the city. I don't know what it's waiting for. I think it does."
-* "The clocks are running slow for a reason, people. Check your watch against your phone. Check again in an hour."
-* "It found the frequency. Don't use the frequency." *(S24+ only)*
-* "Three cities. Same drawing. Same face. No eyes. Draw your own conclusions." *(Omen 7 / ~S67+ only)*
-* "The dogs know. The dogs have always known. Ask the dogs."
-* "If you're listening to this, you already know something's wrong. That's why you found this station."
+1. *(S0–S24)* 🔊 **READ ALOUD:** "Through the static on 1420 AM, a tired voice, low: *'Something patient is waiting under the city. I don't know what it's waiting for. I think it does.'* Then static."
+2. *(S3–S24)* 🔊 **READ ALOUD:** "A car radio drifts between stations: *'The clocks are running slow for a reason, people. Check your watch against your phone. Check again in an hour.'*"
+3. *(S0–S24)* 🔊 **READ ALOUD:** "The Scanner Station's AM speaker crackles once: *'If you're listening to this, you already know something's wrong. That's why you found this station.'*"
+4. *(S0–S24)* 🔊 **READ ALOUD:** "Faint, under the late shipping forecast: *'The dogs know. The dogs have always known. Ask the dogs.'*"
+5. *(S24 only, before Dead Air)* 🔊 **READ ALOUD:** "The voice is breathless and too close to the microphone: *'It found the frequency. Don't use the frequency.'* The line cuts out."
+6. *(Omen 7 / ~S67+ only)* 🔊 **READ ALOUD:** "The dead AM preset clicks on by itself for six seconds: *'Three cities. Same drawing. Same face. No eyes.'* Then a flat hum." 🔒 GM ONLY: this is **not** Aldric (silent since S25): something is using his frequency and his cadence.
 
 ---
 
-## AI Facilitation Directives
-* **Weird Clusters:** If the crew investigates three incidents in the same district, inform the GM a Nesting event is occurring. Suggest a 4-segment clock.
-* **Omen Integration:** Urgency notes connect to [Clock: The Omen]. Track which leads have been ignored when the clock advances.
-* **Lead Refresh:** After every score, suggest one new lead based on current Faction Standings.
+## Running the leads
+🔒 GM ONLY: introduce a lead with its public card (`Urban-Legend-Clippings.md`) or a rumour (`Improv-Kit.md` §2). An ignored lead worsens on its own Urgency line; it never ticks the Omen, which moves only at its scheduled thresholds (`07-Clocks/Active-Clocks.md`). Three incidents in one district can become a 4-segment local clock.

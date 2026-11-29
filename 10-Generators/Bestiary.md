@@ -16,7 +16,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 
 **Content rule (GM, 2026-11-20):** the table is very open: no content warnings. The one hard line: **nothing racist, and nothing that makes fun of a culture or a religion.** **Anything else goes:** gore, graphic violence, cursing, drowning, grief and fear are all fine. The non-gory versions in some entries (#2, #8) are only a default; use the traditional darker version whenever it suits the scene.
 
-**Flags:** ⚠ marks a canon conflict or an adaptation to apply. Apply them before running.
+**Flags:** ⚠ marks a timing gate or a living-tradition entry. (The canon fixes and adopted cover Anchors were written into the entries themselves on 2026-11-28, so the entry text is what to run.)
 
 ## Recommended season order (Gemini, adopted with the flags below)
 **Season 1 (simple, early):** #17, #18, #20, #1, #10, #11, #24, #12, #35, #39 (#39 best around S10–14, before the S15 unmasking).
@@ -105,9 +105,8 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 - **Score seed, choice, thread:**
   - **Seed:** Three pedestrians walked calmly into a condemned Old City basement in one week; all survived, none remember why.
   - **Choice:** Smash the meter dial (silences her permanently; floods two neighbors' cellars) *or* cut power to the block and answer her call to tell her the tenants made it out (ticks Omen/Detection).
-  - **Thread:** Water drained from the cellar smells of dry concrete—the Subway is sitting right under the water table.
+  - **Thread:** Water drained from the cellar smells of dry concrete, as if something dry had recently stood in the cellar (Subway rumour; it has no fixed address and nothing lies below one storey).
 - ⚠ **Living tradition (Egyptian folk/jinn):** the problem is always human accountability; offerings and customs *work*; the spirit is never the punchline.
-- ⚠ CANON: reword the Subway hint (the Subway has no fixed address and nothing lies below one storey): the drained water smells of dry concrete because the Subway *recently appeared* in the cellar, not because it sits under it.
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** bolted to the flooded Old City sump-cellar wall behind the grate · **Slip:** Wrenching the corroded 1964 dial free dissolves the tall woman's soaked trench coat into dark standing floodwater shot through with the hum of a drowned switchboard. Her voice breaks free of the single cellar grate and layers into urgent whispers of childhood nicknames rising from every drain on the block, smelling of river silt, with one dry patch on the wet cellar wall as if something had recently passed through. · **Speed:** minutes · **Menace:** Adjacent Old City sump pumps fail at once as knee-deep water climbs the cellar stairs and her doubled calls lure unprotected listeners downward unless blocked with beeswax earplugs and rock salt scattered in the water.
 
 ### #6 The Weight on the Chest
@@ -139,9 +138,8 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 - **Score seed, choice, thread:**
   - **Seed:** Night-shift nurses refuse to cross Courtyard C after fog rolled in; two lost their shoes running out.
   - **Choice:** Burn the 1951 survey rod (clears the courtyard; triggers a sudden sinkhole into the water table) *or* rededicate the corner strip as an unpaved memorial bed (developer threatens Ministry audit).
-  - **Thread:** Exposed soil under the courtyard shows fresh dry bricks that shouldn't exist at this water level (Subway rumour).
+  - **Thread:** Exposed soil under the courtyard shows a patch of dry brick dust where something passed through, dry at this water level (Subway rumour; never a place beneath).
 - ⚠ **Living tradition (Malay adat):** the problem is always human accountability; offerings and customs *work*; the spirit is never the punchline.
-- ⚠ CANON: same reword: dry bricks are where the Subway *passed*, not a place beneath.
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** driven upright into the unpaved mud strip at Courtyard C's fog-line · **Slip:** Pulling the notched 1951 survey rod strips the utility-pole stillness away at once—the two damp, impossibly thin timber posts flex at silent knees high above the fourth-floor fire escapes, shedding wet marsh mist and the smell of turned peat across the concrete. High in the sodium fog, a towering, watchful guardian turns downward over the disturbed ground. · **Speed:** instant · **Menace:** Courtyard exits stretch and close beneath its stride as the paving cracks toward the marsh water-table, forcing anyone caught upright to lie completely flat or drive it back with brass bells.
 
 ### #8 The Firefly Through the Keyhole
@@ -176,8 +174,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Choice:** Return the coat so she leaves for open sea (storms end, but her human daughter loses her mother forever) *or* lock the coat in C&C's vault to stabilize her on land (she stays trapped).
   - **Thread:** The heir's safe also holds an Apex invoice signed by Valerie Crane.
 - ⚠ Season 2 only (Valerie Crane).
-- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** locked inside a Meridian heir's private safe (already separated from her) · **Slip:** Already separated from her skin for twenty years, her quiet customs-clerk composure thins toward breaking whenever the vest is moved further or sealed tighter—indoor salt fog floods Pier 2's office, pulping ledgers and dropping air pressure like a diving bell while salt crusts across her wool-gloved hands. · **Speed:** 1d6 hours · **Menace:** Localized hailstorms and diving-bell pressure drops shatter Docks windows and batter moored vessels until she is either reunited with the coat or stabilized.
-- ⚠ **Cover Anchor (adopted):** the original Anchor is a poor fit for the rule; use **her silver wedding band (in her customs desk drawer) or her daughter's wool gloves** as the cover Anchor.
+- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept (cover Anchor, adopted 2026-11-21):** her silver wedding band, in her customs-desk drawer on Pier 2 (the sealskin vest in the heir's safe is what she is separated from) · **Slip:** Already separated from her skin for twenty years, her quiet customs-clerk composure thins toward breaking whenever the vest is moved further or sealed tighter—indoor salt fog floods Pier 2's office, pulping ledgers and dropping air pressure like a diving bell while salt crusts across her wool-gloved hands. · **Speed:** 1d6 hours · **Menace:** Localized hailstorms and diving-bell pressure drops shatter Docks windows and batter moored vessels until she is either reunited with the coat or stabilized.
 
 ### #10 The Replacement in the Drain
 **Origin:** *Shui gui* (Chinese folklore; folk-religion Ghost Festival context) · [source](https://en.wikipedia.org/wiki/List_of_supernatural_beings_in_Chinese_folklore#Shui_gui_(水鬼)) · ☑ link live; the core folklore matches, but weaknesses/Anchors/details marked in the entry are **our table's adaptations, not folklore**
@@ -210,8 +207,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Seed:** Apex flagged a "sonic weapon" in Old City and dispatched Cleaners to bag the old woman.
   - **Choice:** Extract her to the Subway before Apex arrives (she misses the last descendant's bedside) *or* stall the Cleaners long enough for her to say goodbye (Heat +2, Apex learns C&C interfered).
   - **Thread:** She whispers that the whole city sounds like a sickroom tonight (Omen sign).
-- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** wedged at the bottom of an Old City storm grate near her stoop · **Slip:** Already parted from her comb, carrying it further out of her reach blurs the grey-haired mourner's wool shawl and stooped silhouette into cold rain-mist, sharpening her quiet weeping into a resonant keen that vibrates every windowpane on the street and fills onlookers' teeth with cold ache. · **Speed:** 1d6 hours · **Menace:** Glass storefronts and car windows shatter outward in waves while Resonance spikes across Old City draw Apex Cleaners straight toward the dying descendant's home.
-- ⚠ **Cover Anchor (adopted):** the original Anchor is a poor fit for the rule; use **her 1898 midwife's damp wool shawl (or a silver lapel pin); the dropped comb stays the agitation trigger** as the cover Anchor.
+- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept (cover Anchor, adopted 2026-11-21):** the damp wool shawl around her shoulders (the dropped comb is only what agitates her) · **Slip:** Already parted from her comb, carrying it further out of her reach blurs the grey-haired mourner's wool shawl and stooped silhouette into cold rain-mist, sharpening her quiet weeping into a resonant keen that vibrates every windowpane on the street and fills onlookers' teeth with cold ache. · **Speed:** 1d6 hours · **Menace:** Glass storefronts and car windows shatter outward in waves while Resonance spikes across Old City draw Apex Cleaners straight toward the dying descendant's home.
 
 ### #12 The Weeping Puddle
 **Origin:** *Squonk* (American / Pennsylvania folklore) · [source](https://en.wikipedia.org/wiki/Squonk) · ☑ link live; the core folklore matches, but weaknesses/Anchors/details marked in the entry are **our table's adaptations, not folklore**
@@ -244,8 +240,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Choice:** Deactivate it quietly and bury the clay in consecrated river earth (developer tears down the building) *or* transfer the *shem* to protect the neighboring tenant co-op (Kress logs an Audit tick).
   - **Thread:** The 1973 scholar's margins mention "a dry, perfectly straight seam beneath the river clay where no water ever sits" (later Subway clue).
 - ⚠ **Living tradition (Jewish):** the problem is always human accountability; offerings and customs *work*; the spirit is never the punchline.
-- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** tucked inside the cracked mortar collar of its coveralls · **Slip:** Stripped of its maintenance-worker tether, the hulking janitor's coveralls split down the seams as wet river clay sloughs off its shoulders, revealing the unadorned 1973 protector underneath—silent, heavy, and cracking deeper with each step as degraded instructions drive it to seal every stair and doorway of the condemned walk-up. · **Speed:** 1d6 hours · **Menace:** Seven hundred pounds of cracking, unstable river clay bends steel and crushes load-bearing stairwells to bar all passage until deactivated with reverence by wiping the first letter of its forehead inscription (*emet* → *met*) with a damp cloth.
-- ⚠ **Cover Anchor (adopted):** the original Anchor is a poor fit for the rule; use **the condemned walk-up's 1973 brass superintendent key ring (or a mortar trowel in its coat pocket); the *shem* stays sacred as its animating core** as the cover Anchor.
+- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept (cover Anchor, adopted 2026-11-21):** the walk-up's 1973 brass superintendent key ring, in its coverall pocket (the *shem* stays its sacred core; never the cover) · **Slip:** Stripped of its maintenance-worker tether, the hulking janitor's coveralls split down the seams as wet river clay sloughs off its shoulders, revealing the unadorned 1973 protector underneath—silent, heavy, and cracking deeper with each step as degraded instructions drive it to seal every stair and doorway of the condemned walk-up. · **Speed:** 1d6 hours · **Menace:** Seven hundred pounds of cracking, unstable river clay bends steel and crushes load-bearing stairwells to bar all passage until deactivated with reverence by wiping the first letter of its forehead inscription (*emet* → *met*) with a damp cloth.
 
 ### #14 The Hull-Knocker
 **Origin:** *Klabautermann* (German/Baltic maritime folklore) · [source](https://en.wikipedia.org/wiki/Klabautermann) · ☑ link live; the core folklore matches, but weaknesses/Anchors/details marked in the entry are **our table's adaptations, not folklore**
@@ -309,7 +304,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Comedy:** The cheapskate owner *actively sabotages the crew* because he hasn't paid a cleaning bill in two years, while Greta invents a brand-new form ("Unsanctioned Sanitary Entity"; next free number above 140-A, logged in the Forms Register).
 - **Score seed, choice, thread:**
   - **Seed:** A late-night customer got cold-burned reaching into Dryer 6; health department called the Ministry.
-  - **Choice:** Bleach the whole laundromat to drive it into the drains (owner goes bankrupt; neighborhood loses its only cheap laundry) *or* relocate it to an abandoned Docks canning plant (Ticks Bio-Containment clock).
+  - **Choice:** Bleach the whole laundromat to drive it into the drains (owner goes bankrupt; neighborhood loses its only cheap laundry) *or* relocate it to an abandoned Docks canning plant (Heat +1).
   - **Thread:** Behind Dryer 6 is a water-stained jacket belonging to a missing Subway courier.
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** bolted to the damp brick wall behind the laundromat boiler · **Slip:** Prying the cracked 1958 porcelain soap dish from the boiler wall ends its unseen overnight-cleaning cover—the coin-op fluorescents cut out and a clammy, hunched pale figure drops onto the overhead copper pipes, dragging a four-foot rasping tongue of frost across the ceiling ducts in cornered panic. · **Speed:** minutes · **Menace:** Interrupted mid-meal in total darkness, it lashes down from the pipes with freezing saliva that inflicts severe cold-burns and glues dryer doors shut with ice until starved out with industrial bleach and scouring salt.
 
@@ -372,7 +367,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Became:** A quarantined watchman's daughter coaxed a stray Resonance burrower into talking during the 1930s, and it keeps gossiping so the empty house won't go quiet.
 - **Scare / comedy:**
   - **Scare:** All lights short out at once; something fast scrambles inches behind the plaster whispering your PC's actual home address.
-  - **Comedy:** It mercilessly roasts the crew's fake IDs (*"Department of Damp? Do better!"*) while Agnes camps outside with a cassette recorder convinced it's a character from her penny dreadful.
+  - **Comedy:** The brokerage's rattled night guard roasts the crew's fake IDs (*"Department of Damp? My cousin works in Damp. Show me the seal!"*) while *(S3+, if Agnes Pell is about)* Agnes camps outside with a cassette recorder convinced it's a character from her penny dreadful.
 - **Score seed, choice, thread:**
   - **Seed:** A Meridian brokerage bought the townhouse and its security team ran out after the walls recited their passwords.
   - **Choice:** Snare and hand it to the Ministry (silences a leak; kills a lonely voice) *or* move the biscuit tin into C&C's bookshop walls (no Coin; now the crew has a snarky, occasionally useful house-pest).
@@ -393,8 +388,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Seed:** Apex put an open panic-bounty on "industrial metal thieves" at the Docks.
   - **Choice:** Starve/shrink it with tin and smuggle it to Cosma (watchman loses his only companion; Apex never learns what ate their scanner) *or* let Apex trap it (Apex gains Resonance-alloy armor).
   - **Thread:** Inside its stomach, undigested, is an Apex scanner hard-drive listing three Overhang Twice-Born addresses.
-- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** lodged deep inside its iron-lined stomach · **Slip:** Separated from its scrapyard-stray tether, its terrier-sized cover cracks like cooling slag—tusked plates of glowing, furnace-hot iron heave outward through its hide until a forklift-sized silhouette tears screaming through reinforced steel doors in blind, blistering hunger. · **Speed:** 1d6 hours · **Menace:** It chews straight through structural rebar, armored vans, and metal gear while radiating forge-heat that ignites dockside fuel until softened by thermite or ruined in appetite by pure tin.
-- ⚠ **Cover Anchor (adopted):** the original Anchor is a poor fit for the rule; use **the laid-off watchman's dented steel lunchbox (or a stamped foundry tag in the scrapyard tool shed); the iron brad stays inside it** as the cover Anchor.
+- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept (cover Anchor, adopted 2026-11-21):** the laid-off watchman's dented steel lunchbox in the scrapyard tool shed, with the iron brad inside it · **Slip:** Separated from its scrapyard-stray tether, its terrier-sized cover cracks like cooling slag—tusked plates of glowing, furnace-hot iron heave outward through its hide until a forklift-sized silhouette tears screaming through reinforced steel doors in blind, blistering hunger. · **Speed:** 1d6 hours · **Menace:** It chews straight through structural rebar, armored vans, and metal gear while radiating forge-heat that ignites dockside fuel until softened by thermite or ruined in appetite by pure tin.
 
 ### #23 The Brick-Raiser
 **Origin:** *Tokoloshe* (Zulu/Nguni folklore; living South African cultural tradition—respectfully adapted with historical CO context) · [source](https://en.wikipedia.org/wiki/Tokoloshe) · ☑ link live; the core folklore matches, but weaknesses/Anchors/details marked in the entry are **our table's adaptations, not folklore**
@@ -442,7 +436,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 - **Score seed, choice, thread:**
   - **Seed:** A Ministry courier vanished carrying a sealed envelope three blocks from C&C.
   - **Choice:** Cut the brass hitching-ring to free the courier fast (Apex finishes laying its scanner conduit through Old City) *or* reroute the conduit around the alley so the guardian lets the courier walk out (Apex standing −1).
-  - **Thread:** The courier's damp envelope contains a misfiled transfer order for Liaison Henrik Dane.
+  - **Thread:** The courier's damp envelope contains a misfiled transfer order for a new Ministry liaison *(🔒 name Henrik Dane only from S16)*.
 - ⚠ **Living tradition (Philippine folk belief):** the problem is always human accountability; offerings and customs *work*; the spirit is never the punchline.
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** tied around an old brass hitching-ring on the bricked-over Old City wall · **Slip:** Untying the three braided golden hairs breaks the illusion of an ordinary sunshower shortcut—bright rain turns blinding as a towering, nine-foot, long-limbed guardian with a horse's head uncoils from the tin eaves, knees higher than its crown, staring down in grave anger over the walled-off lane. · **Speed:** instant · **Menace:** Street geometry folds violently around the block, trapping couriers and crew in endless disorienting loops while heavy hooves strike dangerously close to anyone who fails to turn their shirt or coat inside out.
 
@@ -475,7 +469,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Comedy:** The crew's fake-ID cover ("Municipal Noise & Hair-Braid Compliance") spirals when a sleep-deprived music professor insists on critiquing the spirit's tempo instead of locking the window.
 - **Score seed, choice, thread:**
   - **Seed:** Four conservatory students haven't slept in five days and keep finding black coal dust in their bowls.
-  - **Choice:** Seize the silver pick and turn it over to the Ministry (ends the trance; destroys a masterpiece lost melody) *or* hire him a willing late-night open-mic slot at an unlicensed Fairground club (ticks Fairground Resonance).
+  - **Choice:** Seize the silver pick and turn it over to the Ministry (ends the trance; destroys a masterpiece lost melody) *or* hire him a willing late-night open-mic slot at an unlicensed Fairground club (Heat +1).
   - **Thread:** He refuses to play one specific chord because *"something under the street hums back."* (Omen sign.)
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** wedged under the silver guitar strings or tucked inside his wide black hatband · **Slip:** Without the 1912 silver pick, the waist-high busker silhouette unravels into dry black coal dust and hollow conservatory reverb—his enormous hat tilts over a sunken, empty face as bare fingers keep dragging discordant chords that compel listeners' own hands to knot their hair and coat strings involuntarily. · **Speed:** minutes · **Menace:** Waking lethargy deepens into near-catatonic trance across the entire tenement floor, filling teacups with coal dust and drawing sleepless victims toward open upper windows until a braided lock is cut with steel shears and holy water is sprinkled on the sill.
 
@@ -491,7 +485,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Comedy:** The crew walks backward in single file holding dripping birthday candles through a shipping yard while an utterly bewildered tugboat crew watches with binoculars.
 - **Score seed, choice, thread:**
   - **Seed:** Apex sweep drones lost signal in the eastern Docks marsh; they hired C&C as disposable point-men.
-  - **Choice:** Turn in the pump-house coordinates for Apex's bounty (+4 Coin; strays terminated) *or* forge a "clear" survey and move her to The Subway's marsh edge (Apex suspicion +1).
+  - **Choice:** Turn in the pump-house coordinates for Apex's bounty (+4 Coin; strays terminated) *or* forge a "clear" survey and move her to The Subway's marsh edge (Apex Acquisition Push +1 at the next faction turn).
   - **Thread:** One of the injured strays wears a broken Ministry Bio-Containment collar from Pier 9.
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** pinned in her dark hair or wedged above the abandoned Docks pump-house latch · **Slip:** Seizing the carved driftwood hairpin strips away her silent marsh concealment—thick coastal fog drops waist-high, wet footprints spiral tightly around the crew's boots, and a swift, wary shapeshifter with backward-turned feet crouches visibly on the rusted rail spur between the crew and her injured strays. · **Speed:** minutes · **Menace:** Cornered and frantic to shield the strays, she lures trackers straight into deep salt-marsh sinkholes and rusted rail hazards while striking from fog blind spots unless tracked backward with a white-wax lantern.
 
@@ -525,7 +519,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 - **Score seed, choice, thread:**
   - **Seed:** Three clubgoers had to be pulled from the Fairground canal humming the exact same reel.
   - **Choice:** Snap the spruce bow to stop the compulsion (silences him forever) *or* arrange an annual safe concert across an iron footbridge with Ministry sign-off (Greta demands 14 permits).
-  - **Thread:** His sheet music includes an untitled measure that matches Aldric Voss's AM static frequency.
+  - **Thread:** His sheet music includes an untitled measure that matches the 2 a.m. interference on 1420 AM *(🔒 name Aldric Voss's broadcast only from S9, once the crew has linked him)*.
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** gripped in his hand or laid across his open fiddle case on the Fairground lock wall · **Slip:** Snatching the rosin-caked spruce bow strips away the radiant barefoot busker guise—his skin blanches cold and slick with canal algae, black water streams from his 1938 orchestra-coat cuffs, and the unfinished reel keeps playing straight out of the churning lock water with no bow on the strings. · **Speed:** minutes · **Menace:** The wet concrete lock apron draws listeners' boots into an involuntary 6/8 jig toward the black drop-off until someone names him aloud or pours dark coffee into the current.
 
 ### #31 Platform Zero on the Elevated Line
@@ -533,16 +527,15 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 **Where/dread:** **The Meridian** *(Elevated Line)* · mystery · **Suggested:** Season 3, pick 1 · *Frightening*
 - **Three Layers:**
   - **Appears:** Panicked 1:15am texts from a commuter whose elevated train ran twenty minutes past its last stop and let her off at an unmapped timber platform where distant drums echo in fog.
-  - **Is:** Spatial Resonance bleed where the city's single elevated track briefly crosses a thin seam above The Subway's unmapped lines. **Anchor:** Punched 2004 paper transfer ticket held by a hollow-eyed conductor. **Weakness:** Refusing every "helpful" stranger's car ride and walking backward along the iron rails by compass.
+  - **Is:** Spatial Resonance pocket on an erased 1979 spur of the Ring El viaduct (no connection to Line 0; the Ring El never touches it). **Anchor:** Punched 2004 paper transfer ticket held by a hollow-eyed conductor. **Weakness:** Refusing every "helpful" stranger's car ride and walking backward along the iron rails by compass.
   - **Became:** A transit planner erased a condemned spur line in 1979 after a fatal signal error, stranding one late train in Resonance fog.
 - **Scare / comedy:**
   - **Scare:** Your phone still has one bar of signal, the station sign reads a name not on any map, and a friendly sedan pulls up to an elevated platform thirty feet in the air.
   - **Comedy:** The Transit Authority customer-service desk keeps emailing the missing commuter an automated "Rate Your Ride!" survey while the crew tries to hijack a nocturnal track-inspection cart.
 - **Score seed, choice, thread:**
   - **Seed:** A Meridian paralegal texts her sister from a station that doesn't exist; Greta slips the file to C&C.
-  - **Choice:** Pull the commuter back and collapse the spur Anchor (strands the 1979 ghost passengers forever) *or* leave the seam open ten minutes longer to evacuate an older passenger (Subway Decay +1).
-  - **Thread:** Through the fog below the timber platform, a Subway train's headlights briefly sweep past without stopping (Omen).
-- ⚠ CANON: shows a train. The pass-by is the *only* train before Arc IV (S28). Keep it the elevated line, never boardable, Season 3 or S28-adjacent; never let the crew board.
+  - **Choice:** Pull the commuter back and collapse the spur Anchor (strands the 1979 ghost passengers forever) *or* leave the seam open ten minutes longer to evacuate an older passenger (Heat +2; Apex turnstile cameras catch the return).
+  - **Thread:** Every watch on the timber platform stops at 11:47 until the crew steps back onto concrete (Omen sign; no train appears).
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** pinched between the hollow-eyed conductor's gloved fingers on the timber platform · **Slip:** Pulling the punched 2004 transfer ticket away collapses the late-night station facade on the spot—the unmapped timber signboards peel into grey fog, the conductor's uniform frays into damp 1979 wool amid distant drumbeats, and the wooden planks beneath the crew's shoes dissolve above a thirty-foot elevated drop. · **Speed:** instant · **Menace:** Phantom sedans pull flush with the crumbling elevated edge offering lethal rides while the spatial seam shrinks fast, stranding anyone who fails to refuse every lift and walk backward along the iron rails by compass.
 
 ### #32 The Eight-Foot Tenant
@@ -559,8 +552,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Seed:** Two Overhang families barricaded their doors after hearing their dead relatives knocking.
   - **Choice:** Re-cement the broken granite ward-stone at dawn (traps the Echo back underground; requires sacrificing a piece of personal blood/memory) *or* let Apex lure it into a containment van (Apex learns how to weaponize ward-stones).
   - **Thread:** The 1902 ward-stone bears the same chisel mark found on the Subway's oldest platform tiles.
-- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** buried in gravel fragments beneath the jackhammered Overhang courtyard curb (already broken) · **Slip:** Already freed by the broken stone, disturbing or hauling off the remaining granite pieces drops any lingering concealment—the polite family voice pleading at the locked front door splits out of sync with steady *"po… po… po…"* tapping on third-floor glass as a towering silhouette under a pale sunhat presses straight against the upper windowpane. · **Speed:** minutes · **Menace:** Overlapping loved ones' voices beg from every door and vent while freezing locks brittle, compelling panicked residents to slide the deadbolt before 7:00am unless held out by four corner bowls of coarse sea salt.
-- ⚠ **Cover Anchor (adopted):** the original Anchor is a poor fit for the rule; use **the wide pale sunhat (or a stolen brass house-number plate under the courtyard eaves); the shattered ward-stone stays its separate binding** as the cover Anchor.
+- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept (cover Anchor, adopted 2026-11-21):** the wide pale sunhat (the broken ward-stone is the old binding, not the cover) · **Slip:** Already freed by the broken stone, disturbing or hauling off the remaining granite pieces drops any lingering concealment—the polite family voice pleading at the locked front door splits out of sync with steady *"po… po… po…"* tapping on third-floor glass as a towering silhouette under a pale sunhat presses straight against the upper windowpane. · **Speed:** minutes · **Menace:** Overlapping loved ones' voices beg from every door and vent while freezing locks brittle, compelling panicked residents to slide the deadbolt before 7:00am unless held out by four corner bowls of coarse sea salt.
 
 ### #33 Suite 2B-∞ (The Unleased Mezzanine)
 **Origin:** *The Backrooms* (Modern internet urban legend, 2019) · [source](https://en.wikipedia.org/wiki/The_Backrooms) · ✅ page supports the core folklore and the claims made on it
@@ -592,9 +584,8 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 - **Score seed, choice, thread:**
   - **Seed:** Four teenagers woke up on Fairground benches unable to remember Tuesday; men in dark coats were spotted downloading data from a game.
   - **Choice:** Smash the EPROM chip (stops the psychic bleed; erases the 1981 Ministry data log) *or* hand the chip to Deputy Director Reyes (exposes Kress's precursor program; risks Reyes weaponizing it).
-  - **Thread:** The high-score screen flashes `ARCH-1981` (early Architect clue).
-- ⚠ ADAPT: the `ARCH-1981` trail is invented, not canon. Do not plant an Architect clue from it until the GM has chosen the Architect (A-D).
-- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** soldered inside the locked coin-counter bay of the matte-black arcade cabinet · **Slip:** Prying the unlabeled EPROM chip free breaks the retro-arcade-game cover—the unplugged CRT flares blinding vector-green, scrolling the crew's real names and tomorrow's date while the trapped 1981 researcher's frantic dialing-home static spills out of every bowling-alley scoring monitor and ceiling speaker. · **Speed:** minutes · **Menace:** Unfiltered Resonance pulses trigger acute nosebleeds, amnesia blackouts, and waking underground-station hallucinations across the Fairground alley until the frame is grounded to a cold-water pipe and fed a copper-washed slug.
+  - **Thread:** The high-score screen flashes `M.I.N.-1981` (the dead researcher's initials; 🔒 not an Architect clue unless the GM has chosen the Architect and wants one).
+- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** soldered inside the locked coin-counter bay of the matte-black arcade cabinet · **Slip:** Prying the unlabeled EPROM chip free breaks the retro-arcade-game cover—the unplugged CRT flares blinding vector-green, scrolling the crew's real names and tomorrow's date while the trapped 1981 researcher's frantic dialing-home static spills out of every bowling-alley scoring monitor and ceiling speaker. · **Speed:** minutes · **Menace:** Unfiltered Resonance pulses trigger acute nosebleeds, amnesia blackouts, and waking hallucinations of an empty tiled waiting room across the Fairground alley until the frame is grounded to a cold-water pipe and fed a copper-washed slug.
 
 ### #35 The Pale Coat on Cemetery Road
 **Origin:** *Resurrection Mary* (American urban legend, Chicago) · [source](https://en.wikipedia.org/wiki/Resurrection_Mary) · ☑ link live; the core folklore matches, but weaknesses/Anchors/details marked in the entry are **our table's adaptations, not folklore**
@@ -610,8 +601,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Seed:** Three cabbies crashed swerving near the cemetery gates; Ministry wants the "road hazard" scrubbed quietly.
   - **Choice:** Grind down the bent iron bar (erases her immediately; buries the 1934 Ministry hit-and-run forever) *or* track down her grandniece and restore her name on the stone (exposes an old Ministry file; Audit +1).
   - **Thread:** The 1934 cover-up report bears the early stamp of the Suppression Bureau.
-- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** welded into the Old City Cemetery iron gate (miles from the Fairground dance halls) · **Slip:** Grinding or severing the palm-printed gate bar strips away her quiet young-woman-in-a-party-dress solidity—her breath freezes to hoarfrost, silent 1934 headlights wash across her translucent face, and she thins into a soaking-wet wool cardigan and scorch-cold mist that blisters wrought iron. · **Speed:** 1d6 hours · **Menace:** Vehicle heaters and brakes fail instantaneously along Cemetery Road as sudden interior windshield frost blinds drivers, threatening fatal crashes until her lost dancing shoe is returned to her unmarked plot.
-- ⚠ **Cover Anchor (adopted):** the original Anchor is a poor fit for the rule; use **her soaking-wet 1934 pale wool cardigan (on her shoulders or left in a back seat); the palm-printed gate bar is only a site trace** as the cover Anchor.
+- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept (cover Anchor, adopted 2026-11-21):** her soaking-wet 1934 pale wool cardigan, on her shoulders or left on a back seat (the gate bar is only a trace) · **Slip:** Grinding or severing the palm-printed gate bar strips away her quiet young-woman-in-a-party-dress solidity—her breath freezes to hoarfrost, silent 1934 headlights wash across her translucent face, and she thins into a soaking-wet wool cardigan and scorch-cold mist that blisters wrought iron. · **Speed:** 1d6 hours · **Menace:** Vehicle heaters and brakes fail instantaneously along Cemetery Road as sudden interior windshield frost blinds drivers, threatening fatal crashes until her lost dancing shoe is returned to her unmarked plot.
 
 ### #36 The Asphalt Manifestos
 **Origin:** *Toynbee Tiles* (American urban mystery, 1980s–present) · [source](https://en.wikipedia.org/wiki/Toynbee_tiles) · ✅ page supports the core folklore and the claims made on it
@@ -621,13 +611,12 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Is:** Quiet Twice-Born retired paving worker gluing Resonance-dampening wards into street tar through a hatch cut in his van floor. **Anchor:** Tar-stained steel putty knife wrapped in masking tape. **Weakness:** Municipal asphalt solvents dissolve the wards—if city crews repave over them, the pinned Resonance below erupts.
   - **Became:** His younger brother vanished on a Subway errand in 1983, and he believes spelling the message across forty intersections will anchor a safe path back before the Omen wakes.
 - **Scare / comedy:**
-  - **Scare:** Standing on a fresh crosswalk tile at 3am, you feel rhythmic iron vibrations under your sneakers—like a heavy train idling six feet beneath solid mud.
+  - **Scare:** Standing on a fresh crosswalk tile at 3am, you feel rhythmic iron vibrations under your sneakers—like a low machine humming somewhere under the asphalt.
   - **Comedy:** Street-art bloggers and a pretentious Meridian gallery curator keep prying up the tiles with chisels to sell as "outsider installations," oblivious to the fact that they're popping the lid off a Resonance pressure valve.
 - **Score seed, choice, thread:**
   - **Seed:** Apex scanners spiked at six Old City intersections; the Ministry suspects a Twice-Born signaling cell.
   - **Choice:** Confiscate the putty knife and arrest him for Reyes (stops public curiosity; breaks the wards holding back local Omen tremors) *or* protect his final intersection overnight (Heat +2, gains a devoted street-level informant).
-  - **Thread:** Plotting all forty tiles on a city map traces the exact silhouette of Line 0.
-- ⚠ ADAPT: "maps Line 0 across streets" breaks "no fixed address". The tiles show a *different* route each month.
+  - **Thread:** Plotting the tiles on a city map traces a route that is different every month and never repeats (Subway sign; no fixed address).
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** tucked inside the floor-hatch tool roll of his dented Old City paving van · **Slip:** Taking the tape-wrapped putty knife breaks the retired paving worker's quiet human cover—black street tar beads along his knuckles and eyelids, his voice grinds into the low iron hum of an idling train, and his linoleum crosswalk plaques peel loose across forty shifting Old City intersections. · **Speed:** 1d6 hours · **Menace:** With his dampening wards unraveling along the month's shifting route, pinned Resonance erupts through cracked asphalt—heaving crosswalks and shaking buildings with phantom rail tremors that light up Apex scanners across Old City.
 
 ### #37 The Pop-Up That Won't Close
@@ -642,9 +631,8 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Comedy:** The exhausted night-shift copy-shop manager assumes it's "another corporate printer-driver update" and puts the crew on hold with a cheerful outsourced IT helpline while the fax spits blood-red toner.
 - **Score seed, choice, thread:**
   - **Seed:** Two Meridian accountants fainted in a Kinko's-style copy shop; Apex thinks a rogue hacker tapped their subnet.
-  - **Choice:** Cut the copper trunk and scrap the modem (clears the Echo; destroys a backup copy of a Meridian Group shell-company fax) *or* let the last page finish printing before cutting (Crew gains blackmail intel; one PC takes Resonance Stress).
-  - **Thread:** The final printed fax is an invoice from Apex Aegis to "The Architect's Trust."
-- ⚠ REMOVE "The Architect's Trust" (not canon); keep the Meridian Group link only.
+  - **Choice:** Cut the copper trunk and scrap the modem (clears the Echo; destroys a backup copy of a Meridian Group shell-company fax) *or* let the last page finish printing before cutting (Crew gains blackmail intel; one PC takes 2 Stress).
+  - **Thread:** The final printed fax is an invoice from an Apex shell company to the Meridian Group.
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** wired onto the dusty punch-down block inside the Meridian copy-shop basement phone closet · **Slip:** Pulling the scorched 1998 56k modem shatters the glitched-terminal cover—every unplugged monitor snaps blinding crimson, dead fax machines spit toner-slick sheets bearing the crew's real names and birthdates, and the 1999 temp's breathless panic shrieks through every handset and fluorescent fixture on the trunk. · **Speed:** minutes · **Menace:** Raw dial-tone pressure floods the copy shop's copper wiring, triggering immediate panic blackouts in anyone looking at a screen or touching grounded metal until the copper line is snipped with cold-iron shears while saying *"No, close the ticket."*
 
 ### #38 The Mystery Button Machine
@@ -668,16 +656,16 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 **Where/dread:** **The Overhang** · comic · **Suggested:** Season 1, pick 10 · *Funny*
 - **Three Layers:**
   - **Appears:** Overly polite pairs of pale strangers in identical beige raincoats knocking on Overhang doors with badges from "Municipal Occupancy Verification," asking which bedroom gets coldest at night—and vanishing if a neighbor steps out.
-  - **Is:** Reconnaissance Echoes shed by the Mimic (one entity, many fragments; GM-only) mimicking Ministry audit procedures to map hidden Twice-Born apartments. **Anchor:** Self-filling carbon-copy clipboard carried by the lead inspector. **Weakness:** Demanding their a third supervisor countersignature (Form 44-C) breaks their script and forces their ink-stained hollow faces to crack.
+  - **Is:** Reconnaissance Echoes shed by the Mimic (one entity, many fragments; GM-only) mimicking Ministry audit procedures to map hidden Twice-Born apartments. **Anchor:** Self-filling carbon-copy clipboard carried by the lead inspector. **Weakness:** Demanding a third supervisor's countersignature on Form 44-C breaks their script and forces their ink-stained hollow faces to crack.
   - **Became:** A burned-out Ministry census clerk's discarded audit binder soaked up Mimic Resonance and started running door-to-door sweeps on autopilot.
 - **Scare / comedy:**
   - **Scare:** They smile too wide in the porch light, write down the exact time you woke up this morning without asking, and step backward into a stairwell that doesn't have enough steps.
   - **Comedy:** The crew's own "Cover Story Roulette" fake inspectors knock on the *exact same door* at the *exact same second* as the Phantom Social Workers *and* Greta's actual intern, triggering a three-way bureaucratic badge-off before the strangers' smiles slide sideways.
 - **Score seed, choice, thread:**
   - **Seed:** Three Twice-Born families in the Overhang packed bags in panic after "Ministry auditors" visited unannounced.
-  - **Choice:** Burn the self-filling clipboard (saves the families; loses proof of who leaked the census list) *or* hand the clipboard to Greta (Greta traces the leak to Kress's desk, but now the Ministry holds the addresses).
+  - **Choice:** Burn the self-filling clipboard (saves the families; loses proof of who leaked the census list) *or* hand the clipboard to Greta (Greta traces the leak to a Section Chief's desk, *🔒 named Kress only from S7*, but now the Ministry holds the addresses).
   - **Thread:** The carbon-copy list includes Curios & Chronicles with a handwritten note: `CHECK CELLAR RUNES`.
-- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** clutched against the chest of the lead Overhang beige-raincoat inspector · **Slip:** Snatching the self-filling carbon-copy clipboard shatters their overly polite "Municipal Occupancy Verification" cover at once—their too-wide smiles slide sideways off hollow, paper-thin faces, wet blue carbon ink runs from their mouths, and they step backward in unison into stairwells that lack enough steps. · **Speed:** instant · **Menace:** Stripped of bureaucratic script, the Mimic-fragment scrambles hallway door numbers to trap witnesses and lunges with cold, ink-stained hands for anyone holding the census list unless shattered by demanding their a third supervisor countersignature (Form 44-C).
+- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** clutched against the chest of the lead Overhang beige-raincoat inspector · **Slip:** Snatching the self-filling carbon-copy clipboard shatters their overly polite "Municipal Occupancy Verification" cover at once—their too-wide smiles slide sideways off hollow, paper-thin faces, wet blue carbon ink runs from their mouths, and they step backward in unison into stairwells that lack enough steps. · **Speed:** instant · **Menace:** Stripped of bureaucratic script, the Mimic-fragment scrambles hallway door numbers to trap witnesses and lunges with cold, ink-stained hands for anyone holding the census list unless shattered by demanding a third supervisor's countersignature on Form 44-C.
 
 ### #40 The Passport From Nowhere
 **Origin:** *The Man from Taured / John Zegrus* (Modern urban legend, 1954/1960) · [source](https://en.wikipedia.org/wiki/John_Zegrus) · ✅ page supports the core folklore and the claims made on it

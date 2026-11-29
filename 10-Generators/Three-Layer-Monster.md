@@ -32,9 +32,11 @@ When you build a creature (`Is:` layer), always write: *what the Anchor is, wher
 ## The Anchor Item
 * **[Item: Name]:**
 * **Personal Weight:** Why this specific object?
-* **Seizure Fallout:** What happens in the 1d6 hours after it is taken?
+* **Cover slip and speed:** where the Anchor is kept, what the slip looks like, how fast (instant / minutes / 1d6 hours by default)?
+* **🔴 Choice with a cost:** two options, each with what the crew gets and who it hurts (the human cost before the payout).
+* **Who carries the joke (Menace Rule):** a person or the paperwork, never the creature.
 * **Destruction Consequence:** What changes if the crew destroys it?
 
-## AI Generation Directives
+## Writing rules
 * **Moral Complexity:** Never generate a "pure evil" monster. Every entity must have a specific, mundane person or routine they are trying to protect.
 * **Sensory Reveal:** When describing Layer 2, focus on Resonance (smell, sound, temperature) rather than visual "magic" effects.

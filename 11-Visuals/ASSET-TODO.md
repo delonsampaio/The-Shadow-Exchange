@@ -27,7 +27,7 @@ Legend: ☐ to do · ✅ done
 | ☐ | wiki portraits for the Broker, Ptolemy's luggage, Merton's true form | wait until the crew has seen them |
 | ☐ | **Before Session 4:** `map-region-s04.png` (prompt in `Living-Map.md`, label "Harlan's Diner") and `map-city-s04.png` (add the S4 pins to `docs/tools/map_pins.py` once the S4 prep names the place) | batch 6 review, 2026-11-28 |
 | ☐ | **Before Session 4:** re-render at 2K (they were saved at 1K, soft on the 75-inch TV) `location-harlans-diner.png` (also: no customers in the windows) and `location-wall-of-the-missing.png`; later, before each first appears: `npc-senna-calder`, `npc-madame-quill`, `npc-wim-lost-and-found` (attach the 1K image as the face reference) | batch 6 review |
-| ☐ | **Before Session 4:** face anchors `_anchors/anchor-harlan-okafor.png` and `anchor-renwick-stalls.png` (copy from the wiki portraits once Harlan's look is settled) | batch 6 review |
+| ☐ | **Before Session 4:** face anchor `_anchors/anchor-renwick-stalls.png` (copy from his wiki portrait). Harlan's is done: he and Dev were redrawn to match their names, 2026-11-28 | batch 6 review |
 | ☐ | S4 site, creature and first Biological prop | prompts are written with `Session-04-Prep.md` |
 | ☐ | `item-casting-mask-GM-PRIVATE.png` | GM-only, never on the Player Screen; prompt exists |
 | ☐ | images for the Fence, the Whisperer, the Ministry field office, the Docks, the Overhang playground | no prompts yet; ask the Co-GM when a session needs one |
