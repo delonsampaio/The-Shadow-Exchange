@@ -53,7 +53,7 @@ last_updated: 2026-11-28
 | `[SFX CUE: music-sting-<name>.mp3]` | **Dropped (GM, 2026-11-24): no stings or sound effects are made.** Skip any SFX cue you meet; the beat is carried by the read-aloud and the banner. |
 | `[VOICE CUE: music-sting-<name>.mp3]` | **Dropped with the stings (GM, 2026-11-24):** no recorded spoken lines are made; skip the cue. *(Zoltar no longer has a spoken fortune: GM 2026-11-22.)* |
 
-**Music command (Mac):** `bash ".../11-Visuals/fade-switch.sh" ".../11-Visuals/_Saved-Music/<file>.mp3" [once]`. If it prints "Missing track", the old music keeps playing: tell the GM in one line and pick a backup track (§2a). **Stop all music:** `osascript -e 'tell application "QuickTime Player" to close every document'`.
+**Music command (Mac):** `bash ".../11-Visuals/fade-switch.sh" ".../11-Visuals/_Saved-Music/<file>.mp3" [once]`. If it prints "Missing track", the old music keeps playing: tell the GM in one line and pick a backup track (§2a). **Stop all music:** `bash ".../11-Visuals/fade-switch.sh" stop` (fades out in under a second, then silence; GM 2026-11-29).
 
 **One cue-group per stop point.** A paired `IMAGE` + `MUSIC` cue written together for the same moment fires together. A cue that changes mid-beat gets its own pause. A paired cue counts as **one** change: fire both on the same "go" (in a mock too). A vocal track never fires over a live read-aloud unless the prep says the GM approved it; otherwise fire it before the text *(inline)* or after it.
 
@@ -103,21 +103,23 @@ The dashboard polls every 2 s, applies each op once, and shows a **"Co-GM Update
 | Heirloom pattern chosen (GM-private) | `pcinfo` → `pattern`, `stage` |
 | Table-invented canon (nickname, coin code, cover story, lease theory…) | `gag` (`nick`, `coin`, `cov`, `lease`, …) — a `gag` op **replaces** that gag's note, so always send the full running text (all three nicknames, not just the newest) |
 | Crew reputation / ability / upgrades / hunting ground | `gag` `crewdef` (the `crew` op takes numbers only) |
-| Firm standings (Harrow, Castellan, Meridian, Hunter Underground) | `gag` `firms`; floor −2 at creation |
+| Firm standings (Hunter Underground, Harrow & Sons, Castellan Retrieval, Meridian Group) | `faction` ids 5–8; floor −2 at creation |
 | The four closing answers (Session 0) | `gag` `promises`, and `Campaign-Current-State.md` → Table Promises |
 | A roll's cost / push / resist / flashback | `stress` (absolute new value) |
 | Harm taken or healed | `harm` |
 | Trauma / XP marked | `pcinfo` (`trauma`, `xp`); crew XP → `crew` key `xp` |
-| A clock ticks | `clock` (`det`, `surge`, `bio`, `sub`, `omen`, `aud`, `subdue`, `cor`) |
-| Heat / Coin / Rep / Wanted / Tier change | `crew` |
-| New NPC meets the crew | `npc_add` |
+| A clock ticks | `clock` (`det`, `surge`, `bio`, `sub`, `omen`, `aud`, `subdue`, `cor`, or one you created) |
+| A new clock starts (a healing clock, a long-term project, a score's goal clock) | `clock` with a new `id` plus `name` and `total` (`"secret":true` if GM-only); `clock_del` when it is done. One still running at session end goes into `INIT_CLOCKS` (§6) |
+| Heat / Coin / Rep / Wanted / Tier / Twice-Born Favor change | `crew` (`favor` 0–3); Hold → `crew` key `hold`, `value` true (strong) / false (weak) |
+| New NPC meets the crew, or an NPC's status changes | `npc_add` (the same name again updates that NPC: `status`, `note`, `faction`) |
 | Anchor taken / returned / refused / destroyed | `anchor_add` / `anchor_status` **and** the matching `faction` standing |
 | A Thorne tell is planted / caught (GM-secret) | `tell` (state 1 planted, 2 caught) |
 | A mechanic is taught / understood | `taught` (state 1 / 2) |
 | Running gag beat (Consequence's spot, Greta's form no., PTOLEMY's charge, Zoltar card) | `gag` |
 
 **The dashboard uses numbers and short keys; anything else is silently ignored:**
-- `faction`: `id` 1 Ministry · 2 Apex Aegis · 3 Twice-Born · 4 Subway; `standing` is the status **plus 3** (0 = −3, 3 = neutral, 4 = +1, 6 = +3). The rival firms are not factions: use `gag` `firms`.
+- `faction`: `id` 1 Ministry · 2 Apex Aegis · 3 Twice-Born · 4 Subway · 5 Hunter Underground · 6 Harrow & Sons · 7 Castellan Retrieval · 8 Meridian Group; `standing` is the status **plus 3** (0 = −3, 3 = neutral, 4 = +1, 6 = +3).
+- `npc_add` `status`: 0 Loyal · 1 Neutral · 2 Wary · 3 Hostile · 4 Compromised · 5 Missing.
 - `anchor_add` / `anchor_status`: `status` 0 In Vault · 1 Active · 2 Seized · 3 Destroyed · 4 Returned · 5 Refused.
 - `harm`: `slot` 0–2 (the PC's three harm slots), `value` 0–3 (0 = empty, else the harm level).
 - `tell`: `id` 1–9 (`Campaign-Arc.md` §5), `state` 0 unplanted · 1 planted · 2 caught.
@@ -207,7 +209,7 @@ The Co-GM can make an image through the Gemini API (`docs/tools/gemini_image.py`
 | "tick [clock]" | Update the Mechanical Change Log; if public, update `scene.js` clocks |
 | "roll the entanglement" / "heat" | Compute Heat per `07-Clocks/Heat-and-Entanglements.md` §1; **ask the GM to roll** (dice = Wanted level; 0 → two dice, keep the lowest) and read the column for current Heat; give the city skin and the SRD ways out. The Co-GM never rolls |
 | "who's [NPC]?" | Check `03-NPCs/NPC-Index.md` status first (never resurrect the dead); voice them in full dialogue; do not paraphrase |
-| "stop the music" | Run the stop command |
+| "stop the music" | Run the stop command: `fade-switch.sh stop` (a short fade, then silence) |
 | "music back" | Re-fire `currentLoop` (the scene's looping track) if the music was stopped |
 | "wrap it 2" / "wrap it 3" / "wrap it 4" | Switch to the express finale: read `05-Sessions/Express-Ending-Kit.md`, report the Living Finale Envelope, declare Arc IV early, run the Compress Protocol and prep the 3–4 session finale |
 | "end session" *(only when the session is finished)* | §6 (step 0 runs the End-of-Session Ritual) |

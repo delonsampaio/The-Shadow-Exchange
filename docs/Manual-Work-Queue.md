@@ -12,7 +12,7 @@ Updated 2026-11-28. Anything I recommend that only you can do (generate an image
 - [x] Test `fade-switch.sh` once (QuickTime Player must be allowed to be controlled; macOS may prompt). *(done in the mocks, 2026-11-22/23)*
 - [x] After the mock: reset `player-screen/scene.js` to the title card and `dashboard-feed/feed.js` to its header, and stop the music (the end-of-mock reset). *(done after mock 0 and mock 1)*
 - [x] *(done 2026-11-24: both fine)* **Listen to the two vocal tracks** before they go on the public Soundtrack page: `music-vocal-scanner-station` (Session 0) and `music-vocal-fairground` (Session 1). Their words were generated, so check they give nothing away, then tell the Co-GM to clear them (`11-Visuals/Wiki-Soundtrack.md`, "Track hold"). (`music-vocal-bookshop-radio` is a spare that no session cues; listen to it only if it ever gets played.)
-- [ ] **Living-room tech check (batch 6 review, 2026-11-28).** The music script and the dashboard changed, so run these once:
+- [x] *(done 2026-11-29: all seven steps passed; "stop the music" now fades)* **Living-room tech check (batch 6 review, 2026-11-28).** The music script and the dashboard changed, so run these once:
   1. Laptop to TV as an **extended** display (not mirrored); turn off display sleep for the night (or run `caffeinate -d` in a spare terminal).
   2. `Player-Screen.html` on the TV, full screen (Cmd-Ctrl-F); from the couch, check that no edge is cut off.
   3. Ask the Co-GM for one test scene (image + caption + card + banner), then the reset to the title card.
@@ -20,7 +20,8 @@ Updated 2026-11-28. Anything I recommend that only you can do (generate an image
   5. Read two lines aloud over `music-vocal-scanner-station` at table volume: can everyone hear you?
   6. **Reload `GM-Dashboard.html`** (now `S0-v17`; it starts clean). Press `P`: secret clocks and their log lines blur.
   7. Click *Copy end-of-session snapshot* once (macOS may ask about the clipboard).
-- [ ] Decide when to **push** (a large set of campaign and site changes is waiting; push only when you say "push").
+
+- [ ] **Reload `GM-Dashboard.html` once** (Cmd-R): it is now `S0-v18` (2026-11-29: Twice-Born Favor, the four firm rows, new clocks from the feed). It should start clean.
 
 ## Optional before Session 0 (nice to have)
 - [ ] A fairground street image for the Session 1 approach (prompt drafted in the chat; optional — the map and the theater image already cover it).

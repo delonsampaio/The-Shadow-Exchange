@@ -18,11 +18,11 @@
   <script>if(!window.React||!window.ReactDOM||!window.Babel){document.body.insertAdjacentHTML('afterbegin','<p style="color:#fbbf24;font:18px sans-serif;padding:24px">Dashboard libraries missing — check 11-Visuals/vendor/ (react, react-dom, babel, tailwind).</p>');}</script>
 
   <script type="text/babel">
-    const { useState, useEffect } = React;
+    const { useState, useEffect, useRef } = React;
 
     // Bump SAVE_VERSION whenever the INIT_* constants below are updated at end of session.
     // The dashboard auto-saves to this browser; a refresh will NOT lose state mid-session.
-    const SAVE_VERSION = 'S0-v17';
+    const SAVE_VERSION = 'S0-v18';
     try { Object.keys(localStorage).filter(k => k.startsWith('se_') && !k.startsWith('se_' + SAVE_VERSION + '_')).forEach(k => localStorage.removeItem(k)); } catch (e) {}   // drop old versions' saves
     function usePersist(key, init) {
       const k = 'se_' + SAVE_VERSION + '_' + key;
@@ -33,10 +33,15 @@
       return [v, setV];
     }
 
+    // Clocks: the eight below always exist. The Co-GM can add more mid-session (a healing clock, a long-term project,
+    // a score's goal clock) with a clock op that carries name + total, and remove one with clock_del (push.sh header).
     // ─── Campaign Data ──────────────────────────────────────────────────────────
     // After each session, update the values below to reflect final session state.
 
-    const INIT_CREW = { heat: 0, coin: 0, rep: 0, wanted: 0, tier: 0, xp: 0, hold: false };
+    const INIT_CREW = { heat: 0, coin: 0, rep: 0, wanted: 0, tier: 0, xp: 0, hold: false, favor: 0 };
+    // Caps shown next to the crew numbers: Heat 9 (then +1 Wanted), Rep 12 (SRD), Twice-Born Favor 3 held, Coin = what the lair vault holds
+    // (8 with the old bank vault; 16 after the second Vault box: House-Rules). Change coin here when the vault grows.
+    const CAPS = { heat: 9, coin: 8, rep: 12, favor: 3 };
 
     const INIT_PCS = [
       { id: 1, name: '[PC 1]', role: '—', stress: 0, harm: [0, 0, 0], trauma: 0, xp: 0, vice: '', purveyor: '', heirloom: '', pattern: '', stage: 0, friend: '', rival: '' },
@@ -46,12 +51,12 @@
 
     const INIT_CLOCKS = [
       { id: 'det',  name: 'Detection',             total: 4, cur: 0, fill: '#dc2626', secret: false },
-      { id: 'surge',name: 'The Surge (S1 only)',   total: 6, cur: 0, fill: '#c2410c', secret: false },
+      { id: 'surge',name: 'The Surge',             total: 6, cur: 0, fill: '#c2410c', secret: false },
       { id: 'bio',  name: 'Bio Spoilage',          total: 3, cur: 0, fill: '#ea580c', secret: false },
       { id: 'sub',  name: 'Subway Decay',          total: 6, cur: 0, fill: '#7f1d1d', secret: true  },
       { id: 'omen', name: 'The Omen',              total: 8, cur: 0, fill: '#7c3aed', secret: true  },
-      { id: 'aud',  name: 'Ministry Audit (GM-secret until S4)', total: 4, cur: 0, fill: '#b45309', secret: true  },
-      { id: 'subdue',name: 'Subdue (a fight only)', total: 6, cur: 0, fill: '#9a3412', secret: false },
+      { id: 'aud',  name: 'Ministry Audit',        total: 4, cur: 0, fill: '#b45309', secret: true  },   // GM-secret until S4
+      { id: 'subdue',name: 'Subdue',                total: 6, cur: 0, fill: '#f59e0b', secret: false },   // a fight only
       { id: 'cor',  name: "Innocent's Corruption", total: 4, cur: 0, fill: '#be185d', secret: true  },
     ];
 
@@ -65,6 +70,10 @@
       { id: 2, name: 'Apex Aegis',   standing: 3 },
       { id: 3, name: 'Twice-Born',   standing: 3 },
       { id: 4, name: 'Subway',       standing: 3 },
+      { id: 5, name: 'Hunter Underground', standing: 3 },
+      { id: 6, name: 'Harrow & Sons',      standing: 3 },
+      { id: 7, name: 'Castellan Retrieval', standing: 3 },
+      { id: 8, name: 'Meridian Group',     standing: 3 },
     ];
 
     // Anchors the crew has touched. status index: 0 In Vault · 1 Active · 2 Seized · 3 Destroyed · 4 Returned · 5 Refused
@@ -134,7 +143,6 @@
       { id: 'crewdef',label: 'Crew: reputation / ability / upgrade', note: '' },
       { id: 'coin',  label: 'Zoltar coin code',             note: '' },
       { id: 'lease', label: 'Lease theories',               note: '' },
-      { id: 'firms', label: 'Firm standings (Harrow / Castellan / Meridian / Hunter UG)', note: '' },
       { id: 'promises', label: 'Table promises (closing answers)', note: '' },
       { id: 'rent', label: 'Who says "we have rent"', note: '' },
       { id: 'stalls',label: 'Stalls: investment opportunities (target 4+)', note: '' },
@@ -231,12 +239,12 @@
               fontSize="18"
               fontFamily="monospace"
               fontWeight="bold"
-              fill={c.cur === c.total ? c.fill : '#a1a1aa'}
+              fill={c.cur === c.total ? c.fill : c.cur > 0 ? '#f4f4f5' : '#71717a'}
             >
               {c.cur}
             </text>
           </svg>
-          <p className={`text-[12px] font-bold uppercase tracking-wide text-center mt-2 leading-tight ${c.secret ? 'text-purple-400' : 'text-zinc-500'}`}>
+          <p className={`text-[12px] font-bold uppercase tracking-wide text-center mt-2 leading-tight ${c.secret ? 'text-purple-300' : c.cur > 0 ? 'text-zinc-100' : 'text-zinc-500'}`}>
             {c.name}
           </p>
           <p className="text-[11px] font-mono text-zinc-500 mt-0.5">{c.cur}/{c.total}</p>
@@ -278,7 +286,7 @@
         const poll = () => {
           const sc = document.createElement('script');
           sc.src = 'player-screen/scene.js?t=' + Date.now();
-          sc.onload = () => { try { const s = window.SCENE; if (s) setTv({ image: s.image, caption: s.caption, card: s.card, crew: s.crew, clocks: s.clocks }); } catch (e) {} sc.remove(); };
+          sc.onload = () => { try { const s = window.SCENE; if (s) setTv({ image: s.image, caption: s.caption, card: s.card, crew: s.crew, clocks: s.clocks, nowPlaying: s.nowPlaying }); } catch (e) {} sc.remove(); };
           sc.onerror = () => sc.remove();
           document.head.appendChild(sc);
         };
@@ -293,6 +301,7 @@
         window.addEventListener('keydown', onKey);
         return () => window.removeEventListener('keydown', onKey);
       }, []);
+      const [rulesOpen, setRulesOpen] = usePersist('rulesopen', true);
       const [newAnchor, setNewAnchor] = useState('');
       const [newNpc, setNewNpc]       = useState('');
 
@@ -304,24 +313,27 @@
         scene: `Now: ${o.beat !== undefined ? o.beat : ''} ${o.title !== undefined ? o.title : ''}${o.next ? ' → next ' + o.next : ''}`,
         stress: `PC ${o.pc} Stress → ${o.value}`,
         harm: `PC ${o.pc} Harm slot ${o.slot + 1} → ${HARM_LABELS[o.value]}`,
-        clock: `Clock ${o.id} → ${o.value !== undefined ? o.value : '+' + o.delta}`,
+        clock: `Clock ${o.name || o.id} → ${o.value !== undefined ? o.value : o.delta !== undefined ? '+' + o.delta : ''}${o.total ? '/' + o.total : ''}`,
+        clock_del: `Clock ${o.id} removed`,
         crew: `${o.key} → ${o.value !== undefined ? o.value : '+' + o.delta}`,
         taught: `Taught ${o.id}: ${TAUGHT_LABELS[o.state]}`,
         tell: `Tell ${o.id}: ${TELL_LABELS[o.state]}`,
         pc: `PC ${o.pc}: ${o.name || ''}`,
         pcinfo: `PC ${o.pc} details updated`,
         faction: `Faction ${o.id} → ${STAND_LABELS[o.standing]}`,
-        npc_add: `New NPC: ${o.name}`,
+        npc_add: `NPC: ${o.name}${o.status !== undefined ? ' (' + STATUS_LABELS[o.status] + ')' : ''}`,
         anchor_add: `Anchor: ${o.name}`,
         anchor_status: `${o.name} → ${ANCHOR_STATUSES[o.status]}`,
         gag: `Note: ${o.label || o.id}`
       }[o.op] || o.op);
       // A mistyped op must never fail silently: it is logged in red and not applied (push.sh rejects most of these first).
-      const opProblem = (o) => {
+      // `known` maps the clock ids that exist right now (plus any created earlier in the same batch) to their secret flag.
+      const opProblem = (o, known) => {
         const pcOk = INIT_PCS.some(p => p.id === o.pc);
         switch (o.op) {
           case 'crew':    return Object.prototype.hasOwnProperty.call(INIT_CREW, o.key) ? null : 'unknown crew key "' + o.key + '"';
-          case 'clock':   return INIT_CLOCKS.some(c => c.id === o.id) ? null : 'unknown clock id "' + o.id + '"';
+          case 'clock':   return known.has(o.id) || (o.name && o.total > 0) ? null : 'unknown clock id "' + o.id + '" (a new clock needs name and total)';
+          case 'clock_del': return known.has(o.id) ? null : 'unknown clock id "' + o.id + '"';
           case 'stress': case 'harm': case 'pc': case 'pcinfo': return pcOk ? null : 'unknown pc ' + o.pc;
           case 'tell':    return INIT_TELLS.some(t => t.id === o.id) ? null : 'unknown tell id ' + o.id;
           case 'taught':  return INIT_TAUGHT.some(t => t.id === o.id) ? null : 'unknown taught id "' + o.id + '"';
@@ -333,8 +345,21 @@
       const applyOp = (o) => {
         const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
         switch (o.op) {
-          case 'crew':    setCrew(p => ({ ...p, [o.key]: Math.max(0, o.delta !== undefined ? (p[o.key] || 0) + o.delta : o.value) })); break;
-          case 'clock':   setClocks(p => p.map(c => c.id === o.id ? { ...c, cur: clamp(o.delta !== undefined ? c.cur + o.delta : o.value, 0, c.total) } : c)); break;
+          case 'crew':    setCrew(p => {
+            if (o.key === 'hold') return { ...p, hold: o.value === true || o.value === 1 || String(o.value).toLowerCase() === 'strong' };
+            const v = Math.max(0, o.delta !== undefined ? (p[o.key] || 0) + o.delta : o.value);
+            return { ...p, [o.key]: o.key === 'favor' ? Math.min(CAPS.favor, v) : v };
+          }); break;
+          case 'clock':   setClocks(p => {
+            const next = c => o.delta !== undefined ? c.cur + o.delta : (o.value !== undefined ? o.value : c.cur);
+            if (p.some(c => c.id === o.id)) return p.map(c => {
+              if (c.id !== o.id) return c;
+              const total = o.total > 0 ? o.total : c.total;
+              return { ...c, ...(o.name ? { name: o.name } : {}), ...(o.fill ? { fill: o.fill } : {}), ...(o.secret !== undefined ? { secret: !!o.secret } : {}), total, cur: clamp(next(c), 0, total) };
+            });
+            return [...p, { id: o.id, name: o.name, total: o.total, cur: clamp(o.value || 0, 0, o.total), fill: o.fill || '#eab308', secret: !!o.secret }];
+          }); break;
+          case 'clock_del': setClocks(p => p.filter(c => c.id !== o.id)); break;
           case 'stress':  setPcs(p => p.map(pc => pc.id === o.pc ? { ...pc, stress: clamp(o.value, 0, 9) } : pc)); break;
           case 'harm':    setPcs(p => p.map(pc => pc.id === o.pc ? { ...pc, harm: pc.harm.map((h, i) => i === o.slot ? clamp(o.value, 0, 3) : h) } : pc)); break;
           case 'pc':      setPcs(p => p.map(pc => pc.id === o.pc ? { ...pc, ...(o.name !== undefined ? { name: o.name } : {}), ...(o.role !== undefined ? { role: o.role } : {}) } : pc)); break;
@@ -342,14 +367,19 @@
           case 'taught':  setTaught(p => p.map(t => t.id === o.id ? { ...t, state: clamp(o.state, 0, 2) } : t)); break;
           case 'gag':     setGags(p => p.some(g => g.id === o.id) ? p.map(g => g.id === o.id ? { ...g, note: (document.activeElement && document.activeElement.dataset && document.activeElement.dataset.gag === o.id) ? g.note : o.note } : g) : [...p, { id: o.id, label: o.label || o.id, note: o.note || '' }]); break;
           case 'faction': setFactions(p => p.map(f => f.id === o.id ? { ...f, standing: clamp(o.standing, 0, 6) } : f)); break;
-          case 'anchor_add':    setAnchors(p => [...p, { id: Date.now() + Math.random(), name: o.name, status: o.status || 0 }]); break;
+          case 'anchor_add':    setAnchors(p => p.some(a => a.name === o.name)   // re-adding the same name updates it, never a duplicate row
+            ? p.map(a => a.name === o.name ? { ...a, ...(o.status !== undefined ? { status: o.status } : {}) } : a)
+            : [...p, { id: Date.now() + Math.random(), name: o.name, status: o.status || 0 }]); break;
           case 'anchor_status': setAnchors(p => p.map(a => a.name === o.name ? { ...a, status: o.status } : a)); break;
-          case 'npc_add': setNpcs(p => [...p, { id: Date.now() + Math.random(), name: o.name, faction: o.faction || '—', note: o.note || '', status: o.status === undefined ? 1 : o.status }]); break;
+          case 'npc_add': setNpcs(p => p.some(n => n.name === o.name)   // same name again = update (status, note, faction)
+            ? p.map(n => n.name === o.name ? { ...n, ...(o.faction !== undefined ? { faction: o.faction } : {}), ...(o.note !== undefined ? { note: o.note } : {}), ...(o.status !== undefined ? { status: o.status } : {}) } : n)
+            : [...p, { id: Date.now() + Math.random(), name: o.name, faction: o.faction || '—', note: o.note || '', status: o.status === undefined ? 1 : o.status }]); break;
           case 'pcinfo':  setPcs(p => p.map(pc => pc.id === o.pc ? { ...pc, ...Object.fromEntries(Object.entries(o).filter(([k]) => ['vice','purveyor','heirloom','pattern','stage','friend','rival','trauma','xp'].includes(k))) } : pc)); break;
           case 'scene':   setScene(p => ({ ...p, ...(o.beat !== undefined ? { beat: o.beat } : {}), ...(o.title !== undefined ? { title: o.title } : {}), ...(o.next !== undefined ? { next: o.next } : {}) })); break;
           default: break;
         }
       };
+      const clocksRef = useRef(clocks); clocksRef.current = clocks;   // the feed poll below is set up once, so it reads clocks through this
       useEffect(() => {
         const seqKey = 'se_' + SAVE_VERSION + '_feedseq';
         const poll = () => {
@@ -365,7 +395,13 @@
               if (maxSeq < last) { last = 0; try { localStorage.setItem(seqKey, '0'); } catch (e) {} }   // feed.js was reset
               const fresh = ops.filter(o => o.seq > last).sort((a, b) => a.seq - b.seq);
               if (fresh.length) {
-                fresh.forEach(o => { if (!opProblem(o)) applyOp(o); });
+                const known = new Map(clocksRef.current.map(c => [c.id, !!c.secret]));
+                const checked = fresh.map(o => {
+                  const bad = opProblem(o, known);
+                  if (!bad && o.op === 'clock' && (!known.has(o.id) || o.secret !== undefined)) known.set(o.id, !!o.secret);
+                  return { o, bad, secret: o.op === 'tell' || ((o.op === 'clock' || o.op === 'clock_del') && !!known.get(o.id)) || o.pattern !== undefined || o.stage !== undefined };
+                });
+                checked.forEach(({ o, bad }) => { if (!bad) applyOp(o); });
                 try { localStorage.setItem(seqKey, String(fresh[fresh.length - 1].seq)); } catch (e) {}
                 const t = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
                 const touched = {};
@@ -379,12 +415,8 @@
                   else if (o.op === 'faction') touched['faction:' + o.id] = 1;
                 });
                 setFlash(touched); setTimeout(() => setFlash({}), 3500);
-                const entries = [...fresh].reverse().map(o => {
-                  const bad = opProblem(o);
-                  return { t, bad: !!bad,
-                    secret: o.op === 'tell' || (o.op === 'clock' && INIT_CLOCKS.some(c => c.id === o.id && c.secret)) || o.pattern !== undefined || o.stage !== undefined,
-                    text: bad ? '⚠ NOT APPLIED (' + bad + '): ' + describe(o) : describe(o) };
-                });
+                const entries = [...checked].reverse().map(({ o, bad, secret }) => ({ t, bad: !!bad, secret,
+                  text: bad ? '⚠ NOT APPLIED (' + bad + '): ' + describe(o) : describe(o) }));
                 setFeedLog(p => [...entries, ...p].slice(0, 60));
               }
             } catch (e) {}
@@ -400,7 +432,8 @@
       const copySnapshot = () => {
         const snap = {
           crew,
-          pcs: pcs.map(p => ({ id: p.id, name: p.name, role: p.role, stress: p.stress, harm: p.harm, trauma: p.trauma, xp: p.xp, vice: p.vice, heirloom: p.heirloom, pattern: p.pattern, stage: p.stage, friend: p.friend, rival: p.rival })),
+          scene,
+          pcs: pcs.map(p => ({ id: p.id, name: p.name, role: p.role, stress: p.stress, harm: p.harm, trauma: p.trauma, xp: p.xp, vice: p.vice, purveyor: p.purveyor, heirloom: p.heirloom, pattern: p.pattern, stage: p.stage, friend: p.friend, rival: p.rival })),
           clocks: clocks.map(c => c.name + ': ' + c.cur + '/' + c.total),
           factions: factions.map(f => f.name + ': ' + STAND_LABELS[f.standing]),
           anchors: anchors.map(a => a.name + ' (' + ANCHOR_STATUSES[a.status] + ')'),
@@ -415,7 +448,7 @@
         catch (e) { window.prompt('Copy this and paste it to the Co-GM:', text); }
       };
 
-      const adjCrew    = (k, d) => setCrew(p => ({ ...p, [k]: Math.max(0, p[k] + d) }));
+      const adjCrew    = (k, d) => setCrew(p => ({ ...p, [k]: Math.max(0, Math.min(k === 'favor' ? CAPS.favor : Infinity, (p[k] || 0) + d)) }));
       const toggleHold = ()     => setCrew(p => ({ ...p, hold: !p.hold }));
 
       const editPc = (id, k, v) => setPcs(p => p.map(pc => pc.id === id ? { ...pc, [k]: v } : pc));
@@ -481,6 +514,8 @@
               className={`text-xs font-mono px-2.5 py-1.5 rounded-lg border ${veil ? 'border-purple-500 text-purple-300 bg-purple-950/30' : 'border-zinc-700 text-zinc-400'}`}>
               {veil ? '🔒 Secrets blurred (P)' : '👁 Secrets visible (P)'}
             </button>
+            <button onClick={copySnapshot} className="text-xs font-mono px-2.5 py-1.5 rounded-lg border border-zinc-700 text-zinc-300 hover:border-amber-600 hover:text-amber-400">{copied ? '✓ Copied: paste it to the Co-GM' : 'Copy snapshot'}</button>
+            <button onClick={resetAll} className="text-[11px] font-mono text-zinc-600 hover:text-zinc-400 uppercase tracking-widest px-1">reset</button>
             <div className="flex items-center gap-0.5 bg-zinc-900 border border-zinc-800 rounded-xl p-2 flex-wrap">
               {[
                 ['Heat',   'heat',   'text-orange-400', 'text-orange-500'],
@@ -488,12 +523,13 @@
                 ['Rep',    'rep',    'text-zinc-300',   'text-zinc-400'],
                 ['Wanted', 'wanted', 'text-red-400',    'text-red-500'],
                 ['XP',     'xp',     'text-sky-400',    'text-sky-500'],
+                ['Favor',  'favor',  'text-emerald-400', 'text-emerald-500'],
               ].map(([label, key, color, dim]) => (
                 <div key={key} className={`flex flex-col items-center px-2 sm:px-3 rounded-lg transition-all ${flash['crew:' + key] ? 'ring-2 ring-amber-400 bg-amber-950/30' : ''}`}>
                   <span className={`text-[11px] uppercase font-bold tracking-wide ${dim}`}>{label}</span>
                   <div className="flex items-center gap-1 mt-0.5">
                     <button onClick={() => adjCrew(key, -1)} className="w-6 h-6 flex items-center justify-center rounded bg-zinc-800/70 hover:bg-zinc-700 text-zinc-300 hover:text-amber-400 text-sm font-bold leading-none">−</button>
-                    <span className={`text-lg font-mono font-black ${color} min-w-[1.5rem] text-center`}>{crew[key]}</span>
+                    <span className={`text-lg font-mono font-black ${color} min-w-[1.5rem] text-center`}>{crew[key] || 0}{CAPS[key] !== undefined && <span className={`text-[11px] font-bold ${(crew[key] || 0) > CAPS[key] ? 'text-red-400' : 'text-zinc-600'}`}>/{CAPS[key]}</span>}</span>
                     <button onClick={() => adjCrew(key, 1)} className="w-6 h-6 flex items-center justify-center rounded bg-zinc-800/70 hover:bg-zinc-700 text-zinc-300 hover:text-amber-400 text-sm font-bold leading-none">+</button>
                   </div>
                 </div>
@@ -501,7 +537,7 @@
 
               <div className="w-px h-10 bg-zinc-800 mx-1" />
 
-              <div className="flex flex-col items-center px-2 sm:px-3">
+              <div className={`flex flex-col items-center px-2 sm:px-3 rounded-lg transition-all ${flash['crew:tier'] ? 'ring-2 ring-amber-400 bg-amber-950/30' : ''}`}>
                 <span className="text-[11px] uppercase font-bold tracking-wide text-zinc-500">Tier</span>
                 <div className="flex items-center gap-1 mt-0.5">
                   <button onClick={() => adjCrew('tier', -1)} className="w-6 h-6 flex items-center justify-center rounded bg-zinc-800/70 hover:bg-zinc-700 text-zinc-300 hover:text-amber-400 text-sm font-bold leading-none">−</button>
@@ -510,7 +546,7 @@
                 </div>
               </div>
 
-              <div className="flex flex-col items-center px-2 sm:px-3">
+              <div className={`flex flex-col items-center px-2 sm:px-3 rounded-lg transition-all ${flash['crew:hold'] ? 'ring-2 ring-amber-400 bg-amber-950/30' : ''}`}>
                 <span className="text-[11px] uppercase font-bold tracking-wide text-zinc-500">Hold</span>
                 <button onClick={toggleHold}
                   className={`mt-0.5 text-[12px] font-mono font-bold px-2 py-0.5 rounded border transition-all ${
@@ -537,7 +573,7 @@
                 <span className="uppercase tracking-wide mr-2">On the TV</span>
                 {tv ? (
                   <span className={(tv.crew && (tv.clocks || []).length > 0) ? 'text-red-400' : 'text-zinc-400'}>
-                    {tv.image ? '' : 'title card · '}{tv.caption || 'no caption'} · card: {tv.card ? (tv.card.style + (tv.card.title ? ' “' + tv.card.title + '”' : '')) : '—'} · crew strip: {tv.crew ? 'ON' : 'off'} · clocks: {(tv.clocks || []).map(c => c.name).join(', ') || '—'}
+                    {tv.image ? '' : 'title card · '}{tv.caption || 'no caption'} · card: {tv.card ? (tv.card.style + (tv.card.title ? ' “' + tv.card.title + '”' : '')) : '—'} · crew strip: {tv.crew ? `Heat ${tv.crew.heat} · Coin ${tv.crew.coin} · Rep ${tv.crew.rep}` : 'off'} · clocks: {(tv.clocks || []).map(c => c.name + ' ' + c.cur + '/' + c.total).join(', ') || '—'} · ♪ {tv.nowPlaying ? String(tv.nowPlaying).replace(/\.mp3$/, '') : '—'}
                   </span>
                 ) : <span>(waiting for scene.js)</span>}
               </div>
@@ -573,13 +609,13 @@
               <h2 className="text-[12px] font-black uppercase tracking-[0.2em] text-zinc-500 mb-2">PC Vitals</h2>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
                 {pcs.map(pc => (
-                  <div key={pc.id} className={`bg-zinc-900/40 border rounded-xl p-3 transition-all ${flash['pc:' + pc.id] ? 'border-amber-400 ring-2 ring-amber-400/70 bg-amber-950/20' : 'border-zinc-800 hover:border-zinc-700'}`}>
+                  <div key={pc.id} className={`flex flex-col bg-zinc-900/40 border rounded-xl p-3 transition-all ${flash['pc:' + pc.id] ? 'border-amber-400 ring-2 ring-amber-400/70 bg-amber-950/20' : 'border-zinc-800 hover:border-zinc-700'}`}>
                     <div className="mb-3">
                       <input value={pc.role} onChange={e => editPc(pc.id, 'role', e.target.value)} placeholder="playbook" className="bg-transparent text-[11px] font-mono text-amber-400 uppercase tracking-widest w-full focus:outline-none focus:text-amber-400" />
                       <input value={pc.name} onChange={e => editPc(pc.id, 'name', e.target.value)} className="bg-transparent text-base font-bold text-zinc-100 leading-tight w-full focus:outline-none border-b border-transparent focus:border-amber-800" />
                       {(pc.vice || pc.heirloom || pc.friend || pc.rival || pc.trauma > 0 || pc.xp > 0) && (
                         <div className="mt-2 space-y-0.5 text-[12px] font-mono leading-snug">
-                          {pc.vice && <div className="text-zinc-400"><span className="text-zinc-400 font-bold">VICE</span> {pc.vice}{pc.purveyor ? ' · ' + pc.purveyor : ''}</div>}
+                          {pc.vice && <div className="text-zinc-300"><span className="text-amber-500/80 font-bold">VICE</span> {pc.vice}{pc.purveyor ? ' · ' + pc.purveyor : ''}</div>}
                           {pc.heirloom && <div className="text-purple-300"><span className="text-purple-400 font-bold">HEIRLOOM</span> {pc.heirloom}{pc.pattern ? <span className={veilCls}>{' · ' + pc.pattern + ' · stage ' + pc.stage}</span> : ''}</div>}
                           {pc.friend && <div className="text-emerald-300"><span className="text-emerald-400 font-bold">FRIEND</span> {pc.friend}</div>}
                           {pc.rival && <div className="text-red-300"><span className="text-red-400 font-bold">RIVAL</span> {pc.rival}</div>}
@@ -587,6 +623,7 @@
                         </div>
                       )}
                     </div>
+                    <div className="mt-auto">
                     <div className="mb-2">
                       <div className="flex justify-between mb-1">
                         <span className="text-[11px] uppercase font-bold text-zinc-400 tracking-wide">Stress</span>
@@ -616,6 +653,7 @@
                         ))}
                       </div>
                     </div>
+                    </div>
                   </div>
                 ))}
               </div>
@@ -626,7 +664,7 @@
 
               <section className="lg:col-span-7">
                 <h2 className="text-[12px] font-black uppercase tracking-[0.2em] text-zinc-500 mb-2">Active Clocks</h2>
-                <div className="grid grid-cols-4 xl:grid-cols-8 gap-2">
+                <div className="grid grid-cols-[repeat(auto-fill,minmax(104px,1fr))] gap-2">
                   {clocks.map(c => <Clock key={c.id} c={c} onSet={setClock} hot={!!flash['clock:' + c.id]} veilCls={veilCls} />)}
                 </div>
                 <div className="mt-3">
@@ -654,7 +692,7 @@
 
                 <div>
                   <h2 className="text-[12px] font-black uppercase tracking-[0.2em] text-zinc-500 mb-2">NPC Intel</h2>
-                  <div className="space-y-1.5">
+                  <div className="space-y-1.5 max-h-64 overflow-y-auto pr-1">
                     {npcs.map(n => (
                       <div key={n.id} className="flex items-center justify-between gap-2 px-3 py-2 bg-zinc-900/40 border border-zinc-800 rounded-xl">
                         <div className="min-w-0 flex-1">
@@ -685,13 +723,14 @@
                 </div>
 
 
-                <div className="bg-zinc-900/30 border border-zinc-800/70 rounded-xl px-3 py-2 text-[12px] font-mono leading-relaxed space-y-0.5">
+                <details open={rulesOpen} onToggle={e => setRulesOpen(e.currentTarget.open)} className="bg-zinc-900/30 border border-zinc-800/70 rounded-xl px-3 py-2 text-[12px] font-mono leading-relaxed space-y-0.5">
+                  <summary className="cursor-pointer text-[11px] uppercase font-bold tracking-wide text-zinc-500 select-none">Rules quick ref · Position · Effect · Resist · Push</summary>
                   <div><b className="text-emerald-400">Controlled</b> <span className="text-zinc-400">4–5: withdraw, or a minor consequence · 1–3: seize a risky chance, or withdraw</span></div>
                   <div><b className="text-amber-400">Risky</b> <span className="text-zinc-400">4–5: success + harm / complication / reduced effect / desperate · 1–3: it goes badly, lose the chance</span></div>
                   <div><b className="text-red-400">Desperate</b> <span className="text-zinc-400">4–5: success + severe harm or serious complication · 1–3: worst outcome · </span><b className="text-sky-400">roll = +1 XP</b></div>
                   <div className="text-zinc-500">Crit (two 6s): increased effect · Effect is separate: great / standard / limited</div>
                   <div><b className="text-sky-400">Resist</b> <span className="text-zinc-400">decide first, then roll: Stress = 6 − highest die (crit clears 1) · </span><b className="text-sky-400">Push</b> <span className="text-zinc-400">2 Stress → +1d or +1 effect · 9 Stress → Trauma, out of the scene, back at 0</span></div>
-                </div>
+                </details>
               </section>
             </div>
 
@@ -701,11 +740,11 @@
   <h2 className="text-[12px] font-black uppercase tracking-[0.2em] text-zinc-500 mb-2">Running Gags &amp; Table Canon</h2>
   <div className="bg-zinc-900/30 border border-zinc-800 rounded-xl p-3 space-y-1.5">
     {gags.map(g => (
-      <div key={g.id} className={`flex items-center gap-2 rounded px-1 ${flash['gag:' + g.id] ? 'ring-2 ring-amber-400 bg-amber-950/30' : ''}`}>
-        <span className="text-[13px] text-zinc-500 w-36 flex-shrink-0">{g.label}</span>
-        <input data-gag={g.id} value={g.note} onChange={e => setGagNote(g.id, e.target.value)}
-          placeholder="…"
-          className="flex-1 bg-zinc-950 border border-zinc-800 rounded px-2 py-1 text-[13px] text-zinc-300 placeholder-zinc-700 focus:outline-none focus:border-amber-800" />
+      <div key={g.id} className={`flex items-start gap-2 rounded px-1 ${flash['gag:' + g.id] ? 'ring-2 ring-amber-400 bg-amber-950/30' : ''}`}>
+        <span className="text-[13px] text-zinc-500 w-36 flex-shrink-0 pt-1">{g.label}</span>
+        <textarea data-gag={g.id} value={g.note} onChange={e => setGagNote(g.id, e.target.value)}
+          placeholder="…" rows={Math.max(1, Math.ceil((g.note || '').length / 30))}
+          className="flex-1 bg-zinc-950 border border-zinc-800 rounded px-2 py-1 text-[13px] leading-snug text-zinc-300 placeholder-zinc-700 resize-none focus:outline-none focus:border-amber-800" />
       </div>
     ))}
   </div>
@@ -763,15 +802,25 @@
             <section>
               <h2 className="text-[12px] font-black uppercase tracking-[0.2em] text-zinc-500 mb-2">Mechanics Taught · max 4 / session</h2>
               <div className="bg-zinc-900/30 border border-zinc-800 rounded-xl p-3 space-y-1.5">
-                {taught.map(t => (
-                  <div key={t.id} className={`flex items-center justify-between gap-2 rounded px-1 ${flash['taught:' + t.id] ? 'ring-2 ring-amber-400 bg-amber-950/30' : ''}`}>
-                    <span className="text-[14px] text-zinc-400 flex-1">{t.label}</span>
-                    <button onClick={() => cycleTaught(t.id)}
-                      className={`text-[12px] font-mono font-bold px-2 py-0.5 rounded border transition-all ${TAUGHT_CLS[t.state]}`}>
-                      {TAUGHT_LABELS[t.state]}
-                    </button>
-                  </div>
-                ))}
+                {(() => {
+                  const row = t => (
+                    <div key={t.id} className={`flex items-center justify-between gap-2 rounded px-1 ${flash['taught:' + t.id] ? 'ring-2 ring-amber-400 bg-amber-950/30' : ''}`}>
+                      <span className="text-[14px] text-zinc-400 flex-1">{t.label}</span>
+                      <button onClick={() => cycleTaught(t.id)}
+                        className={`text-[12px] font-mono font-bold px-2 py-0.5 rounded border transition-all ${TAUGHT_CLS[t.state]}`}>
+                        {TAUGHT_LABELS[t.state]}
+                      </button>
+                    </div>);
+                  const done = taught.filter(t => t.state === 2);
+                  return (<>
+                    {taught.filter(t => t.state < 2).map(row)}
+                    {done.length > 0 && (
+                      <details className="pt-1">
+                        <summary className="cursor-pointer text-[12px] font-mono text-emerald-500 select-none">Understood ({done.length}/{taught.length})</summary>
+                        <div className="space-y-1.5 mt-1.5">{done.map(row)}</div>
+                      </details>)}
+                  </>);
+                })()}
               </div>
             </section>
             </div>
@@ -797,10 +846,6 @@
             <p className="text-[11px] font-mono text-zinc-600 uppercase tracking-widest">
               Cover Status: Nominal · Resonance Field: Contained · <span style={{animation: 'pulse 2s infinite'}}>Recording...</span>
             </p>
-            <div className="mt-2 flex items-center justify-center gap-4">
-              <button onClick={copySnapshot} className="text-[12px] font-mono px-3 py-1 rounded border border-zinc-700 text-zinc-300 hover:border-amber-600 hover:text-amber-400">{copied ? '✓ Copied — paste it to the Co-GM' : 'Copy end-of-session snapshot'}</button>
-              <button onClick={resetAll} className="text-[11px] font-mono text-zinc-600 hover:text-zinc-400 uppercase tracking-widest">reset saved state</button>
-            </div>
           </footer>
 
         </div>

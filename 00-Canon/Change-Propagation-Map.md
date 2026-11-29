@@ -16,7 +16,7 @@ purpose: "Every kind of change → what to do DURING the session → every file 
 | What changed | Update these files, in this order |
 |---|---|
 | **Beat / where we stopped** | `05-Sessions/Campaign-Current-State.md` (starting room for next time) |
-| **Heat / Coin / Rep / Wanted / Tier / hold** | `01-Crew/Crew-Sheet.md` · `Campaign-Current-State.md` · dashboard `INIT_*` + bump `SAVE_VERSION` · (Tier change: check Season-1-Plan §7 Tier targets) |
+| **Heat / Coin / Rep / Wanted / Tier / hold / Twice-Born Favor** | `01-Crew/Crew-Sheet.md` · `Campaign-Current-State.md` · dashboard `INIT_*` + bump `SAVE_VERSION` · (Tier change: check Season-1-Plan §7 Tier targets) |
 | **Clock ticked or filled** (Detection, Surge, Spoilage, Subway, Omen, Audit, Corruption, faction) | `07-Clocks/Active-Clocks.md` · `07-Clocks/Clock-History.md` · `07-Clocks/Clocks-Calendar.md` · dashboard `clock` · check caps (**Decay ≤ 3 in Season 1**; Omen pacing in Season-1-Plan §1) · Express Ending Kit §6 envelope if a mid-arc climax · players' site only if the clock is public (Wiki protocol) |
 | **PC created / changed** | `01-Crew/PCs/<name>.md` · `Crew-Sheet.md` · `01-Crew/Contacts.md` (Friend/Rival) · players' site `The-Crew` / Known-Contacts (no Heirloom pattern) · `NPC-Index` if a Friend/Rival is new |
 | **Stress / harm / trauma / XP** | PC file · `00-Canon/End-of-Session-Ritual.md` §1 XP tally · advancement note |

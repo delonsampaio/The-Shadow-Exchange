@@ -71,7 +71,8 @@
   .sheet.note p { font-size:3.4vh; }
   .sheet.dense p { font-size:2.3vh; margin:.7vh 0; } .sheet.dense h1 { font-size:3.2vh; }
   .sheet.xdense { padding:3vh 3vw; } .sheet.xdense p, .sheet.xdense ul { font-size:1.9vh; margin:.4vh 0; line-height:1.3; } .sheet.xdense h1 { font-size:2.8vh; margin-bottom:1vh; }
-  body.card-open #caption { opacity:0; }   /* a card replaces the caption; never show both */
+  body.card-open #caption, body.card-open #blank { opacity:0 !important; }   /* a card replaces the caption and the title card; never show both */
+  .sheet h1, .sheet p, .sheet li { text-wrap:balance; }   /* no one-word last lines */
   .sheet.fortune { background:#2a0f3a; color:#fbbf24; border:.8vh double #fbbf24; text-align:center; max-width:44vw; }
   .sheet.fortune h1 { font-size:3vh; letter-spacing:.3em; }
   .sheet.fortune p { font-size:3.2vh; font-weight:700; letter-spacing:.06em; }
@@ -163,7 +164,7 @@ function drawClock(c){
     const fill = i < c.cur ? (c.color || '#dc2626') : 'rgba(255,255,255,.16)';
     paths += `<path d="M${cx},${cy}L${x0},${y0}A${r},${r} 0 0,1 ${x1},${y1}Z" fill="${fill}" stroke="#09090b" stroke-width="2.5"/>`;
   }
-  return `<div class="clk" data-name="${esc(c.name)}"><svg viewBox="0 0 100 100">${paths}<circle cx="50" cy="50" r="41" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2"/></svg><div class="n">${esc(c.name)}</div></div>`;
+  return `<div class="clk" data-name="${esc(c.name)}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="rgba(9,9,11,.78)"/>${paths}<circle cx="50" cy="50" r="41" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2"/></svg><div class="n">${esc(c.name)}</div></div>`;
 }
 
 function setCard(card){
@@ -186,7 +187,7 @@ let lastImg = '__init__', lastCard = '__init__', lastBannerKey = null, lastClock
 function apply(s){
   const img = s.image || null;
   if(img !== lastImg){ lastImg = img; setImage(img); }          // only crossfade when the image actually changes
-  if(!img && s.caption) $('blank').style.opacity = .25;          // title card dims behind a caption
+  if(!img) $('blank').style.opacity = s.caption ? .25 : 1;       // title card dims behind a caption, and comes back when the caption goes
   const cap = $('caption');
   if(s.caption){ cap.querySelector('.t').textContent = s.caption; cap.querySelector('.s').textContent = s.subcaption || ''; cap.classList.add('show'); }
   else cap.classList.remove('show');

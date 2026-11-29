@@ -33,7 +33,7 @@ mechanical_focus: "TEACH (four lessons): gear = Load + Flashback; Devil's Bargai
 | 6 | True form & The Surge | "go" | `music-s01-true-form-reveal` → `music-s01-merton-fight` → `music-aftermath` *(when the Surge is over, before the aftermath gags)* | `npc-merton-reveal` ✅ *(the reveal, on "go", if a PC holds the collar: his hands open and empty)* or `npc-merton-reveal-collar` ✅ *(if nobody took it or it was handed back: the collar in his hands)* → `npc-merton-surge` ✅ *(with the collar flare: fully changed and loose; the Surge clock appears)*; `npc-merton-true-form` ✅ *(crouched and chained in the pump room, collar on, the same half-man creature further into the change)* only once he is chained at the pump-room ring (the picture shows the ring and the chain) **and no PC is holding the collar** (otherwise caption "Merton", no image) | 🔴/🔵 during the Surge; the Lever & stage-prop gags only after it resolves (aftermath) | **Resistance** *(reinforce)*, **Desperate = XP**; Harm *(just in time)* |
 | 7 | The Choice 🔴 | "go" | `music-s01-the-choice` *(**once**; silence holds the decision after it)* | *(caption "The collar", no picture: `item-leather-collar` shows the shop's Post-Op table, so it is for Downtime only)* | 🔴 none | **Anchor Ledger** |
 | 8 | Thorne arrives | "go" | `music-s01-elias-thorne` | `npc-elias-thorne` *(caption "The stage door" until he gives his name, then "Elias Thorne")* | — | *(Tells 1 & 2; the ring, Tell 6, is worn, never pointed out)* |
-| 9 | Outside — Mara | inline | *(deliberate silence — stop the music; it cuts at once)* | *(TV: title card, caption "The alley"; clears Thorne)* | — | *(plant)* |
+| 9 | Outside — Mara | inline | *(deliberate silence — stop the music; a short fade)* | *(TV: title card, caption "The alley"; clears Thorne)* | — | *(plant)* |
 | D | Downtime | "go" | `music-bookshop-loop` | `location-curios-interior` → `npc-greta-fenn` | Greta in person | **Heat → Entanglement → Vice**; Double Bookkeeping *(if used)* |
 | C | Close | end | `music-bookshop-loop` | `location-curios-exterior` *(clears Greta)* + Zoltar card | Zoltar's card | **XP tally** (first time) |
 
@@ -477,7 +477,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 ## Beat 9 — Outside (Mara)
 
 > 🔒 **GM ONLY — TV (Mara's face must never be shown):** title card, `image: null`, caption "The alley". Clears Thorne.
-> 🔒 **GM ONLY — music:** stop the music as they step into the alley (the stop command cuts it at once; that is fine) and leave it silent through this beat; `music-bookshop-loop` returns at Downtime.
+> 🔒 **GM ONLY — music:** stop the music as they step into the alley (`fade-switch.sh stop`: a fade of under a second) and leave it silent through this beat; `music-bookshop-loop` returns at Downtime.
 
 > 🔊 **READ ALOUD (inline — on "go", as the crew reaches the stage door):**
 > "You reach the stage door. Through its glass: the alley, the rain thinner now, and a woman in a worn canvas jacket rounding the corner of the alley with a courier bag over her shoulder, looking down at a delivery slip. She looks up. She sees *something* — a shape on the far side of the glass, a sound that is not a sound — and stops. For one second her face is the face of someone who has just noticed a step that isn't there. Then she is walking again, faster, the slip crumpled in her fist."

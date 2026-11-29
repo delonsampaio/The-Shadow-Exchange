@@ -62,3 +62,5 @@ Subway is sitting right under :: the Subway has no fixed address and nothing lie
 ARCH-1981 :: invented Architect trail removed (Bestiary #34)
 Architect's Trust :: not canon (Bestiary #38)
 SIXTY YEARS OF SERVICE :: the Night Porter's public line is "decades" (Urban-Legend-Clippings)
+gag `firms` :: the rival firms are dashboard faction rows 5-8 now (`faction` op), 2026-11-29
+Gags → Firm standings :: firms are dashboard faction rows 5-8 now, 2026-11-29
