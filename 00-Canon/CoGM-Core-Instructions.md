@@ -94,7 +94,7 @@ Log any improvised card on the dashboard (`gag` or a `[Change: …]` line) so it
 
 **Audio** is still played with `fade-switch.sh` (Mac) — the TV shows the track name only. Vocal tracks should be fired *after* a read-aloud, never under it.
 
-**Dual screen:** the GM screen (private) is `GM-Dashboard.html`; the TV is `Player-Screen.html`. Only documents go on the TV (contracts, newspapers, notes, fortune cards, the recap) as `card`s through `scene.js`; **READ ALOUD text is spoken, never put on the TV**; secrets live only on the dashboard.
+**Dual screen:** the GM screen (private) is `GM-Dashboard.html`; the TV is `Player-Screen.html`. **Remote players** see the same TV through a link (`docs/tools/remote_screen.sh start`, Boot §1 step 6): `docs/tools/remote_screen.py` serves only the page, `scene.js` (track names swapped for tokens), the pictures `scene.js` has named and the tracks `fade-switch.sh` has played (it writes `player-screen/audio.js`, which git ignores); music plays in their browser. So everything in `scene.js` reaches them too: the same no-secrets rule. Only documents go on the TV (contracts, newspapers, notes, fortune cards, the recap) as `card`s through `scene.js`; **READ ALOUD text is spoken, never put on the TV**; secrets live only on the dashboard.
 
 ---
 

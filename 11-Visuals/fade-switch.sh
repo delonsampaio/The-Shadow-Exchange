@@ -23,6 +23,12 @@ if [ -n "$OLD" ] && [ "$OLD" != "$$" ]; then pkill -P "$OLD" 2>/dev/null; kill "
 echo $$ > "$PIDF"
 trap '[ "$(cat "$PIDF" 2>/dev/null)" = "$$" ] && rm -f "$PIDF"' EXIT
 
+# Tell remote players' browsers what is playing (player-screen/audio.js; read by docs/tools/remote_screen.py).
+# Git ignores this file. Written for every switch and stop, whether or not the remote link is running.
+AUDIO_JS="$(cd "$(dirname "$0")" && pwd)/player-screen/audio.js"
+if [ -n "$NEW_TRACK" ]; then T="\"$(basename "$NEW_TRACK" .mp3)\""; else T=null; fi
+printf 'window.AUDIO = {"rev": %s, "track": %s, "loop": %s};\n' "$(date +%s)$$" "$T" "$LOOP" > "$AUDIO_JS.tmp" && mv "$AUDIO_JS.tmp" "$AUDIO_JS"
+
 # Stop with QuickTime not running: nothing is playing, so there is nothing to fade.
 if [ -z "$NEW_TRACK" ] && ! pgrep -x "QuickTime Player" >/dev/null; then echo "Nothing playing."; exit 0; fi
 
@@ -33,6 +39,7 @@ osascript - "$NEW_TRACK" "$LOOP" <<'APPLESCRIPT'
 on run argv
   set trackPath to item 1 of argv
   set doLoop to ((item 2 of argv) is "true")
+  if trackPath is not "" then set trackFile to POSIX file trackPath   -- outside the tell block, or QuickTime misreads it
   tell application "QuickTime Player"
     if (count of documents) > 0 then
       try
@@ -45,8 +52,12 @@ on run argv
     end if
     close every document saving no
     if trackPath is "" then return
-    open (POSIX file trackPath)
-    delay 1
+    open trackFile
+    repeat 50 times   -- a cold QuickTime can take a few seconds to open the file
+      if (count of documents) > 0 then exit repeat
+      delay 0.1
+    end repeat
+    delay 0.3
     set looping of document 1 to doLoop
     set audio volume of document 1 to 0
     play document 1

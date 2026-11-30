@@ -23,6 +23,8 @@ Updated 2026-11-28. Anything I recommend that only you can do (generate an image
 
 - [ ] **Reload `GM-Dashboard.html` once** (Cmd-R): it is now `S0-v18` (2026-11-29: Twice-Born Favor, the four firm rows, new clocks from the feed). It should start clean.
 
+- [x] *(done 2026-11-29)* **Remote players' link** tested end to end from a phone over the internet (picture, clock, music switch). At the table: the Co-GM asks "Is anyone joining remotely tonight?" and gives you the link (Boot §1 step 6).
+
 ## Optional before Session 0 (nice to have)
 - [ ] A fairground street image for the Session 1 approach (prompt drafted in the chat; optional — the map and the theater image already cover it).
 - [ ] `location-merton-locker.png` (optional; Session 1 beat 5, the emotional centre; prompt in `Pre-Campaign-Image-Prompts.md` → *Merton's Locker*; until then the TV shows the caption "Locker 7").

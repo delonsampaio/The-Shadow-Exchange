@@ -104,6 +104,18 @@
   #crew .k { font-size:2vh; letter-spacing:.14em; color:#d4d4d8; }
   #crew .v { font-size:3.2vh; font-weight:700; color:#f4f4f5; }
   #crew .v.hot { color:#dc2626; }
+
+  /* remote mode (opened through docs/tools/remote_screen.py with ?remote): click to join, music in the browser */
+  #join { position:absolute; inset:0; z-index:20; display:none; align-items:center; justify-content:center; flex-direction:column;
+    background:rgba(0,0,0,.86); cursor:pointer; font-family:'Helvetica Neue',Arial,sans-serif; text-align:center; }
+  body.remote #join { display:flex; }
+  body.remote.joined #join { display:none; }
+  body.remote:not(.joined) #blank { opacity:0 !important; }   /* the join screen carries the title */
+  #join b { color:var(--amber); font-size:4vh; letter-spacing:.3em; text-transform:uppercase; }
+  #join span { color:#d4d4d8; font-size:2.2vh; margin-top:2vh; letter-spacing:.1em; }
+  #vol { position:absolute; left:50%; top:4vh; transform:translateX(-50%); z-index:21; padding:.8vh 1.6vw; background:rgba(10,10,12,.8);
+    color:#f4f4f5; font:2vh 'Helvetica Neue',Arial,sans-serif; letter-spacing:.14em; text-transform:uppercase; opacity:0; transition:opacity .4s; }
+  #vol.show { opacity:1; }
 </style>
 </head>
 <body>
@@ -116,6 +128,8 @@
   <div id="np"></div>
   <div id="card"></div>
   <div id="banner"></div>
+  <div id="join"><b>The Shadow Exchange</b><span>Click anywhere to join · music plays here · ↑ ↓ volume</span></div>
+  <div id="vol"></div>
 <script src="player-screen/track-titles.js"></script>
 
 <script>
@@ -227,6 +241,55 @@ function poll(){
   document.head.appendChild(sc);
 }
 poll(); setInterval(poll, POLL_MS);
+
+/* ---- remote mode: the music plays in the remote player's browser, following fade-switch.sh (player-screen/audio.js) ---- */
+if(/[?&]remote\b/.test(location.search)){
+  document.body.classList.add('remote');
+  const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=';
+  const decks = [new Audio(), new Audio()]; let live = null, lastARev = null, joined = false, wantRev = null;
+  let vol = 0.6; try { const v = parseFloat(localStorage.getItem('shadow-remote-vol')); if(v >= 0 && v <= 1) vol = v; } catch(e){}
+  const fades = new Map();
+  function fade(a, to, ms, done){
+    clearInterval(fades.get(a)); const from = a.volume, steps = 12; let i = 0;
+    fades.set(a, setInterval(() => { i++; a.volume = Math.max(0, Math.min(1, from + (to - from) * i / steps));
+      if(i >= steps){ clearInterval(fades.get(a)); if(done) done(); } }, ms / steps));
+  }
+  function play(track, loop){
+    const old = live;
+    if(old) fade(old, 0, 640, () => { old.pause(); });
+    if(!track){ live = null; return; }
+    const a = decks[0] === old ? decks[1] : decks[0];
+    a.src = '_Saved-Music/' + track + '.mp3'; a.loop = !!loop; a.volume = 0; live = a;
+    a.play().then(() => fade(a, vol, 640)).catch(e => console.warn('Player Screen: music blocked', e));
+  }
+  function pollAudio(){
+    const sc = document.createElement('script');
+    sc.src = 'player-screen/audio.js?t=' + Date.now();
+    sc.onload = () => { const A = window.AUDIO; sc.remove();
+      if(!A || A.rev === lastARev) return;
+      const first = lastARev === null; lastARev = A.rev;
+      if(!joined){ wantRev = A; return; }
+      if(first && !A.loop) return;             // joining late: a play-once track has probably ended; wait for the next switch
+      play(A.track, A.loop); };
+    sc.onerror = () => sc.remove();
+    document.head.appendChild(sc);
+  }
+  $('join').addEventListener('click', () => {
+    decks.forEach(d => { d.src = SILENT; d.play().catch(() => {}); });   // unlock both players inside the click (Safari)
+    joined = true; document.body.classList.add('joined'); document.body.style.cursor = 'none';
+    if(wantRev && wantRev.loop && wantRev.track) play(wantRev.track, true);
+  });
+  const volMsg = $('vol'); let volT;
+  window.addEventListener('keydown', e => {
+    if(e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+    vol = Math.max(0, Math.min(1, Math.round((vol + (e.key === 'ArrowUp' ? .1 : -.1)) * 10) / 10));
+    try { localStorage.setItem('shadow-remote-vol', String(vol)); } catch(e){}
+    if(live){ clearInterval(fades.get(live)); live.volume = vol; }
+    volMsg.textContent = 'Music ' + Math.round(vol * 100) + '%'; volMsg.classList.add('show');
+    clearTimeout(volT); volT = setTimeout(() => volMsg.classList.remove('show'), 1500);
+  });
+  pollAudio(); setInterval(pollAudio, POLL_MS);
+}
 </script>
 </body>
 </html>

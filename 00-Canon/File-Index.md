@@ -74,7 +74,7 @@ last_updated: 2026-11-28
 ## Screens, images, music
 | I need… | Read |
 |---|---|
-| TV scene control | `11-Visuals/player-screen/scene.js`, `Player-Screen.html`; the TV's track titles: `11-Visuals/player-screen/track-titles.js` (made by `docs/tools/tv_track_titles.py` from `Wiki-Soundtrack.md`) |
+| TV scene control | `11-Visuals/player-screen/scene.js`, `Player-Screen.html`; remote players' link: `docs/tools/remote_screen.sh` (start/stop) and `remote_screen.py` (the server; music state `player-screen/audio.js` from `fade-switch.sh`, git-ignored); the TV's track titles: `11-Visuals/player-screen/track-titles.js` (made by `docs/tools/tv_track_titles.py` from `Wiki-Soundtrack.md`) |
 | GM dashboard feed | `11-Visuals/dashboard-feed/feed.js`, `GM-Dashboard.html` |
 | The map and its pins | `11-Visuals/Living-Map.md`; pins are drawn by `docs/tools/map_pins.py` |
 | The photoreal-to-cartoon image change (plan, test prompts, order) | `11-Visuals/Image-Style-Migration.md` |

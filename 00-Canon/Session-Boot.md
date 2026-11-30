@@ -21,7 +21,7 @@ last_updated: 2026-11-28
 4. NPC files for NPCs in that session's roster (e.g. `03-NPCs/Active/Merton.md`). GM-private files are *for you*; never quote them aloud.
 5. `00-Canon/GM-Rules-Reference.md` *only when a rule is unclear.* **Never read the SRD in full** — look things up.
 5a. **Unsure where something is, or what a term means?** `00-Canon/File-Index.md` (where to find X) and `00-Canon/_Dictionary.md` (glossary). Table rules: `00-Canon/House-Rules.md`.
-6. Screens: you can't see whether they are open, so ask once: **"Are the dashboard and the TV screen open?"** Only if the GM says no: `open ".../11-Visuals/GM-Dashboard.html"` (GM only) and `open ".../11-Visuals/Player-Screen.html"` (then full screen: Ctrl+Cmd+F on a Mac). Also ask once: **"What time do we stop tonight?"** (needed for the safe-stop warning, §4 rule 7a; check the time with `date +%H:%M` at each beat boundary).
+6. Screens: you can't see whether they are open, so ask once: **"Are the dashboard and the TV screen open?"** Only if the GM says no: `open ".../11-Visuals/GM-Dashboard.html"` (GM only) and `open ".../11-Visuals/Player-Screen.html"` (then full screen: Ctrl+Cmd+F on a Mac). Also ask once: **"What time do we stop tonight?"** (needed for the safe-stop warning, §4 rule 7a; check the time with `date +%H:%M` at each beat boundary). And once: **"Is anyone joining remotely tonight?"** If yes: `bash ".../docs/tools/remote_screen.sh" start` and give the GM the printed link to paste in Discord (players open it, click to join; pictures, clocks, cards and music follow the TV; their music volume is ↑/↓). Nothing else changes: you keep writing `scene.js` and calling `fade-switch.sh` as usual.
 7. Output the boot block:
    ```
    GM ONLY — SESSION N READY
@@ -223,6 +223,7 @@ The Co-GM can make an image through the Gemini API (`docs/tools/gemini_image.py`
 | "new NPC" | Check the name against `03-NPCs/NPC-Index.md` and `NPC-Bench.md` before inventing one |
 | "resume" | Context reset in the middle of a sitting: Boot §1 step 3b |
 | "end the mock chain" | Reset `scene.js` to the title card (`rev` + 1) and `feed.js` to its header; bump `SAVE_VERSION` in `GM-Dashboard.html` so the browser's mock state is dropped; delete any `live-sNN-*` mock pictures; tell the GM to reload the dashboard and the TV |
+| "start the link" / "stop the link" / "is the link up?" | Remote players: `bash ".../docs/tools/remote_screen.sh" start` (prints a new link each time) / `stop` / `status`. If a remote player sees no music, they click the page once (browsers need a click before sound) |
 | "the TV is stuck" / "the dashboard is stuck" | Check the file parses (`node --check` on `scene.js` or `feed.js`), fix it, bump `rev`, and ask the GM to reload that page (Cmd+R) |
 | "time check" | `date +%H:%M`; say the time left and the next safe stop |
 | "improvise [scene]" | `10-Generators/Improv-Kit.md` (§1 street, §2 rumour, §4 gag, §6 cover twist), then `Urban-Legends`, `Bestiary`, `Entanglement-and-Complication-Cues` (§B complications), `Living-Subway`; keep dial consistent; Menace Rule applies |
@@ -240,7 +241,7 @@ The Co-GM can make an image through the Gemini API (`docs/tools/gemini_image.py`
 4a-ii. The Night Log row is written in the Ritual (§1b); don't ask its questions twice.
 4b. **Generate the next session's Cold Open** (spec: `00-Canon/End-of-Session-Ritual.md` §4) into the prep file.
 5. **Update the player-facing wiki** — follow `00-Canon/Wiki-Update-Protocol.md` exactly: draft the recap in `Public-Wiki/Session-Recaps/`, run the **spoiler check**, then add the recap + update `Session-Recaps`, `The-Anchor-Ledger`, `Known-Contacts` (and `Our-Lair` / `Home` if changed), plus the session's tracks on the Soundtrack page, the newest map on Our Map, the recap banner and any Anchor cards (protocol §3c–3f), in `The-Shadow-Exchange-Players/docs/` (the player website; a push republishes it). Push only if the GM asks.
-6. Reset `player-screen/scene.js` to the title card (`rev` + 1). (`feed.js` was already reset in step 2.)
+6. Reset `player-screen/scene.js` to the title card (`rev` + 1). (`feed.js` was already reset in step 2.) If the remote link is up, stop it: `bash ".../docs/tools/remote_screen.sh" stop`.
 7. Commit: `chore: update state after session N` (**only** if the GM asks to commit).
 
 *(Where things live: `CLAUDE.md` → "Find things fast" and `00-Canon/File-Index.md`.)*
