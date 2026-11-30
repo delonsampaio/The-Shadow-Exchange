@@ -21,7 +21,7 @@ The Subway's entrances are invisible to hostile or purely extractive presences. 
 - **Monsters chosen:** those without malicious intent toward the community.
 - **Hunters chosen:** those whose reasons go beyond profit or institutional loyalty.
 - **The crew:** access begins after the **Emmerich score (Session 2).** Something about them — or that specific moment — qualified. They don't know what. *(See `04-Locations/The-Subway/Mysteries.md`.)*
-- **Apex Aegis:** never found an entrance. Bribed hunters lose access immediately afterward.
+- **Apex Aegis:** never found an entrance. Hunters bribed into handing Apex a Twice-Born or a way in lose access immediately afterward. An Apex contract alone only narrows the stairs: a warning, not a lock (2026-11-30).
 
 ## It is magical, and it does not obey physics *(GM decision 2026-11-20)*
 The Subway is a ghostly, magical place that **appears**; it does not exist at a fixed address. Its entrances have no permanent location: one manifests, for whoever it has chosen, wherever they happen to be, and is not there for anyone else — or the next day. Nobody has "walked past it for years". It is bigger inside than the space allows, dry and dozens of steps deep in a city where the water table is about a storey down, and it can let you out miles away (the pier). Never pin an entrance on a map, never give it a street address, and never explain how it works. The mystery of *what it is* stays open. *("Magical" is GM shorthand only. Players hear "impossible", "wrong", "not on any map" — never "magic" or "spell", per `Session-Boot.md`. The Bible's "no magic, only Resonance and Ethereal mechanics" is the in-world explanation the table is allowed to hear.)*
@@ -36,7 +36,7 @@ There is **no Subway Token** mechanic. Access is who they are, not what they car
 
 **The wrinkle (do not reveal early):** PTOLEMY's ledger has **their names, dated three days before** they found the entrance — **and the address of Curios & Chronicles, dated three days before they first arrived two years ago.** So the Subway *did not choose them for that moment* — it chose them **before**, and that moment *confirmed* it. Who or what decided three days earlier? (Architect thread — see `The-Architect.md`.) The Subway is still the first thing in this world that looked at the crew and decided something about them without asking.
 
-**Losing it:** access can **fade** — e.g. a crew that destroys Anchors with no exception, takes a Crossroads deal without cost, or hunts a Twice-Born as pure prey. It is never "revoked by a rule." It just stops being there. (Apex's bribed hunters lose it immediately after — *because they were never chosen for the quality.*)
+**Losing it:** access can **fade** — e.g. a crew that destroys Anchors with no exception, takes a Crossroads deal without cost, or hunts a Twice-Born as pure prey. It is never "revoked by a rule." It just stops being there. (Hunters who hand Apex a Twice-Born or a way in lose it immediately after — *because they were never chosen for the quality.* An Apex retainer alone narrows the stairs as a warning; see above.)
 
 ---
 

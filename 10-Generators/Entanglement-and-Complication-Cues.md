@@ -59,7 +59,7 @@ Each: 🔊 READ ALOUD · 🗣 SAY · ❓ ASK · ⏸ REACTION STOP. Ways out are 
    | 3 | "Water knocks in the drain, three and then one. Written in the condensation on the window: *Ask us who is watching you.*" | One true answer to one question; the next score's Detection clock starts at 1. |
    | 4 | *(S3+, after the first Subway visit)* "A brass-stamped slip is in a pocket: *Credit extended. Two Coin. Repayable at our convenience.*" | +2 Coin now; PTOLEMY charges 3 Coin at the next Subway visit (or Subway standing −1). |
    | 5 | *(S3+)* "A second slip, same stamp: *Passage, once. One door out of one bad place.*" | One free exit from a scene that has gone wrong; PTOLEMY's next charge is doubled. |
-   | 6 | *(S13+, the Broker)* "Under the cat, a folded diner napkin: *A favour now. A job later. Both are small.*" | One favour now (a contact, a door, a forgery); the Broker calls in a job later. Before S13 reroll. |
+   | 6 | *(S12+, the Broker)* "Under the cat, a folded diner napkin: *A favour now. A job later. Both are small.*" | One favour now (a contact, a door, a forgery); the Broker calls in a job later. Before S12 reroll. |
 10. **Show of Force** *(Cleaners or a Ministry sweep)* 🔒 Ministry sweep: Audit +1, silent.
     🔊 "Three black vans park at both ends of the street. Nobody gets out. The streetlights go off one by one, in order."
     🗣 **SAY** *(a speaker — calm)*: "This is a courtesy. Please remain where you are for a courtesy."
@@ -109,7 +109,7 @@ All of these are 🔊 READ ALOUD, one sentence, no PC actions. Gates are in **bo
 | Wrong Exit | "The stair lets you out four blocks away, in the Overhang. The street sign is new." |
 | PTOLEMY's Receipt | "A damp, brass-stamped slip is in a pocket where there was not one before. It bills an overdraft not spent yet." |
 | Dry Dust | "Fine dry soot drifts up through a storm grate. A stray dog stares at it." |
-| The Broker's Counter-Offer *(S13+)* | "Under the cat there is a folded diner napkin, and one handwritten line: *You'll need a favour before Thursday.*" |
+| The Broker's Counter-Offer *(S12+)* | "Under the cat there is a folded diner napkin, and one handwritten line: *You'll need a favour before Thursday.*" |
 | Passing Rumble *(Omen 3+; never in a Subway session)* | "The floor hums, low and dry, for six seconds. It is somewhere beneath the foundation, like a distant machine. Nobody else seems to feel it." |
 
 ## C. Facilitation

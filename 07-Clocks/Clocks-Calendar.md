@@ -33,30 +33,30 @@ purpose: "Planned value of every clock, session by session (S1–30, then ~S41, 
 | 2 | **1** | — | 0–1 (silent) | Warn: Ministry −1 · Seize: Twice-Born −1; Apex ping in every branch | 1 · 0 (Meridian glimpse) | — | St 1 (weight charge) | The shop clock runs 4 minutes slow | — |
 | 3 | **2** | — | silent (GM-secret) | Heat per the S3 prep's single Heat line | 1 · 0 | — | St 1 | The clock stops at 11:47 | — |
 | 4 | 2 | — | DB (silent to S3; visible S4+) | Apex beat them to the bounty | 1 · 0 | **starts** (first Biological) | St 1 | AM fragments at the Scanner Station | — |
-| 5 | 2 | — | DB | Ep. (UL #5/#7: Apex review timers) | 1 · 0 | ticks | St 1 | Episode texture | — |
+| 5 | 2 | — | DB | 🔴 hunt (UL #5/#7: Apex review timers) | 1 · 0 | ticks | **symptom (spotlight #1)** | Episode texture | — |
 | 6 | 2 | **1** | DB | Reyes's visit; Kress (P) 0→1 if a Twice-Born was protected | 1→2 · 0 | ticks | ≥1 moment per PC by S6 | Red line on the map, one finger long | — |
-| 7 | 2 | 1 | DB | Stalls to Reyes: Apex −1 · extort: +4 Coin; Kress (P) 1 | 2 · 0–1 (Mini-Arc B pulp +1) | ticks | St 1 | Kress's letterhead | — |
-| 8 | 2 | 1 | DB | — | 2 · ≤1 | ticks | St 1 | — | — |
-| 9 | 2 | 1 | DB | Ep 10 option: Kress's routing | 2 · ≤1 | ticks | St 1 | Aldric's radio signal (unidentified warning voice; the "frequency" line is S24+ only) | — |
-| 10 | 2 | 1 | DB | Apex black site; Detection hot | 2 · ≤1 | ticks | St 1 | Cleaners hinted | — |
-| 11 | **3** | **2** | DB | Apex goes hot; free Artie → Kress (P) 2 | 2 · ≤1 | ticks | St 1 | Dogs refuse a street; AM fragments get *specific* (AC 3–4); the Conductor goes quieter (Decay 2) | ⚑ Two persistent clocks + a death in one night — show Decay on the next Subway visit (S13) instead |
-| 12 | 3 | 2 | DB | License frozen = Kress (P) **3–4**; refusing the buyout makes Apex an enemy → Cleaners likely (≤ −2) | **2 by S12** (S1P) · ≤2 | ticks | St 1 | Rival firm handed their job; Foss: "For the record — I was right." | — |
-| 13 | 3 | 2 | DB | Broker deal → Crossroads Ledger | 2 · ≤2 | ticks | **symptom (spotlight #1)** | "First true Omen scare" = texture, **no tick** | hold Omen at 3 |
+| 7 | 2 | 1 | DB | Stalls to Reyes: Apex −1 · extort: +4 Coin; Kress (P) 1 | 2 · 0–1 (Mini-Arc B pulp +1) | ticks | St 1 | Stalls in person; Kress's letterhead; Crane's countersignature | — |
+| 8 | 2 | 1 | DB | Archive: torch the index (+1 Favor) · haul the crate (Senna exposed) | 2 · ≤1 | ticks | St 1 | Pryce's memo; Tamsin's bare ring finger | — |
+| 9 | 2 | 1 | DB | *Double-Booked Haunting* (default): Kress's routing; truce or sabotage moves firm standings | 2 · ≤1 | ticks | **symptom (spotlight #2)** | Castellan and Ottilie met (or the Radio Signal: an unidentified warning voice; the "frequency" line is S24+ only) | — |
+| 10 | 2 | 1 | DB | *The Cash Receipt*: Detection hot; the drive branch +2 Heat | 2 · ≤1 | ticks | St 1 | Holt Brannigan on screen; *PROJECT SOUNDING* | — |
+| 11 | **3** | **2** | DB | Apex goes hot; free Artie → Kress (P) 2 | 2 · ≤1 | ticks | St 1 | Dogs refuse a street; AM fragments get *specific* (AC 3–4); the Conductor goes quieter (Decay 2) | ⚑ Two persistent clocks + a death in one night — show Decay on the next Subway visit (S12) instead |
+| 12 | 3 | 2 | DB | License frozen = Kress (P) **3–4**; refusing Crane's buyout makes Apex an enemy → Brannigan's Cleaners likely (≤ −2); Broker bargain → Crossroads Ledger | **2 by S12** (S1P) · ≤2 | ticks | St 1 | Rival firm handed their job; Foss: "For the record — I was right."; the shard's missing twin half | — |
+| 13 | 3 | 2 | DB | *Do Not Look in the Vault*: a 4-clock vault repair, or an Heirloom cost | 2 · ≤2 | ticks | **symptom (spotlight #3)** | "First true Omen scare" = texture, **no tick** | hold Omen at 3 |
 | 14 | 3 | 2 | DB | Job blows up: Heat spike | 2 · ≤2 | ticks | St 1→2 | — | — |
 | 15 | 3 | 2 (the truce **suspends the license; Decay holds**) | DB | Hand over: license clears (Kress P reset to 1) · truce: Kress's exploit ledger | 2→3 · ≤2 | ticks | **St 2 by S15** | UNMASKED! | ⚑ RESOLVED: the truce suspends the license; it does not tick Decay |
 | 16 | 3 | 2–3 | DB | Away: Detection 3; Load −2; no Subway | 3 (knows) · 2 | **×2 per scene** (Away) | St 2 | Coastal trap backfires | — |
-| 17 | 3 | 2–3 | DB | Archive dig — *PROPOSAL* Audit +1 risk | 3 · 2 | ticks | **symptom (spotlight #2)** | — | — |
-| 18 | 3 | 2–3 | DB / Mini-Arc D fake death +1 | Mini-Arc D leak: Heat +2 | 3 · 2 | ticks | St 2 | — | — |
-| 19 | **3 (holds)** | 2–3 | Real Thorne at the Ministry → *PROPOSAL* Audit +1 (hardliner audits the crew) | Kress exposed (Vance) | 3 · 2–3 | ticks | St 2 | Architect clue #2 | — |
-| 20 | 3 | 2–3 | DB | Meridian's 40% | 3 · ≤3 | ticks | St 2 | — | — |
-| 21 | 3 | 2–3 | DB | Five factions in one diner | 3 · ≤3 | ticks | St 2 (Echo reacts to the storm) | Resonance storm is texture, not an Omen tick | — |
-| 22 | 3 | 2–3 | DB | Ep. | 3 · ≤3 | ticks | St 2 | Basement Two | — |
-| 23 | 3 | 2–3 | DB | Expose Harrow: +1 Favor · bury: +4 Coin | 3 · ≤3 | ticks | St 2 | — | — |
-| 24 | 3 | 2–3 | DB | Lease & Ledger | 3 · ≤3 | ticks | **symptom (spotlight #3)** | Wim's counter | — |
-| 25 | **4** | 2–3 | DB | Chase the signal / protect Aldric | 3 · ≤3 | ticks | St 2 | **Dead air:** Aldric's broadcasts stop | — |
-| 26 | 4 | 2–3 | DB | Kress's rig amplifies the Omen | 3 · ≤3 | ticks | St 2 | Consequence reacts | ⚑ "Rig amplifies the Omen" — *don't tick Omen 5 here* |
-| 27 | 4 | 2–3 | Lockdown — Audit risk | Siege; address list | 3 · ≤3 | ticks | St 2 (Fading trigger: who gets shelter) | Fourteen clipboards | — |
-| 28 | 4 | **3** (holds at 3 either way; the overload costs Twice-Born Favor −1) | — | Kress falls or goes rogue | ≤4 | ticks | St 2 | The pass-by train | ⚑ RESOLVED: Decay never reaches 4 in Season 1; the 4-segment milestone waits for ~S41 |
+| 17 | 3 | 2–3 | strip Agathe's Anchor: — · deal: Audit +1 | *Quiet Tenants*: Twice-Born −1 if the Anchor is stripped | 3→4 · ≤2 (Stage 4 starts her Corruption Clock; +1 if Agathe unravels in front of her) | ticks | **symptom (spotlight #4)** | Mara sees the crew work | — |
+| 18 | 3 | 2–3 | DB / Mini-Arc D fake death +1 | Mini-Arc D leak: Heat +2 | 4 · 2 | ticks | St 2 | — | — |
+| 19 | **3 (holds)** | 2–3 | Real Thorne to Vance → Audit floor 1 (a hardliner audits the crew) | Vance's inquiry on Kress: Ministry +1, the S12 freeze lifts · or new lives: Tamsin's survey map | 4 · 2–3 | ticks | St 2 | Architect clue #2 | — |
+| 20 | 3 | 2–3 | DB | Meridian's 40% | 4 · ≤3 | ticks | St 2 | — | — |
+| 21 | 3 | 2–3 | DB | Five factions in one diner | 4 · ≤3 | ticks | St 2 (Echo reacts to the storm) | Resonance storm is texture, not an Omen tick | — |
+| 22 | 3 | 2–3 | DB | *Badge Check on Tannery Row* (default): back Drennick & Foss (Apex −2) · or the clipboard to Reyes (Ministry +1) | 4 · ≤3 | ticks | **symptom (spotlight #5)** | The beet defection (or Basement Two) | — |
+| 23 | 3 | 2–3 | DB | Expose Harrow: +1 Favor · bury: +4 Coin | 4 · ≤3 | ticks | St 2 | — | — |
+| 24 | 3 | 2–3 | DB | The Lease (the ledger is S25's cold open) | 4 · ≤3 | ticks | **symptom (spotlight #6)** | Wim's counter | — |
+| 25 | **4** | 2–3 | DB | Chase the signal / protect Aldric | 4 · ≤3 | ticks | St 2 | **Dead air:** Aldric's broadcasts stop | — |
+| 26 | 4 | 2–3 | DB | Kress's rig amplifies the Omen | 4 · ≤3 | ticks | St 2 | Consequence reacts | ⚑ "Rig amplifies the Omen" — *don't tick Omen 5 here* |
+| 27 | 4 | 2–3 | Lockdown — Audit risk | Siege; address list | 4 · ≤3 | ticks | St 2 (Fading trigger: who gets shelter) | Fourteen clipboards | — |
+| 28 | 4 | **3** (holds at 3 either way; the overload costs a HINGE consequence: Platform 1's Workshop shutters for Season 2A, or Reyes loses her Oversight authority; 2026-11-30) | — | Kress falls or goes rogue | ≤4 | ticks | St 2 | The pass-by train | ⚑ RESOLVED: Decay never reaches 4 in Season 1; the 4-segment milestone waits for ~S41 |
 | 29–30 | 4 | 3 | reset? | ~3-month time skip (summer) | — | ticks | St 2 | "Previously on…" card | — |
 
 ## Season ends and the Waking
@@ -70,7 +70,7 @@ purpose: "Planned value of every clock, session by session (S1–30, then ~S41, 
 
 ## Flags (plan vs. pacing)
 
-1. **RESOLVED (2026-11-21): Decay holds at 3 in Season 1.** (Was: S15 truce + S28 overload = Decay 4 at S28.) The truce suspends the license; the S28 overload costs Twice-Born Favor −1; neither ticks Decay.
+1. **RESOLVED (2026-11-21): Decay holds at 3 in Season 1.** (Was: S15 truce + S28 overload = Decay 4 at S28.) The truce suspends the license; the S28 overload costs a HINGE consequence (the Workshop shutters for Season 2A, or Reyes loses her Oversight authority); neither ticks Decay.
 2. **RESOLVED (2026-11-28):** ~~`Campaign-Arc.md` §2 old-spine rows still say Omen 4 (S8), 5 (S9), 6–7 (S12) and Decay ≥4 (S11); they're marked superseded but sit right next to live tables. Risky for the Co-GM.
 3. **Omen 5 is scheduled ~S41**, alongside Decay 4 and the diner fire: stagger the three beats across S40–42 so they don't land in one night.
 4. **RESOLVED (2026-11-22):** Cold Storage pauses Spoilage; it starts at S4 (`Active-Clocks.md`).

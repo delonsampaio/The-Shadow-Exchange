@@ -95,7 +95,7 @@ SAY (delighted, already pouring): "You're too thin, all three of you, and I hear
 
 ## The Ministry
 
-**18. Fitch Ambrose** 🎭 — Requisitions officer, Old City field office. **Look:** sleeve garters and a stamp for every mood. **Wants:** the requisition process respected.
+**18. Fitch Ambrose** 🎭 — *(planted as a Thorne red herring S4–S8; `Elias-Thorne.md` → False Suspects)* — Requisitions officer, Old City field office. **Look:** sleeve garters and a stamp for every mood. **Wants:** the requisition process respected.
 SAY (apologetic, final): "Your request for 'something for the ghost' has been approved as one flashlight. Batteries are a separate form."
 **Layers:** a gatekeeper / a man who loves rules because they are fair / he once approved something without a form and someone died. **Hook:** his denial log shows what *other* firms requested for the same addresses. It is evidence of Kress triple-booking (*The Double-Booked Haunting*).
 
@@ -103,13 +103,13 @@ SAY (apologetic, final): "Your request for 'something for the ghost' has been ap
 SAY (quiet, exact): "I take one afternoon out of a person. I'd like to know it was worth it."
 **Layers:** a nurse / the Ministry's conscience with clinic access / she wiped her own sister's memory under orders. **Hook:** she keeps a private list of every name she has wiped. One of them is a hunter whose photo is on Harlan's Wall.
 
-**20. Lionel Sparrowe** 🕷 — an "observer" attached to the Suppression Bureau. **Look:** a grey suit, a pencil sharpened at both ends and a pleasant face you forget. **Wants:** numbers.
+**20. Lionel Sparrowe** 🕷 — *(planted as a Thorne red herring S4–S8; `Elias-Thorne.md` → False Suspects)* — an "observer" attached to the Suppression Bureau. **Look:** a grey suit, a pencil sharpened at both ends and a pleasant face you forget. **Wants:** numbers.
 SAY (mild, writing): "Don't mind me. I'm only counting."
 **Layers:** an auditor / a counter of every Twice-Born a firm lets walk / Kress promoted him after a single report. **Hook:** he is how Kress "notices" the crew (Trigger: protect a Twice-Born → noticed within two sessions). Seeing his face twice is the warning.
 
 **21. Oswin Tabor** ☕ — night archivist, Ministry Records. **Look:** a cardigan with a pocket protector and crumbs. **Wants:** cake, and an audience for his indexing.
 SAY (whispering, thrilled): "This file doesn't exist, so I can't lend it to you until Thursday."
-**Layers:** an archivist / the best Ministry Gather Information contact if Greta won't bend / he trained under Dasha Lowe and still waters the plant on her desk. **Hook:** he'd help find her. He is also the slow route to Corvin Pryce's files (S17).
+**Layers:** an archivist / the best Ministry Gather Information contact if Greta won't bend / he trained under Dasha Lowe and still waters the plant on her desk. **Hook:** he'd help find her. He is also the slow archive-dig route to Corvin Pryce's files once the S8 loss memo surfaces.
 
 ## Apex Aegis
 
@@ -121,7 +121,7 @@ SAY (relentless, sunny): "Before you say no, I want you to really sit with how n
 SAY (clinical, then not): "The readings spike for about four seconds. I used to call that noise."
 **Layers:** a scientist / a would-be defector / she found out what "calibration subject" means. **Hook:** she has Artie Bell's calibration logs (MA2). She could defect if the crew gives her somewhere to go.
 
-**24. Holt Brannigan** 🕷 — Apex Cleaner squad lead. **Look:** a plain windbreaker, a wedding ring and a calm that doesn't change. **Wants:** a clean site and home by six.
+**24. Holt Brannigan** 🕷 — **promoted 2026-11-30: Valerie Crane's field Cleaner from S10 (`Season-1B-Cast-Cards.md`).** Apex Cleaner squad lead. **Look:** a plain windbreaker, a wedding ring and a calm that doesn't change. **Wants:** a clean site and home by six.
 SAY (pleasant, unblinking): "We're not here for you. We're here for the paperwork you're standing on."
 **Layers:** a polite contractor / Apex's best Cleaner / he believes he prevents worse men from doing this job. **Hook:** he bought a book at C&C last month and paid cash. He has been inside the shop, and the receipt is in the till.
 

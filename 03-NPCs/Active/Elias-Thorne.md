@@ -81,3 +81,8 @@ Mid-game, after real emotional investment. The reveal is a betrayal scene, not a
 ## False Suspects
 
 Track NPCs the crew suspects instead of Thorne. Misdirection is part of the texture.
+
+**Planted red herrings (2026-11-30; S4–S8, at least one by S6):**
+- **Lionel Sparrowe** (bench #20), the Suppression Bureau "observer": always where a leak just happened, takes notes on the crew, and genuinely reports to Kress. Guilty of something, just not this.
+- **Fitch Ambrose** (bench #18), Old City requisitions: his stamps are on every rerouted envelope because routing is his job; he flinches when asked about it because he cut a corner once and fears the audit.
+Neither is the Understudied; both can be cleared on screen, which is when the table should feel the floor drop.

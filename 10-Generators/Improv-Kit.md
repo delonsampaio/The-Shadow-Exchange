@@ -55,7 +55,7 @@ date: 2026-11-20
 3. 🔴 Tomasz waits outside at closing, cap in hand. He doesn't come in.
 4. 🎭 Penhallow starts a "Buy Local, Buy Honest" sign war across the street.
 5. A project clock gets +1 from an unexpected helper, and now you owe them.
-6. 🕷 *(S12+ only)* Lionel Sparrowe reads in the shop's window seat, buys nothing and leaves a pencil.
+6. 🕷 *(S4+)* Lionel Sparrowe reads in the shop's window seat, buys nothing and leaves a pencil.
 7. ☕ Dr. Oduya calls: "your dog" was seen. *(If Gerald wasn't kept, it's a stray with very clean paws.)*
 8. Greta's post: three forms, one asking for the crew's "preferred method of being audited".
 9. 🔴 A Twice-Born the crew helped sends thanks with no return address. +1d to the next Subway Consort roll.
@@ -88,7 +88,7 @@ date: 2026-11-20
 6. **They befriend the target.** Good. Offer the Anchor choice early (🔴, no jokes). 🗣 **SAY** *(set it up plainly)*: "If you leave them their Anchor and walk away, the Ministry pays nothing, and Greta will want to know why." ❓ ASK: "Do you leave them in peace, or finish the contract?" ⏸ REACTION STOP. 🔒 GM ONLY: sparing them = 0 Coin, Ministry standing −1 if it is reported incomplete, +1 Twice-Born Favor (max 3), as Emmerich's warn path in S2.
 7. **They split up.** Cut between them each beat; they rejoin at the van, at the exit, or when the Detection clock ticks.
 8. **They chase a minor NPC all night.** That NPC overheard one of tonight's prep clues, and becomes the doorway.
-9. **They take the Apex buyout early.** *(Only once Apex has actually made the offer, S12+; before that, Stalls Holdings' "investment opportunity" (S3–S7) is the offer.)* Run it: an Apex handler takes over *(Kip only if he has replaced Stalls)* and envelopes arrive on Apex letterhead. It is a valid path (check the Express Kit end states).
+9. **They take the Apex buyout early.** *(Only once Apex has actually made the offer, S12+; before that, Stalls Holdings' "investment opportunity" (S3–S7) is the offer.)* Run it: an Apex handler takes over *(Kip only if he has replaced Stalls)* and envelopes arrive on Apex letterhead. It is a valid path (check the Express Kit end states). **The Subway:** a contract alone doesn't lose them the Subway; the stairs narrow and Cosma warns them that handing Apex one Twice-Born or one way in closes Line 0 to them for good (`Subway/Overview.md`). Mid-arcs then run as a double-agent game until S27–28 makes them burn Crane or the Subway (`Campaign-Arc.md` §4b).
 10. **They tell a civilian everything.** Agnes Pell (S3+) or Prudence hears it. ❓ ASK THE TABLE: "Do you want this to stick? The Ministry will hear." ⏸ REACTION STOP. If yes, Decay +1 at the next faction turn (Season 1: never above 3; above that, Heat +2 instead).
 
 ## 6. Cover-story twists

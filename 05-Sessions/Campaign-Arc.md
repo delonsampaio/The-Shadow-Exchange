@@ -44,8 +44,8 @@ The crew are small-time licensed hunters who take Ministry contracts and quietly
 
 | Secret | Who knows | When players can learn it | Cheapest way to find it |
 |---|---|---|---|
-| Thorne is the Understudied | The Understudied; (Emmerich knows the *name*, not the face) | Session 15 (mid-season finale; S14 is the staged exposure) | Catch 3 of the 9 tells (all nine are planted) |
-| The Understudied's true name | Emmerich | Only with real trust | Warn Emmerich in Session 2, return later; or Corvin Pryce's files (S17) |
+| Thorne is the Understudied | The Understudied; (Emmerich knows the *name*, not the face) | Session 15 (mid-season finale; S14 is the staged exposure; earlier from S11 only if a dedicated crew score succeeds, §4) | Catch 3 of the 9 tells (all nine are planted) |
+| The Understudied's true name | Emmerich | Only with real trust | Warn Emmerich in Session 2, return later; or Corvin Pryce's trail (his loss memo at S8, then an archive dig) |
 | Why Emmerich was targeted in S2 | The Understudied (it routed the contract as Thorne) | Session 11+ (the Whisperer can *hint* from S3 but **cannot prove it** until the crew holds Kress's form) | Whisperer: "which bounties are manufactured" |
 | Vantage & Lowe contract chain | Kress (signed), Apex (profited), Understudied (supplied routing exploit) | Session 8–11 | Kress's name on the originating form |
 | Stalls Holdings is Apex | Apex, Stalls | Session 4 | Greta's "two extra pages" on Form 88-D |
@@ -69,13 +69,21 @@ These make the world move between sessions without railroading.
 - **IF** crew standing with Apex ≤ −2 or crew Heat 6+ → **Cleaners** assigned (they sabotage a score; they bicker about it).
 - **IF** the crew goes to Harlan's → +1 intel lead ahead of the Ministry list (until Apex finds the diner).
 - **IF** Decay reaches 4 → merchants pack up, Twice-Born flee (lose a Favor if holding 3), Apex intel triangulates.
-- **IF** a PC reads the red-ink Journal entry (Long-Term Project) → Architect thread +1 clue: the page reads **"ASK THE ARCHITECT BEFORE YOU SIGN."**; Harlan reacts ("Where'd you hear that name?"). This page (shown to Harlan or studied) is the only way the word reaches the table at S4.
+- **IF** a PC studies the red-ink line in the Journal (one Study roll, or automatically when the Journal is consulted for the S4 monster) → Architect thread +1 clue: the line reads **"ASK THE ARCHITECT BEFORE YOU SIGN."**; Harlan reacts ("Where'd you hear that name?"). This is how the word reaches the table at S4. *(The 8-segment Long-Term Project is for who wrote the entry, not for this first line; 2026-11-30.)*
 - **IF** the crew carelessly leaves the Journal exposed → **Mara Halliday** stage 3.
 - **IF** three incidents cluster in one district → Nesting clock (4-seg); see `Urban-Legends.md`.
-- **IF** the crew has caught 3+ Thorne tells *and* told someone → **before S12:** the Understudied does not accelerate; it sows doubt instead (Thorne passes an Apex Resonance scan cleanly, because the Casting Mask is a Relic, not a Twice-Born Anchor, and hands the crew one genuine anti-Apex tip). **From S12:** it accelerates (it knows they know; it feeds a manufactured disaster). Never unmask before S14–S15. *(GM decision 2026-11-28.)*
+- **IF** the crew has caught 3+ Thorne tells *and* told someone → **before S12:** the Understudied does not accelerate; it sows doubt instead (Thorne passes an Apex **Anchor scan** cleanly: Apex's scanners are tuned to Twice-Born Anchors, and the Casting Mask is a Relic, lead-threaded so passive street sweeps miss it while it is worn; and he hands the crew one genuine anti-Apex tip). **From S12:** it accelerates (it knows they know; it feeds a manufactured disaster). The GM never unmasks him before S14–S15; **but a dedicated score that succeeds from S11 on (a tail, a theft of the ring, the Mask caught off his face) pulls the S15 conversation forward as the crew's reward.** *(GM decisions 2026-11-28 and 2026-11-30.)*
+- **IF** the crew hands Emmerich something Thorne wore or handled (the S2 coffee cup) → Emmerich goes pale: *"Three lives in one sleeve. Two of them displaced."* He won't say a name until he is hidden safely (Mini-Arc A). A clue, not an unmasking.
 - **IF** the Omen reaches 3 → AM Host fragments become *specific*.
 
 ---
+
+## 4b. Break points: what the table is likely to do that the plan doesn't (story-editor pass, 2026-11-30)
+1. **They clock Thorne early and act on it.** Never stonewall a good score to protect the S15 date. Emmerich and the cup: a clue, not a name (§4). A successful dedicated score from S11 runs the S15 conversation early; S14–S15 then become *"the fox is loose in the Subway; stop it or cut a truce."* If they only check his S14 tip with Reyes, run S14 as their counter-sting.
+2. **They take the Apex buyout (S12+) or a profit-share with Crane.** Kress's freeze lifts, Kip (or another Apex handler) moves in with fruit baskets and quotas, and the Subway stairs narrow (`Improv-Kit.md` §5 row 9). Mid-Arcs 4–6 play as a double-agent game until S27–28 makes them burn Crane or the Subway.
+3. **They walk away from the Ministry.** Vance reclassifies the shop from contractor to unregistered Resonance site: rival firms get bounty contracts on the vault; Greta meets them off the clock because she still needs someone sane; Reyes (S6+) hires them with cash envelopes to expose "someone in Suppression" from outside (named Kress only from S7).
+4. **They hoard Anchors in the vault.** The Anchor Cover Rule still applies: the owner loses their cover. The owner (or Cosma for them) comes looking; dreams bleed upstairs; any Anchor still vaulted at the Express Kit's F1 counts as Seized.
+5. **They stop visiting the Subway, or lose access.** Let them walk out by the stairs for a few minutes at the end of a score without spending downtime, so they see Decay on the Main Hall. If access is lost, S24 and S28 run from the surface: Wim mails the lease through a dead drop; at S28 the rig forces a breach and they see the pass-by train from the wrong side of the gate (nobody boards).
 
 ## 5. The Thorne Tells (nine; all are planted — GM decision 2026-11-28)
 

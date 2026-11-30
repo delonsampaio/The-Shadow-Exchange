@@ -48,10 +48,10 @@ A place's spot on the map is fixed **when it is first written into any prep or c
 | Fairground Hotel (Night Porter) | Fairground | the spired, castle-like building at the top of the ring | when first named | — |
 | Cold storage / Ministry Bio-Containment | Docks | the row of long warehouse blocks along the quay at the top of the harbour | when first named | — |
 | Overhang playground | Overhang | the open hillside patch at the top-left of the Overhang, beside the river bend | when first named | — |
-| Municipal archive (burned) | Old City | the scorched block just inside the north wall of the walled core | when first named (S9 option) | — |
+| Municipal archive (burned) | Old City | the scorched block just inside the north wall of the walled core | when first named (S8, *Overdue Since 1943*) | — |
 | Glass Building | Meridian | a mirrored tower footprint on the eastern side of the grid, next to the river | when first named (Mini-Arc C) | — |
 | The Starlight (memory-siren lounge) | Fairground | a lit block on the inner side of the ring, away from the theater | when first named (Episode 4) | — |
-| Pier 9 lockers | Docks | the ninth pier along the quay, south of the warehouse row | when first named (Episode 3) | — |
+| Pier 9 lockers | Docks | the ninth pier along the quay, south of the warehouse row | when first named (off-script Episode 3) | — |
 | Drainage tunnels, eastern pier | Docks | storm-drain outfalls beside the Eastern Pier (shallow, surface-level) | when first named (S9 option) | — |
 | Empty Apartment (3rd floor) | Overhang | a terrace row on the lower hillside, near the playground | when first named (S5 option) | — |
 | Agnes's house (12 Calloway St) | Overhang | across the street from Ashby House (14 Calloway St) on the upper terraces | S3 | when first named (not on `s03`) |

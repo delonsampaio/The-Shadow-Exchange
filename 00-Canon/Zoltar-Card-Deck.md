@@ -40,7 +40,7 @@ purpose: "Pre-written Zoltar fortune cards so none is written at 11 pm. One-thir
 5. *A RECEIPT IS A SMALL, PAPER WITNESS. KEEP IT DRY.* *(neutral)*
 6. *THE LOUDEST PERSON IN THE ROOM IS RARELY THE ONE WHO KNOWS.* 🎭 *(neutral)*
 
-## Mid-Arc 4 — The Ghosts of Faces Worn (S16–19)
+## Mid-Arc 4 — The Ghosts of Faces Worn (S16 and S19)
 1. *THE SEA IS SOMEONE'S HOME. TREAT IT LIKE A HOUSE.*
 2. *A COAT IS NOT A PERSON. A PERSON IS NOT A COAT.*
 3. *YOU WILL SPRING A TRAP FOR A FACE THAT WASN'T THERE. IT WILL BE VERY CLEVER. IT WILL STILL BACKFIRE.* 🎭
@@ -58,7 +58,7 @@ purpose: "Pre-written Zoltar fortune cards so none is written at 11 pm. One-thir
 3. *THE CAT HAS OPINIONS. SHE HAS NEVER HAD THEM BEFORE.* 🎭 *(play only after Consequence has reacted)*
 4. *A LIGHT IS GOING OUT SOMEWHERE ON THE LINE. SOMEONE IS STILL WALKING TOWARD IT.*
 
-## Season 2A — After the Time Skip (S29–41; hot summer, a second base)
+## Season 2A — After the Time Skip (S29–41; hot summer, a forward safehouse)
 1. *THE SUMMER HAS TAKEN SOMETHING OF YOURS. IT IS KEEPING IT COOL.*
 2. *A NEW ADDRESS IS A NEW LIE YOU TELL THE MAIL.* 🎭
 3. *WHAT YOU BUILT IN THE DARK DOES NOT LIKE THE SUN.*

@@ -4,7 +4,7 @@ status: active
 faction: The Twice-Born
 location: The Subway — The Workshop / Harlan's Diner (occasional, S4+)
 anchor_item: A frequency dial from an AM radio station, 1951
-available: After crew earns Subway access
+available: After crew earns Subway access (🔒 the unnamed old radio man before S9; named and linked to the AM voice from S9)
 ---
 
 # Aldric Voss — The Night Technician

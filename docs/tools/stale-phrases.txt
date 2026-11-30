@@ -1,7 +1,7 @@
 # One retired phrase (a regex) per line, then " :: " and why. Add a line EVERY time a canon fact changes (00-Canon/Change-Propagation-Map.md).
 # The check fails if a retired phrase still appears in live files (history folders are skipped).
 Act IV.{0,20}Session 13 :: Act IV now begins at S78 (or earlier on "wrap it N")
-Session 12 score \(the Deal Gone Wrong\) :: the Broker's first deal is the S13 score
+Session 12 score \(the Deal Gone Wrong\) :: the Broker's first deal is an S12 downtime bargain (the job is called in later)
 Heat instead of Wanted :: Heat 9 gives +1 Wanted and clears Heat (SRD); see House-Rules
 quiet, no witnesses \*\*\+1\*\* :: Heat is the SRD 0/2/4/6 table (Heat-and-Entanglements section 1)
 splatter for shock :: gore is allowed (GM ruling 2026-11-20)
@@ -64,3 +64,9 @@ Architect's Trust :: not canon (Bestiary #38)
 SIXTY YEARS OF SERVICE :: the Night Porter's public line is "decades" (Urban-Legend-Clippings)
 gag `firms` :: the rival firms are dashboard faction rows 5-8 now (`faction` op), 2026-11-29
 Gags → Firm standings :: firms are dashboard faction rows 5-8 now, 2026-11-29
+Hunter Who Bleeds Silver :: never written; S22 is Badge Check on Tannery Row or Basement Two, 2026-11-30
+no name and no card :: Valerie Crane is Apex's Regional Director from S12, 2026-11-30
+passes an Apex Resonance scan :: it is an Apex Anchor scan (Relics emit Resonance), 2026-11-30
+unmasked S4 :: Stalls is exposed on paper at S4 and met in person at S7, 2026-11-30
+Pryce files S17 :: Pryce's trail starts with the S8 loss memo, 2026-11-30
+overload costs Twice-Born Favor :: the S28 overload costs a HINGE consequence, 2026-11-30

@@ -43,7 +43,7 @@ Clock notation: `[ ◌ ]` empty, `[ ● ]` filled.
 ### [Clock: The Subway Decay] [6-Segment]
 * **Progress:** `[ ◌ ◌ ◌ ◌ ◌ ◌ ]` (0/6)
 * **Trigger:** Mimic activity, mundane exposure events, and Resonance leaks the crew fails to contain.
-* **Season 1 cap:** **Decay never exceeds 3 in Season 1** (first Decay 4 ≈ S41). The S15 truce suspends the license instead of ticking Decay; the S28 overload holds Decay at 3 and costs Twice-Born Favor −1.
+* **Season 1 cap:** **Decay never exceeds 3 in Season 1** (first Decay 4 ≈ S41). The S15 truce suspends the license instead of ticking Decay; the S28 overload holds Decay at 3 and costs a HINGE consequence (Platform 1's Workshop shutters for Season 2A, or Reyes loses her Oversight authority).
 * **Milestones:**
     * **At 4 Segments:** Merchants pack up. Twice-Born flee. Apex Aegis intel triangulates.
     * **Full Effect (6 Segments):** The cover-up collapses. Campaign endgame.

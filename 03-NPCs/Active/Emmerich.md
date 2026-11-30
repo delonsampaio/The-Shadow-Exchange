@@ -24,7 +24,7 @@ Bespoke tailor on the second floor. The sign reads **EMMERICH & DAUGHTER** in go
 ### Layer 2 — The Truth
 Twice-Born. Old-kind. Has been in this city since before the Industry existed.
 
-Perceives Resonance signatures as texture — the way a skilled tailor reads the quality of fabric. Cannot be deceived about a person's true nature if he touches something they've made or worn.
+Perceives Resonance signatures as texture — the way a skilled tailor reads the quality of fabric. Cannot be deceived about a person's true nature if he touches something they've made or worn. *(🔒 On something Thorne handled, e.g. the S2 cup, he reads "three lives in one sleeve, two displaced" and withholds the name until he is hidden safely in Mini-Arc A: `Campaign-Arc.md` §4.)*
 
 **Holy Weakness:** He has none that matters. He is not a threat.
 

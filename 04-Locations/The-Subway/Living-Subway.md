@@ -92,7 +92,7 @@ last_updated: 2026-11-16
 | **Find a lost thing** | Wim (Lost & Found) | Study to describe it; may return something unasked |
 | **Calm down** | Dev's café | Clear 1 Stress / free rumor |
 | **Take a non-gov job** | The Job Board | See table below |
-| **Make a deal** | The Broker | Cost d6 (secret); *Session 13+ (after the Broker score) unless provoked* |
+| **Make a deal** | The Broker | Cost d6 (secret); *Session 12+ (from the S12 downtime bargain; the job is called in later) unless provoked* |
 | **Safe harbor / lore / anchor intervention** | Twice-Born (Favors) | See `The-Twice-Born.md` |
 
 ### Job Board — d6 *(non-government jobs; no Ministry/Apex oversight)*

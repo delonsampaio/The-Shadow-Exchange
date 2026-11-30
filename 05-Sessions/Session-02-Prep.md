@@ -447,14 +447,14 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 > 🗣 **SAY** *(teach Twice-Born Favor, **always read**; +1 Favor if the crew warned or protected Emmerich, otherwise add "for next time: they notice either way"; **if Merton was mended in Session 1, the crew already holds 1 Favor: say the total now**)*: *"The Twice-Born are people like Emmerich: they live a human life on top of something older. Protecting one earns a **Favor**, up to three. You can spend them for safe harbor, rare gear or lore. They also notice what you do."*
 
-**[IMAGE CUE: npc-aldric-voss.png]** ✅ *(optional — show only if a PC goes to the workshop doorway; he reads as a repairman; **never confirm the AM-voice link before S9**)*
+**[IMAGE CUE: npc-aldric-voss.png]** ✅ *(optional — show only if a PC goes to the workshop doorway; he reads as a repairman; caption "The Workshop": **never name Aldric Voss or confirm the AM-voice link before S9**)*
 
 > 🔒 **GM ONLY — ALDRIC (DO NOT FORCE):** he does not approach. Use the lines below only if a PC goes to the workshop doorway. He is deciding whether they're worth complete sentences; tonight he gives one. File: `03-NPCs/Twice-Born/Aldric-Voss.md`.
 
 > 🗣 **SAY** *(Aldric — flat, wary, half a sentence)*: *"Don't touch the equipment."*
 > → **If they stay and ask something:** 🗣 **SAY** *(Aldric — short)*: *"What kind?"*
 > → **If Merton's collar was mended in Session 1 and they mention it:** 🗣 **SAY** *(Aldric — a full sentence, for once)*: *"Leather mends. It doesn't hold. Bring it down some time."* *(the hook for a permanent fix)*
-> → **If they ask about the AM broadcasts:** 🗣 **SAY** *(Aldric — a full sentence, reluctantly)*: *"Lot of people listen to the radio."* *(then silence; the confession waits for the S9 Radio Signal)* ⏸ **REACTION STOP.**
+> → **If they ask about the AM broadcasts:** 🗣 **SAY** *(Aldric — a full sentence, reluctantly)*: *"Lot of people listen to the radio."* *(then silence; the confession waits for S9+ (the Radio Signal or a Workshop visit))* ⏸ **REACTION STOP.**
 
 > **THE JOB BOARD** *(only if the crew looks)*
 > 🔊 **READ ALOUD:** "Three postings are pinned to the board.
@@ -493,7 +493,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > - PTOLEMY exists, charges fairly, and is already tracking them
 > - Cosma Linden is a resource and a moral compass for Twice-Born questions
 > - The Job Board exists — three postings, none immediately actionable
-> - Aldric Voss is in the workshop; he has not decided about them yet
+> - An unnamed old repairman is in the workshop; he has not decided about them yet *(🔒 Aldric Voss; named only from S9)*
 > - The back booth has a man who nods at one of them
 > - The transit map has a new pencil line that doesn't match the city above
 > - The entrance is perceived by the Subway, not found by the crew — and it can stop being visible

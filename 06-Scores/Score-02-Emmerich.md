@@ -27,7 +27,7 @@ payout: 4 Coin (Ministry) — or 0 Coin and +1 Twice-Born Favor if warned
 
 **Layer 1:** Bespoke tailor. Second-floor shop. Has been here longer than anyone knows to ask about. The sign says "and Daughter." The daughter is not here.
 
-**Layer 2 — Twice-Born, old-kind.** Perceives Resonance as texture. Cannot be deceived about a person's true nature if he touches something they've made.
+**Layer 2 — Twice-Born, old-kind.** Perceives Resonance as texture. Cannot be deceived about a person's true nature if he touches something they've made. *(On something Thorne handled: a clue, not a name; `Campaign-Arc.md` §4.)*
 
 **Layer 3:** His daughter died in 1847. The thimble was hers. Taking it ends him in 1d6 hours. He has been holding on for 179 years.
 

@@ -129,7 +129,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 🗣 **SAY** *(set it up)*: *"Renwick Stalls is available to meet this afternoon if you want the pitch in person. The form covers extraction only — what you do with the needle after is your business."*
 ❓ **ASK THE TABLE:** *"What are you doing before you go in?"* ⏸ **REACTION STOP — next part depends on:** whether they take the meeting.
 
-### Stalls's Pitch *(🟡, ~5 min; played if the crew takes the meeting — he reappears in Session 4)*
+### Stalls's Pitch *(🟡, ~5 min; played if the crew takes the meeting — exposed on paper in Session 4; reappears in person in Session 7)*
 **[IMAGE CUE: npc-renwick-stalls.png]** ✅ *(optional — show when the crew takes the meeting, with the coffee-shop read-aloud)*
 > 🔊 **READ ALOUD** *(if the crew takes the meeting — a coffee shop two blocks from the house)*:
 > "A nervous man in an expensive coat a size too large is already at the table, two cups in front of him, one of which he has taken a sip from and put back, as if he'd forgotten whose it was. He stands, sits, stands again."

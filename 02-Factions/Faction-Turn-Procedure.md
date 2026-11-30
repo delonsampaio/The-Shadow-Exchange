@@ -16,7 +16,7 @@ purpose: "Five minutes between sessions: which clocks may tick, how many, and ho
 ## The Apex Acquisition Push clock (6 segments; adjustable by the GM)
 | Seg | Trigger (adopted starting point) |
 |---|---|
-| 1 | S4: Apex sweeps the bounty first; Stalls unmasked |
+| 1 | S4: Apex sweeps the bounty first; Stalls Holdings exposed on paper (Stalls himself at S7) |
 | 2 | S7: the binder and the choice (Kress's letterhead) |
 | 3 | S11: Apex goes hot after Extraction Under Salt |
 | 4 | S12: the buyout offer (declining makes Apex an enemy, but the clock still moves) |

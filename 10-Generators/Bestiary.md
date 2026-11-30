@@ -19,7 +19,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 **Flags:** ⚠ marks a timing gate or a living-tradition entry. (The canon fixes and adopted cover Anchors were written into the entries themselves on 2026-11-28, so the entry text is what to run.)
 
 ## Recommended season order (Gemini, adopted with the flags below)
-**Season 1 (simple, early):** #17, #18, #20, #1, #10, #11, #24, #12, #35, #39 (#39 best around S10–14, before the S15 unmasking).
+**Season 1 (simple, early):** #17, #18, #20, #1, #10, #11, #24, #12, #35, #39 (#39 is the S22 default, *Badge Check on Tannery Row*; it also works S10–14).
 **Season 2 (weirder; cover-up failing):** #2, #3 (after S15), #9, #13, #16, #22, #25, #34 (apply the flag), #37 (apply the flag), #38.
 **Season 3 (liminal; Omen 6–8):** #31 (apply the flag), #33, #36 (apply the flag), #32, #5 and #7 (apply the flags), #29, #40, #14, #15.
 **Flex pool (rebalance the dread budget any time):** #4, #6, #8, #19, #21, #23, #26, #27, #28, #30.
@@ -173,7 +173,7 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
   - **Seed:** Freak localized hailstorms are battering one Docks pier; Greta marks it a Twice-Born breach.
   - **Choice:** Return the coat so she leaves for open sea (storms end, but her human daughter loses her mother forever) *or* lock the coat in C&C's vault to stabilize her on land (she stays trapped).
   - **Thread:** The heir's safe also holds an Apex invoice signed by Valerie Crane.
-- ⚠ Season 2 only (Valerie Crane).
+- ⚠ S12+ only (Valerie Crane's signature appears at S7; she is Regional Director from S12).
 - **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept (cover Anchor, adopted 2026-11-21):** her silver wedding band, in her customs-desk drawer on Pier 2 (the sealskin vest in the heir's safe is what she is separated from) · **Slip:** Already separated from her skin for twenty years, her quiet customs-clerk composure thins toward breaking whenever the vest is moved further or sealed tighter—indoor salt fog floods Pier 2's office, pulping ledgers and dropping air pressure like a diving bell while salt crusts across her wool-gloved hands. · **Speed:** 1d6 hours · **Menace:** Localized hailstorms and diving-bell pressure drops shatter Docks windows and batter moored vessels until she is either reunited with the coat or stabilized.
 
 ### #10 The Replacement in the Drain

@@ -10,7 +10,7 @@ last_updated: 2026-11-20
 The table plays weekly for 2–3 hours and may need to end earlier than planned (≈ 6 months / ~26 sessions (sessions, not evenings; see `Night-Log.md`), 1 year / ~50, 1.5 years / ~75, or any time on short notice). This kit lets the GM wrap the **main story** in 3–4 sessions without it feeling rushed or abandoned. Everything here respects the single endgame in `Campaign-Arc.md` §6 and the 2026-11-20 canon (see `docs/review/Canon-Change-Log-2026-11-20.md`).
 
 ## 1. The command
-GM says **"wrap it 2"** (F1 and F2 merged, then F3), **"wrap it 3"** or **"wrap it 4"** (the number of sessions left).
+GM says **"wrap it 2"** (F1 with the Understudied, then F2 and F3 merged around the Architect: still one big reveal per session), **"wrap it 3"** or **"wrap it 4"** (the number of sessions left).
 The Co-GM then:
 1. Stops opening new mid arcs, episodes or Urban Legends.
 2. Reads the **Living Finale Envelope** (§6) and tells the GM what it contains.
@@ -20,8 +20,8 @@ The Co-GM then:
 ## 2. The finale sequence (works from any state)
 | Session | Title | What happens |
 |---|---|---|
-| **F1** | *Convergence* | The world speeds up: Omen to **7/8**; Subway Decay moves to match the crew's moral trajectory (see §5); Ministry/Apex pressure arrives at the shop's front door. One high-velocity score to seize the leverage that reaches Line 0 on the crew's terms. Cliffhanger: the Line 0 departure board moves. |
-| **F2** | *The Reckoning* | (a) The Understudied: unmask now if not yet unmasked (Scooby `UNMASKED!` banner → silence → quiet conversation); if already unmasked, it returns with one last offer. (b) The Architect is revealed (GM's choice A–D, `03-NPCs/GM-Private/The-Architect.md`), paying off the red-ink journal entry, the lease and PTOLEMY's pre-dated ledger. (c) Each PC's Heirloom reaches its final stage — *"What's in your pocket?"* |
+| **F1** | *Convergence* | The world speeds up: Omen to **7/8**; Subway Decay moves to match the crew's moral trajectory (see §5); Ministry/Apex pressure arrives at the shop's front door. One high-velocity score to seize the leverage that reaches Line 0 on the crew's terms. **Its twist:** the Understudied, unmasked now if it hasn't been (Scooby `UNMASKED!` banner → silence → quiet conversation), or, if already unmasked, its one last offer. Cliffhanger: the Line 0 departure board moves. |
+| **F2** | *The Reckoning* | (a) The Architect is revealed (GM's choice A–D, `03-NPCs/GM-Private/The-Architect.md`), paying off the red-ink journal entry, the lease and PTOLEMY's pre-dated ledger; if the crew has never seen the lease or the ledger (called before S25), **the pre-dated ledger is itself the reveal**. (b) Each PC's Heirloom reaches its final stage — *"What's in your pocket?"* |
 | **F3** | *The Waking* | Omen **8/8**. The Conductor's last announcement. The train arrives at Line 0 Platform and is boardable for the first and only time. The Final Choice, chosen from the state-to-ending table (§3), always with a human cost. For a 3-session wrap, end with the Anchor Ledger reading and one scene per PC. |
 | **F4** *(wrap it 4)* | *The Morning After* | Read the **Anchor Ledger** aloud ("These are the people you decided about"). One playable scene per PC (~15 min each). The epilogue montage. Zoltar's last card. Consequence's last resting spot. |
 

@@ -1,7 +1,7 @@
 ---
 type: npc
 status: active
-first_seen: Session 2 (a nod from the back booth); first deal Session 13
+first_seen: Session 2 (a nod from the back booth); first deal Session 12
 location: The Subway, back booth
 faction: The Subway Community (technically — see notes)
 gm_secret: cost_table
@@ -46,5 +46,5 @@ It never takes something the crew values lightly. It always takes something that
 
 ## Notes
 
-- Curious, not angry. Notes them as interesting if they fail. Offers a deal of its own if they succeed at the Session 13 score (the Broker job).
+- Curious, not angry. Notes them as interesting if they fail. Offers a deal of its own if they take the Session 12 bargain (the Broker job, called in later).
 - Do not introduce as a system. Introduce as a consequence.

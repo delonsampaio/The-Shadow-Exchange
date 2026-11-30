@@ -22,8 +22,8 @@ role: recurring antagonists / running gag / Scooby-villain duo
 1. **S2 (Meridian):** "It's the canteen's *Thursday* beet. It's *braised.*" "It's *wet.*"
 2. **S3 (Ashby):** Mid-argument; they arrive finishing a sentence about *the aftertaste.*
 3. **S4+:** Foss brings a **thermos of beet soup** to a stakeout out of spite.
-4. **Mid-campaign:** They cooperate with the crew *against an Apex Cleaner team* — because the team insulted the beets. (Pay it off. The crew is gobsmacked.)
-5. **S12 (The Squeeze, the buyout offer):** Foss, at the worst moment: *"For the record — I was right."* (He is.)
+4. **S12 (The Squeeze, the buyout offer):** Foss, at the worst moment: *"For the record — I was right."* (He is.)
+5. **S22 (*Badge Check on Tannery Row*):** They cooperate with the crew *against an Apex Cleaner team* — because the team knocked Foss's beet soup into the gutter. (Pay it off. The crew is gobsmacked.)
 
 ## Voice
 - *Opening a pursuit:* "—and *that's* my point. Right. Get them."

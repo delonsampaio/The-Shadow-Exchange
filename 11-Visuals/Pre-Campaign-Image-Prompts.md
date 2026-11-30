@@ -503,7 +503,7 @@ Yellowed photographs with curling corners, handwriting in pencil and pen layered
 Clean composition, no text, no watermarks, no signatures. (All handwriting is abstract scribble, no legible words; faces are indistinct and not detailed.)
 ```
 
-### Renwick Stalls *(Session 3–4)*
+### Renwick Stalls *(Session 3, Session 7)*
 Save as: `npc-renwick-stalls.png`
 *(Revised 2026-11-20: the scene is the coffee-shop pitch in the Session 3 prep — two cups, one sipped and put back — not a street of townhouses. He is also the man in the ill-fitting new coat who delivers the Form 88-D envelope.)*
 ```

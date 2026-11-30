@@ -18,8 +18,8 @@ Existential dominance. They want to monetize the **[Location: The Subway]** and 
 Hostile takeovers, tactical "Cleaners," and high-tech resonance dampeners. They use legal intimidation and market manipulation to pave the way for their paramilitary containment teams.
 
 ## Key NPCs
-* **[NPC: The Regional Director]:** (Unmet) Oversees the city's acquisition push.
-* **[NPC: Apex Cleaners]:** Tactical squads trained in neutralizing Twice-Born and uncooperative hunters.
+* **[NPC: Valerie Crane — Regional Director]:** (her countersignature S7; in person S12+) Oversees the city's acquisition push. See `03-NPCs/Season-1B-Cast-Cards.md`.
+* **[NPC: Apex Cleaners / Holt Brannigan]:** Tactical squads trained in neutralizing Twice-Born and uncooperative hunters, led in the field by **Holt Brannigan** (S10+).
 * **Drennick & Foss:** Peacekeepers on the Meridian beat. Competent. Arguing about the Ministry canteen's beet special. See `03-NPCs/Active/Drennick-and-Foss.md`.
 * **Stalls Holdings / Renwick Stalls:** an Apex shell that buys cleared property — the front for the Session 3 contract. See `03-NPCs/Active/Renwick-Stalls.md`.
 
