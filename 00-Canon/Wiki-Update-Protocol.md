@@ -54,12 +54,12 @@ In `The-Shadow-Exchange-Players/` (it has its own `MAINTAINING.md` and `CLAUDE.m
    ```
      - The Campaign:
          - Session Recaps:
-             - Session-Recaps.md
+             - Session-Recaps/index.md
              - "Session 2 — Title": Session-02-Recap.md
              - "Session 1 — Title": Session-01-Recap.md
          - The Anchor Ledger: The-Anchor-Ledger.md
    ```
-3. **Update** `docs/Session-Recaps.md` (the index): add one line — `- [Session N Recap](Session-NN-Recap.md) — **Title** — one-sentence hook.`
+3. **Update** `docs/Session-Recaps/index.md` (the index; it sits in a folder so the menu's *Session Recaps* label opens it): add one line — `- [Session N Recap](../Session-NN-Recap.md) — **Title** — one-sentence hook.`
 4. **Update** `docs/The-Anchor-Ledger.md`: add one row per Anchor transaction — *Date · Location · Anchor Description · Status* (exactly one of Seized / Destroyed / Returned / Refused; "kept" means Seized). On the first entry, replace the *"(No entries yet…)"* line under **## The Ledger** with the table; rows go **newest first**; *Date* = the session played (`S1`); *Description* = what the crew saw, naming whose Anchor it was when the crew learned it. **Do not** include GM-private consequences; use the *player-known* description.
 5. **Update** `docs/Known-Contacts.md`: add NPCs the crew has *actually met*: **named (or given a clear crew nickname, animals included) and spoken with on screen**. Never an unnamed glimpse or background figure. `### Name`, one paragraph in-world from the crew's perspective, then `*Where to find them.*`; no secrets. Edit existing backstory entries (Harlan, Greta) on first appearance instead of duplicating them; for pre-cast NPCs (e.g. Thorne) surface behaviour only. **Shop residents** (Consequence, Zoltar, and any cohort or creature that comes to live at the shop) go on `docs/Around-the-Shop.md` instead, with their portrait. **Every session:** add Zoltar's card to *Zoltar's cards* there (newest first, `- **Session N:** *"CARD TEXT"*`), the same text as the recap's Zoltar's Card.
 5a. **Update** `docs/The-Vault.md` (GM, 2026-11-30): Coin (`N of 8`), each kept Biological (Cold Storage) and Relic (the Lead-Lined Vault) with what the crew knows it does and roughly what it's worth, and anything spent, sold or spoiled (remove it). Mirror `08-Loot-and-Anchors/Inventory.md`, **minus** the GM side: never the Audit clock, Resonance leaks or what a Relic will do that the crew hasn't seen. Anchors stay on the Anchor Ledger.
