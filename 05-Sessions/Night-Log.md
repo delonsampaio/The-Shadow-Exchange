@@ -13,7 +13,7 @@ purpose: "How far the story gets in a real night, so Season 1 sessions can be si
 
 | Sitting # | Date | Prep (session) | Beat reached | Session finished? | Stop: natural / out of time | Feel (dragged · right · rushed) | Resume beat and one-line recap (if paused) | Notes |
 |---|---|---|---|---|---|---|---|---|
-| *(first row goes here after the first real sitting)* | | | | | | | | |
+| 1 | 2026-11-30 | Session 0 | Beat 5 (all beats played) | Yes | Natural (~19:15–22:27) | — (GM skipped) | — | Retrospective skipped by the GM; no XP (S0). Beat 2 ran from the players' pasted sheets, not the wiki form. Canon rulings: Callum's Anchor → sextant, Canal Fiddler's Anchor → union card (after-session edits). |
 
 ## How the Co-GM uses it
 - **Nothing is cut (GM, 2026-11-21).** A session may take two or more nights; each prep lists its **safe stops**. This log shows how many nights each session really takes.

@@ -154,6 +154,14 @@ purpose: "60 venues (12 per district), 21 vice purveyors and the guardrails: pla
 
 ---
 
+## 3. Table-invented places (Session 0, 2026-11-30)
+| Place | District | What it is | Tie |
+|---|---|---|---|
+| **Shoot and Ladders** | not named (off a main street) | An old upstairs walk-up dive bar, been there a while; live music | Thatch's purveyor; his band plays there. Where Owen first met Thatch |
+| **Tessa Kwon's dive** | by the Ring El yards | A low-key neighbourhood dive and small music venue | Owen's purveyor (Tessa Kwon: dealer and bartender) |
+| **The Hotdog King** | not named | A street hot-dog stand | Johnny's purveyor |
+*(Check new names against this table and `NPC-Index.md`; give a district the first time a scene goes there.)*
+
 ## Guardrails
 ## 7. Warnings & Guardrails
 

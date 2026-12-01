@@ -282,7 +282,7 @@ if(/[?&]remote\b/.test(location.search)){
   const volMsg = $('vol'); let volT;
   window.addEventListener('keydown', e => {
     if(e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
-    vol = Math.max(0, Math.min(1, Math.round((vol + (e.key === 'ArrowUp' ? .1 : -.1)) * 10) / 10));
+    vol = Math.max(0, Math.min(1, Math.round((vol + (e.key === 'ArrowUp' ? .05 : -.05)) * 20) / 20));
     try { localStorage.setItem('shadow-remote-vol', String(vol)); } catch(e){}
     if(live){ clearInterval(fades.get(live)); live.volume = vol; }
     volMsg.textContent = 'Music ' + Math.round(vol * 100) + '%'; volMsg.classList.add('show');

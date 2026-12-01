@@ -16,6 +16,15 @@ PC-specific friends and rivals live in `01-Crew/PCs/`. This file tracks contacts
 - **The Fence** *(Subway — seen Session 2; Downtime trading Session 3+)* — No questions asked. Half price for Siphoned goods.
 - **The Whisperer** *(Subway — seen Session 2; Downtime trading Session 3+)* — Black market of information.
 
+- **Rob Flavio** *(the firm's favourite contact, chosen at Session 0)*: Johnny's childhood friend, a trucker who sees the whole city from his cab. The one the firm calls at 3 a.m.
+
+## PC Friends and Rivals *(Session 0; full entries in each PC file)*
+| PC | Friend | Rival |
+|---|---|---|
+| Owen O'Callahan | Yennifer Rincón (Ministry records clerk) | Gavin Rourke (Apex field contractor) |
+| Johnny Cashew | Rob Flavio (trucker) | Hentry (local creep who always knows where Johnny is) |
+| Carl "Thatch" Thatcher | Jolly Fen (apothecary in his band) | Daryl Vance (monster-corpse scavenger) |
+
 ## Neutral
 
 - **The Crossroads Broker** *(unlocked Session 2 — nod only)* — Subway back booth, 1987 suit. Offers what you want, takes what you'll miss.

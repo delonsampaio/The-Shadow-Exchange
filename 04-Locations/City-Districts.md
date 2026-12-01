@@ -73,4 +73,6 @@ Apartment blocks close enough together to hear your neighbors. Community boards.
 
 **Key locations:** The playground (see Urban Legends — The Children's Game). Three apartment buildings where Twice-Born have lived quietly for decades. The Overhang Ministry liaison's actual home — he files more reports than any other district officer.
 
+**Table canon (S0, 2026-11-30):** the firm tries to avoid the Overhang on a job: packed, quiet streets and nosy neighbours who notice everything; a house up the cliff face is the worst of all. They still take a job there when they need to; they just don't like it. *(🔒 Session 3, Mabel Ashby's house at 14 Calloway Street, is in the Overhang: the crew walks straight into the district it avoids.)*
+
 **Resonance note:** Most dangerous district for cover-up failures. Any score that spills into the Overhang immediately ticks Detection once and triggers a witness roll.

@@ -459,10 +459,10 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > **THE JOB BOARD** *(only if the crew looks)*
 > 🔊 **READ ALOUD:** "Three postings are pinned to the board.
 > One is a sealed envelope held with a red pin; there is no description. 
-> One reads: 'Item recovery — a compass that always points to Calloway Alley. Compensation: the story of how it got there.'
+> One reads: 'Item recovery — a sextant that only ever sights Calloway Alley. Compensation: the story of how it got there.'
 > One reads: 'Someone has been asking about Line 0 above ground. Not Ministry. Not Apex. No uniform. Twice in two weeks.' There is no client and no compensation."
 > → **If anyone reaches for the sealed envelope:** 🔊 **READ ALOUD** *"PTOLEMY's clasps click once."*
-> 🔒 **GM ONLY:** the sealed envelope is **not for tonight** — it will still be there. The compass belongs to a Twice-Born the crew hasn't met; the compass note is **pinned under a wax seal that will not lift tonight** — the relationship has to be established first. The third posting is **information, not a job**: the community wants hunters to know someone is mapping entrances (Mimic-adjacent; the Understudied — the crew doesn't know this yet).
+> 🔒 **GM ONLY:** the sealed envelope is **not for tonight** — it will still be there. The sextant belongs to a Twice-Born the crew hasn't met; the sextant note is **pinned under a wax seal that will not lift tonight** — the relationship has to be established first. The third posting is **information, not a job**: the community wants hunters to know someone is mapping entrances (Mimic-adjacent; the Understudied — the crew doesn't know this yet).
 
 ---
 
@@ -534,14 +534,14 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > 🔒 **GM ONLY — one line per activity (SRD):** **Recover:** the healer rolls (a PC with Physicker rolls Tinker, otherwise the NPC's quality; toughing it out alone costs 1 Stress and rolls 0d) and you mark that many segments on a **4-segment healing clock** (1–3: 1 · 4–5: 2 · 6: 3 · crit: 5); a full clock reduces **every** harm by one level · **Reduce Heat:** make an action roll that fits what you do (Consort, Command, Sway…): **1–3 clears 1 Heat, 4–5 clears 2, 6 clears 3, a critical clears 5** · **Long-Term Project:** name a clock and its size; each activity ticks it · **Train:** mark 1 XP on one track (2 with the Training upgrade), **once per track per downtime** · **Vice:** below. Extras cost 1 Coin or 1 Rep.
 > - **Recover:** Heal **Harm** with a physicker or rest. *Suggested fiction: the back-alley clinic on Linder Street, or just a locked door and an hour.*
 > - ~~Acquire Assets~~ — **do not offer tonight** (taught in Session 3).
-> - **Long-Term Project:** Tick a clock. *Example: Research the Twice-Born — the first tick turns up Cosma's sixty-year history, or a lead on Aldric or the compass.*
+> - **Long-Term Project:** Tick a clock. *Example: Research the Twice-Born — the first tick turns up Cosma's sixty-year history, or a lead on Aldric or the sextant.*
 > - **Reduce Heat:** A quiet word, a misdirection, a favor called in. *The Emmerich job may have generated Heat depending on what the crew chose.*
 > - **Train:** mark XP in an attribute or playbook track.
 > - **Vice:** Roll dice equal to your **lowest** attribute; clear Stress equal to your **highest** die. If that clears *more* than you had marked, you **overindulge** — pick a consequence (attract trouble, brag +2 Heat, disappear a few weeks, get cut off).
 
 > 🔒 **GM ONLY — WHAT CHANGES BASED ON EMMERICH CHOICE:**
 > - **Seized the thimble:** The ledger entry updates quietly. If anyone rolls Vice tonight, describe a brief intrusive thought — something warm in a closed fist, a child laughing. No mechanical effect. Just texture.
-> - **Warned Emmerich:** Heat comes from the single Heat line in Downtime (the Apex ping still counts) and there is no Coin. Reduce Heat is a logical first action. If a PC researches the Twice-Born, they turn up Cosma's sixty-year history, or a lead on Aldric and the compass.
+> - **Warned Emmerich:** Heat comes from the single Heat line in Downtime (the Apex ping still counts) and there is no Coin. Reduce Heat is a logical first action. If a PC researches the Twice-Born, they turn up Cosma's sixty-year history, or a lead on Aldric and the sextant.
 > - **Partial complicity:** Half payout. If anyone counts the Coin tonight, it is correct to the penny. It does not feel correct.
 
 ---

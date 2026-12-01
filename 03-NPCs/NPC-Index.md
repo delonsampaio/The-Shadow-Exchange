@@ -3,12 +3,12 @@ entity_type: Tracker
 name: "NPC Index"
 status: ACTIVE — update after every session (and when Claude logs `npc_add`)
 purpose: "One table of every NPC: file, status, whether the crew has met them, last seen. Prevents name clashes and accidental resurrections. Mortality rules: 05-Sessions/Season-1-Plan.md §4."
-last_updated: 2026-11-20
+last_updated: 2026-11-30
 ---
 
 # NPC Index
 
-**Status key:** PROT = protected (cannot die before the stated point) · HINGE = only as the cost of a major choice · CAN = can die or leave · ALIVE. **Met:** Y/N (update after each session). Nobody has been met yet (Sessions 0–3 not played).
+**Status key:** PROT = protected (cannot die before the stated point) · HINGE = only as the cost of a major choice · CAN = can die or leave · ALIVE. **Met:** Y/N (update after each session). Session 0 played 2026-11-30 (only the PCs' own contacts and the lair's residents are known; no canon NPC met yet).
 
 ## Canon NPCs with files
 | Name | File | Status | Met | First appears | Notes |
@@ -22,7 +22,7 @@ last_updated: 2026-11-20
 | Mabel Ashby | Active/Mabel-Ashby.md | CAN (S3) | N | S3 | Needle |
 | Renwick Stalls | Active/Renwick-Stalls.md | CAN (S7) | N | S3 | Apex shell; standby: Kip Hollander |
 | Drennick and Foss | Active/Drennick-and-Foss.md | CAN / may defect | N | S2 | "I was right" S12; beet defection S22 |
-| Zoltar and Consequence | Active/Zoltar-and-Consequence.md | PROT | N | S0 | |
+| Zoltar and Consequence | Active/Zoltar-and-Consequence.md | PROT | Y (S0) | S0 | |
 | PTOLEMY | Active/PTOLEMY.md | PROT (until Arc IV) | N | S2 | |
 | Crossroads Broker | Active/Crossroads-Broker.md | PROT (until Arc IV) | N | S2 nod; a card S8–10; bargain S12 | |
 | Harlan Okafor | Active/Harlan-Okafor.md | HINGE (not before S22) | N | S4 | Standby: Mercy Adeyemi |
@@ -39,6 +39,18 @@ last_updated: 2026-11-20
 | The Architect | GM-Private/The-Architect.md | PROT | N | — | 🔒 never read aloud |
 | The Casting Mask | GM-Private/The-Casting-Mask.md | PROT | N | — | 🔒 |
 | Mara (the Innocent Civilian) | GM-Private/The-Innocent-Civilian.md | ALIVE | glimpse S1 | S1 | 🔒 Corruption Clock from Stage 4 |
+
+## PC Friends, Rivals and purveyors (created at Session 0, 2026-11-30; details in each PC file under `01-Crew/PCs/`, no separate NPC files yet)
+| Name | Tie | Status | Met | Notes |
+|---|---|---|---|---|
+| Yennifer Rincón | Owen's Friend | ALIVE | Y (backstory) | Junior Ministry records clerk; slips him files (🔒 only what the Ministry knows) |
+| Gavin Rourke | Owen's Rival | ALIVE | Y (backstory) | Apex Aegis field contractor; poaches buyers; suspects, can't prove |
+| Tessa Kwon | Owen's purveyor | ALIVE | Y (backstory) | Dealer and bartender, dive by the Ring El yards |
+| Rob Flavio | Johnny's Friend; **the firm's favourite contact** | ALIVE | Y (backstory) | Childhood friend, city trucker, Docks; weekly city diner (not Harlan's) |
+| Hentry | Johnny's Rival | ALIVE | Y (backstory) | Local creep; always knows where Johnny is |
+| Jolly Fen | Thatch's Friend | ALIVE | Y (backstory) | Apothecary in his band; tech fixes for medicine (name kept despite Greta Fenn, GM 2026-11-30) |
+| Daryl Vance | Thatch's Rival | ALIVE | Y (backstory) | Smash-and-grab monster-corpse scavenger; **no relation to Director Vance** unless the GM decides (GM 2026-11-30) |
+| Consequence, Zoltar | lair | PROT | Y (S0) | Met at Session 0 |
 
 ## Season 1B / 2 cards (`03-NPCs/Season-1B-Cast-Cards.md`)
 Emery Vantage · Dasha Lowe · Artie Bell · Callum Oates · Valerie Crane · Holt Brannigan · Henrik Dane · Soren Kade · the real Elias Thorne · Tamsin Solano · the Harrow Patriarch · the Castellans · Nadia Kestrel · Barnaby Finch: one card each (look, wants, SAY, secret, hook, status).

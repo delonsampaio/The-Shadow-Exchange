@@ -31,6 +31,17 @@ last_updated: 2026-11-16
 
 **Crew history (canon):** the crew have worked here **two years**. They *chose* the building; *no one remembers who signed the lease* (the rent is paid through a mechanism none of them fully understand — an Architect hook; see `Plot-Threads.md`).
 
+**Table canon from Session 0 (2026-11-30):**
+- **Zoltar's coin code:** a quarter, a dime, then a Canadian penny (Thatch opened it right first time). The crew keeps a stash of Canadian pennies.
+- **The cellar:** Rule One ("nobody says 'basement'") is Owen's: it is a *cellar*, and nobody discusses it. Rule Six stays unclaimed.
+- **The cold drawers:** the far-right drawer is Thatch's lunchbox.
+- **Mornings below:** Owen checks every drawer is shut (or puts music on low); Thatch greets the green Resonance lamp and tells nobody; Johnny takes one look and goes back up.
+- **When nobody's watching:** Thatch turns the music up down here, plays, dances and sings.
+- **The Lofts' corner shelves:** Owen's brass compass and an ashtray; a photo of Thatch's band; a photo of Johnny's wife and child.
+- **The Trophy Wall's newest polaroid:** Johnny's, three weeks before S0: an unreasonably large swarm of bees in the city.
+- **The rent:** the table's theory is that the Ministry pays it (never confirm or deny).
+- **The ATM gag:** a customer asked; Owen's "you are an idiot" stare sent them out with a two-dollar bookmark.
+
 ---
 
 ## First Entry Read-Aloud — The Shop *(Session 0)*

@@ -11,7 +11,7 @@ and inserts a "## Session N — Title" section at the TOP of `docs/Soundtrack.md
 its nav entry are created if missing).
 
 Run with the venv that has pillow (ffmpeg must be on PATH):
-  ~/.config/shadow-exchange/venv/bin/python docs/tools/wiki_soundtrack.py --session 0 --title "Opening the Shop" \
+  ~/.config/shadow-exchange/venv/bin/python docs/tools/wiki_soundtrack.py --session 0 --title "The Bookshop Existed Before You Did" \
       --tracks music-s00-the-pitch,music-bookshop-loop,... [--covers-ok music-s01-the-choice] [--dry-run]
 Never run it for a mock. It changes only the players' repo; nothing is committed.
 """

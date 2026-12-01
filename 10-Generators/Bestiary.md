@@ -511,16 +511,16 @@ purpose: "40 one-session monsters and urban legends beyond the ten Urban Legends
 **Where/dread:** **The Fairground District** · mixed · **Flex pool**
 - **Three Layers:**
   - **Appears:** Barefoot busker playing an impossibly radiant fiddle beside the Fairground drainage canal whose listeners dance hypnotically toward the drop-off—yet local musicians swear he teaches songs that bring down the house.
-  - **Is:** Melancholy Twice-Born water-musician bound to the canal locks. **Anchor:** Rosin-caked spruce violin bow strung with horsehair. **Weakness:** Naming him aloud or pouring dark coffee into the current before requesting a tune.
+  - **Is:** Melancholy Twice-Born water-musician bound to the canal locks. **Anchor:** His 1938 musicians' union card, water-stained and laminated by hand, the dues stamps still legible *(was a violin bow until 2026-11-30: a PC Heirloom is a fiddle bow)*. **Weakness:** Naming him aloud or pouring dark coffee into the current before requesting a tune.
   - **Became:** A 1938 orchestra violinist blacklisted for union organizing traded his dry-land life to the canal so his music would never be silenced.
 - **Scare / comedy:**
   - **Scare:** Your boots begin tapping a 6/8 jig on slick concrete six inches from black canal water while the fiddler smiles without blinking.
   - **Comedy:** A desperate wedding band hires the crew to "negotiate a quick guitar lesson" so they can finally book a Meridian hotel gig, completely ignoring the literal drowning hazard.
 - **Score seed, choice, thread:**
   - **Seed:** Three clubgoers had to be pulled from the Fairground canal humming the exact same reel.
-  - **Choice:** Snap the spruce bow to stop the compulsion (silences him forever) *or* arrange an annual safe concert across an iron footbridge with Ministry sign-off (Greta demands 14 permits).
+  - **Choice:** Burn the union card to stop the compulsion (silences him forever) *or* arrange an annual safe concert across an iron footbridge with Ministry sign-off (Greta demands 14 permits).
   - **Thread:** His sheet music includes an untitled measure that matches the 2 a.m. interference on 1420 AM *(🔒 name Aldric Voss's broadcast only from S9, once the crew has linked him)*.
-- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** gripped in his hand or laid across his open fiddle case on the Fairground lock wall · **Slip:** Snatching the rosin-caked spruce bow strips away the radiant barefoot busker guise—his skin blanches cold and slick with canal algae, black water streams from his 1938 orchestra-coat cuffs, and the unfinished reel keeps playing straight out of the churning lock water with no bow on the strings. · **Speed:** minutes · **Menace:** The wet concrete lock apron draws listeners' boots into an involuntary 6/8 jig toward the black drop-off until someone names him aloud or pours dark coffee into the current.
+- **Slip (Anchor Cover Rule; Gemini 2026-11-21, checked):** **Anchor kept:** tucked in the band of his hat or pinned inside his open fiddle case on the Fairground lock wall · **Slip:** Snatching the union card strips away the radiant barefoot busker guise—his skin blanches cold and slick with canal algae, black water streams from his 1938 orchestra-coat cuffs, and the unfinished reel keeps playing straight out of the churning lock water with no hand on the bow. · **Speed:** minutes · **Menace:** The wet concrete lock apron draws listeners' boots into an involuntary 6/8 jig toward the black drop-off until someone names him aloud or pours dark coffee into the current.
 
 ### #31 Platform Zero on the Elevated Line
 **Origin:** *Kisaragi Station* (Japanese internet urban legend, 2ch 2004) · [source](https://en.wikipedia.org/wiki/Kisaragi_Station) · ☑ link live; the core folklore matches, but weaknesses/Anchors/details marked in the entry are **our table's adaptations, not folklore**

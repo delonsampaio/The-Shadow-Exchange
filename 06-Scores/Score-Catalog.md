@@ -47,7 +47,7 @@ last_updated: 2026-11-20
 |---|---|---|---|---|---|---|
 | A | The Tailor's Second Stitch | S5–9 (needs Emmerich alive) | Someone hunts a coat with a live Anchor thread | Hide Emmerich underground, or spoof the proxy | 🔵 | OPEN |
 | B | Thursday's Soup & The Penny Dreadful | S6–13 | Agnes's serial gets a detail right; Mara is the writer's unknowing source | Pulp the run, or tell Mara one truth | 🟢 | OPEN |
-| C | The Compass & The Glass Mirrors | S9–18 | Glass Building mirrors; Callum Oates | Return the compass, or collapse the bleed | 🔵 | OPEN |
+| C | The Sextant & The Glass Mirrors | S9–18 | Glass Building mirrors; Callum Oates | Return the sextant, or collapse the bleed | 🔵 | OPEN |
 | D | Good Boy, Bad Press | S11–18 (needs Gerald kept) | Pruitt's flyer; a survey spike | Fake Gerald's death, or leak Pruitt's bribe | 🟢 | OPEN |
 | E | ~~The Coin From No Country~~ *(cut from the Season 1 map 2026-11-30; generator pool)* | S17–23 | Overhang kids' game; Nadia Kestrel | Seal the coin, or pay PTOLEMY | 🟡 | OPEN |
 

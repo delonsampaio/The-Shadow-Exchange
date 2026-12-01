@@ -50,10 +50,14 @@ mechanical_focus: "TEACH (four lessons): gear = Load + Flashback; Devil's Bargai
 
 > 🔒 **GM ONLY — how this works (one spec):** after Session 0 the Co-GM replaces the placeholder below with a short READ ALOUD that covers what the table decided (the coin code, the heirlooms, who found who) and ends on "Tonight there is no envelope. Tomorrow there will be." (It's tomorrow.), plus the two **Remember** bullets, which are read too. **The bullets must never prime a Mimic tell** (for example, "nobody says basement" sets up Tell 2): pick neutral facts. **If it was not generated:** read only the fallback below, with no bullets.
 >
-> **[CO-GM FILLS IN AFTER SESSION 0: the cold open READ ALOUD]**
+> 🔊 **READ ALOUD** *(generated 2026-11-30, after Session 0)*:
+> "Last time, you showed us the shop. A Hound from Lockwood who reads anything put in front of him and carries a compass that clicks at night. A Spider who answered an ad for a bookshop accountant and talks to every customer who walks in. A Leech who saw the Mothman one radio night, and kept the bow of a golden fiddle the Ministry never knew was missing. A quarter, a dime and a Canadian penny open Zoltar. The firm calls itself Ambitious and makes twenty dollars a day. Consequence fell asleep on Johnny's ledgers, and Zoltar dropped a card. Tonight there was no envelope. Tomorrow there would be.
+>
+> It's tomorrow."
+>
 > 🔊 **READ ALOUD (continued):** **Remember:**
-> * **[CO-GM FILLS IN]** — one load-bearing fact from Session 0
-> * **[CO-GM FILLS IN]** — one detail the players may have forgotten
+> * When you need something between jobs, the firm rolls with an extra die (Pack Rats), and the back room has a proper bench now (the Workshop).
+> * Rob Flavio is the one the firm calls at 3 a.m.: he drives every street in Brackwater and tells you what he sees.
 >
 > 🔒 **Fallback if it was not generated (read this instead, no bullets):** 🔊 **READ ALOUD:** "It is the next day. The rain has not stopped. Consequence has not moved. The card from Zoltar is still there, where it landed: **YOU WILL SOON RECEIVE AN ENVELOPE. IT WILL NOT BE GOOD NEWS. IT WILL BE DAMP.** It is tomorrow."
 

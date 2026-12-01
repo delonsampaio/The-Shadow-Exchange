@@ -17,6 +17,7 @@ Open mysteries and unresolved beats. Update after every session. Mark threads CL
 * **The Situation:** Who—or what—set the crew on this specific path? Connected to the Subway Selection; the "quality" the crew demonstrated may be what the Architect needed.
 * **Knowledge Sources:** The John Doe Twice-Born once memory is restored (Session 6, *The John Doe*); the rival hunter at the Away Job (Session 16).
 * **Next Escalation:** Reveal target is mid-game. Trigger when the crew has formed real emotional investment. 
+* **Table canon (S0):** the table's lease theory is that **the Ministry pays the rent** (never confirm or deny). Johnny got in by answering an **accountant job ad** at the bookstore that nobody has explained (another small, unanswered bookshop mystery).
 
 ## Thread 2: The Mimic / The Understudied
 * **Status:** Active (Hidden)
@@ -44,6 +45,7 @@ Open mysteries and unresolved beats. Update after every session. Mark threads CL
 
 ## Thread 6: The Cursed Heirlooms
 *(One per PC, set during character creation. Tracked directly in `01-Crew/PCs/<pc>.md`.)*
+* **Owen:** a scratched brass compass (🔒 The Echo, stage 1). **Johnny:** a shipping-company folder he can almost read (🔒 The Fading, stage 1). **Thatch:** the bow of a golden fiddle the Ministry seized (🔒 The Persistence, stage 1; the fiddle is in Ministry evidence).
 
 ---
 

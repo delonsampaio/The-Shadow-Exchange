@@ -56,7 +56,7 @@ runtime: "~2.5–3 hours"
 > - [ ] Note each PC's Vice, Friend, Rival, and **[Item: Cursed Heirloom]** as introduced.
 > - [ ] Review `03-NPCs/Active/Elias-Thorne.md` — he appears in Session 1. The Mimic face is confirmed.
 > - [ ] `04-Locations/Curios-and-Chronicles.md` open for the lair tour (it is the canon layout).
-> - [ ] **City name:** (A) leave unnamed — "the city" — industrial-noir style; or (B) name it at the table and write it here: `__________`. Either is correct. Use consistently.
+> - [ ] **City name:** (A) leave unnamed — "the city" — industrial-noir style; or (B) name it at the table and write it here: `__________`. Either is correct. Use consistently. **Decided (GM, 2026-11-30): Brackwater** ("You can't dig in Brackwater. Six feet down, you hit water."); write it into the canon and the wiki after Session 0.
 > - [ ] **Pronouns/GM voice in handouts:** keep neutral ("the GM").
 
 ---
@@ -84,7 +84,8 @@ runtime: "~2.5–3 hours"
 ❓ **ASK PLAYER 1:** *"What's your character's name and playbook, and what do they look like — in one sentence?"* ⏸ **REACTION STOP.**
 ❓ **ASK THE SAME PLAYER:** *"What do you do in the bookshop on a normal day?"* ⏸ **REACTION STOP.**
 ❓ **ASK THE SAME PLAYER:** *"What is one thing your character carries that they wouldn't lend to anyone here?"* ⏸ **REACTION STOP.**
-❓ **ASK THE SAME PLAYER:** *"What's your Vice, and who supplies it?"* ⏸ **REACTION STOP.** *(Stall menu once: a night-market cook · a bookie · a retired lighthouse keeper with a still. Write it down; Downtime uses it.)*
+❓ **ASK THE SAME PLAYER:** *"What's your Vice, and who supplies it?"* ⏸ **REACTION STOP.**
+❓ **ASK THE SAME PLAYER:** *"Last one for the sheet: what's your special ability, and where did you put your four extra action dots?"* ⏸ **REACTION STOP.** *(GM, 2026-11-30: most players arrive without having sent the wiki form. Anyone still undecided takes the playbook's first ability and suggested dots and can change them before the Trial Run. Introduce the most finished player first; the one still building goes last. If a player shows a photo of their sheet, read it from the photo instead. Log ability and dots in the Live Ledger and the PC file afterwards; the dashboard has no field for them.)* *(Stall menu once: a night-market cook · a bookie · a retired lighthouse keeper with a still. Write it down; Downtime uses it.)*
 
 **→ GM MOVE:** If an answer stalls, offer the stall menu (one try); the introductions get the time they need.
 
@@ -112,17 +113,17 @@ runtime: "~2.5–3 hours"
 
 ### 3a — The Shop
 
-**[IMAGE CUE: map-city-s00.png]** ✅ *(caption "Your City"; the city map with the lair labelled. Show it first; the shop exterior replaces it when you read PART 1. Play it in full; it carries the no-subway line.)*
+**[IMAGE CUE: map-city-s00.png]** ✅ *(caption "Brackwater"; the city map with the lair labelled. Show it first; the shop exterior replaces it when you read PART 1. Play it in full; it carries the no-subway line.)*
 
 🗣 **SAY** *(set it up — the city they work in; one short line each, pause between)*:
-> "This is your city. Your shop is the dot in **Old City**: wet brick and old paper, the walled old town in the west.
+> "This is **Brackwater**, your city. Your shop is the dot in **Old City**: wet brick and old paper, the walled old town in the west.
 > **The Meridian**, across the river: glass towers, shopping, cameras on every corner.
 > **The Fairground District**: theaters and late nights. Nobody asks questions at 2 a.m.
 > **The Docks**: salt, rust and warehouses.
 > **The Overhang**: houses and flats stacked up the cliff, where the neighbors report everything.
 > And the river runs through all of it."
 
-🗣 **SAY** *(the Session 2 seed — on its own, plainly, then move on)*: *"You get around by car, bike, taxi, bus or the elevated train. Nobody ever built a subway here: dig down more than a single floor in this city and you hit water."*
+🗣 **SAY** *(the Session 2 seed — on its own, plainly, then move on)*: *"You get around by car, bike, taxi, bus or the elevated train. Nobody ever built a subway here: you can't dig in Brackwater. Six feet down, you hit water."*
 ❓ **ASK THE TABLE:** *"Which district does the firm try to avoid on a job — and what happened there once?"* ⏸ **REACTION STOP.** *(If nobody answers after the stall menu: **the Meridian** — the cameras.)*
 > 🔒 **GM ONLY:** Whatever they invent is canon — log it on the dashboard (Gags → City). *If they stall, offer:* **the Meridian** — a cover story got a Ministry clerk's mother in trouble · **the Overhang** — a witness filmed the van · **the Docks** — someone lost a shoe to the harbor. Do **not** let them place the Subway, the Architect or any reserved NPC here. *(The no-subway / water line is a deliberate seed for Session 2 — say it plainly and move on; do not explain it. If they ask where the elevated train is on the map: it runs along the outer ring road and is not drawn. If they notice the lair is eleven steps down: that is exactly one floor, and the lair's runes keep the water out.)*
 
@@ -502,3 +503,4 @@ The crew starts with the lair fixtures above and **Double Bookkeeping** *(custom
 - Copy the four closing answers into `Campaign-Current-State.md` → *Table Promises*; list the firms' starting standings in `02-Factions/Faction-Tracker.md`; add any Trophy Wall type named in 3e (Gags → Trophy Wall) and the favourite contact to the crew file.
 - Write the confirmed PC names, nicknames and table canon into `GM-Dashboard.html` (INIT_PCS / INIT_GAGS / INIT_FACTIONS for the firms' starting standings), bump `SAVE_VERSION`, and reset `dashboard-feed/feed.js`.
 - Co-GM generates **Session 1's Cold Open** (see Core Instructions).
+- Players' wiki (with the Session 0 recap, `Wiki-Update-Protocol.md`): the city is **Brackwater** and the era is the present day; add both where the wiki says "the city" (What Kind of Game, Our Lair, the Glossary, Our Map). Also add the player-safe half of House Rule C11 to Rules and Mechanics: "Public information (addresses, names, news, listings) is free. The weird stuff online is mostly hoax and cover story: it gives you a lead, and the real answer is out in the city."

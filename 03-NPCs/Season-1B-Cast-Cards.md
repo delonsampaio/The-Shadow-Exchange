@@ -17,9 +17,9 @@ purpose: "One card each for the people the plan names but that have no file yet:
 
 **Artie Bell** — Twice-Born, a Tier-1 Biological kept siphoned to calibrate Apex scanners. **Anchor:** a child's laminated drawing of a bus, taped inside the scanner cage (his daughter drew it). **Look:** a grey cardigan, hands that shake whenever a machine hums. **Wants:** to see the drawing, once. 🗣 **SAY** *(gentle)*: "She gave me the bus. I never learned which stop." **Hook:** leave him (proof, Twice-Born −1) or free him (+1 Favor, evidence room burns, Kress learns C&C's name). **Status:** CAN DIE / CAN LEAVE.
 
-## The Compass & The Glass Mirrors (Mini-Arc C, S9–18)
+## The Sextant & The Glass Mirrors (Mini-Arc C, S9–18)
 
-**Callum Oates** — Twice-Born, a former sailor. **Anchor:** a brass compass that points to one alley. **Look:** a salt-white beard, a pea coat in all weather. **Wants:** the compass back. 🗣 **SAY** *(slow)*: "It never pointed north. It always pointed to home." **Hook:** return it (+1 Favor) or collapse the mirror bleed (his Anchor unravels). **Status:** CAN LEAVE.
+**Callum Oates** — Twice-Born, a former sailor. **Anchor:** a brass sextant that only ever sights one alley. **Look:** a salt-white beard, a pea coat in all weather. **Wants:** the sextant back. 🗣 **SAY** *(slow)*: "It never found the horizon. It always found home." **Hook:** return it (+1 Favor) or collapse the mirror bleed (his Anchor unravels). **Status:** CAN LEAVE.
 
 ## The Squeeze & The Mask (S12–15)
 

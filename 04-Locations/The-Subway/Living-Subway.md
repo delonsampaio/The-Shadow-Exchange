@@ -96,7 +96,7 @@ last_updated: 2026-11-16
 | **Safe harbor / lore / anchor intervention** | Twice-Born (Favors) | See `The-Twice-Born.md` |
 
 ### Job Board — d6 *(non-government jobs; no Ministry/Apex oversight)*
-1. *A brass compass that always points to Calloway Alley.* (Pays: the story of how it got there. → The sailor's Anchor.)
+1. *A brass sextant that only ever sights Calloway Alley.* (Pays: the story of how it got there. → The sailor's Anchor.)
 2. *"Someone has been asking about Line 0 above ground. No uniform. Twice in two weeks."* (Warning; the Mimic trying to predict where it appears.)
 3. *Escort a very nervous Twice-Born to a wedding.* 🎭 (Complication: the wedding is a monster wedding.)
 4. *Retrieve something from the Lost & Found that Wim says "isn't lost."*

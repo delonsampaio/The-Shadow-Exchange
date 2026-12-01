@@ -15,6 +15,10 @@ last_updated: 2026-05-04
 
 ## 0. The World Logic (Axioms)
 
+### The City and the Era (GM, 2026-11-30)
+* **The city is Brackwater.** A port city on a soggy river delta: five districts (Old City, the walled historic core; the Docks; the Overhang; the Meridian; the Fairground) — `04-Locations/Gazetteer.md`. Its high water table is why it has no subway and nothing is dug deeper than one storey: *"You can't dig in Brackwater. Six feet down, you hit water."* The players first hear the name in Session 0; it reaches the wiki with the Session 0 recap.
+* **The era is the present day, no exact year.** Phones, the internet, viral clips and influencers exist (the internet is full of cover stories, so real answers come from the Journal, Harlan's Wall and the Subway). The hidden world runs old-fashioned on purpose: the Ministry on paper and forms by post, the shop's rotary phone, AM radio, the bookmobile. The contrast is part of the joke and part of the dread.
+
 ### What the Public Believes
 * The supernatural is fiction or hoax.
 * Strange incidents are explained as gas leaks or structural failures.
