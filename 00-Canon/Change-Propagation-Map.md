@@ -29,6 +29,7 @@ purpose: "Every kind of change → what to do DURING the session → every file 
 | **A real night ends** | `05-Sessions/Night-Log.md` (one row; no clock) |
 | **NPC dies / leaves / is replaced** | `03-NPCs/NPC-Index.md` · `03-NPCs/Season-1B-Cast-Cards.md` · `03-NPCs/Wall-of-the-Missing-Roster.md` · `02-Factions/Ministry-Org-Chart.md` |
 | **Faction clock ticked** (non-Apex) | `07-Clocks/Faction-Clocks.md` · `07-Clocks/Clock-History.md` |
+| **Faction met or learned about** (a rival firm, a new power, a standing told at the table) | `02-Factions/Faction-Tracker.md` · players' site `The-Factions` (crew-known only) · Known-Contacts for people met there |
 | **Thorne tell planted / caught** | `09-Threads/Foreshadowing.md` · `09-Threads/Secrets-and-Reveals-Schedule.md` · `Campaign-Arc.md` §5 (state) · `03-NPCs/Active/Elias-Thorne.md` · dashboard `tell` |
 | **Mechanic taught / understood** | `05-Sessions/Campaign-Current-State.md` (taught list) · check `Mechanics-Teaching-Ladder.md` order |
 | **Table-invented canon** (nickname, coin code, cover story, lease theory…) | `09-Threads/Plot-Threads.md` (table canon) · `Campaign-Current-State.md` · `_Dictionary.md` if it is a term · dashboard `gag` |
