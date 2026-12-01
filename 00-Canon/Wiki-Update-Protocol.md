@@ -21,11 +21,11 @@ The player-facing guide is now a **website**: **https://delonsampaio.github.io/T
 
 ## Steps (do these *after* the GM confirms the session's results; skip all if mock)
 
-**0. Gate.** Run only if the GM said the session was real (not "mock"). Take PC names and table canon from the GM's confirmed end-of-session snapshot, never from dashboard state left over from a mock. If unsure, ask.
+**0. Gate.** Run only if the GM said the session was real (not "mock") and **finished** (after a Pause, wait until the session is finished at the next sitting; one recap per session). Take PC names and table canon from the GM's confirmed end-of-session snapshot, never from dashboard state left over from a mock. If unsure, ask.
 
 **Every update ends with the propagation map and the check:** `00-Canon/Change-Propagation-Map.md`, then `python3 -I docs/tools/consistency_check.py` (it also sweeps the players' site for secret words).
 
-**After Session 0:** (a) add `docs/The-Crew.md` with everything about the crew in one place: per PC name, playbook, look and nickname (no Heirloom pattern, no closing answers), then the firm reputation, crew abilities (Double Bookkeeping in one plain line with no Audit wording, plus the pick), both upgrades and the hunting ground; add it to the nav under The World, after Our Lair; (b) `Our-Lair.md` gets only building canon: the coin code and any Wall-of-Rules rule a PC claimed; (c) **a Session 0 recap** (GM, 2026-11-30: every session gets a recap page, Session 0 included): `Session-00-Recap.md`, steps 1–3 below, with no banner; (d) Home stays the onboarding version; (e) start the Soundtrack page (§3c; each session's heading uses that session's recap title, so S0 is "Session 0 — The Bookshop Existed Before You Did") and the Our Map page (§3d, `map-city-s00`). No recap banner and no Anchor card for Session 0 (the recap page itself is published). Never publish the players' closing-question answers.
+**After Session 0:** (a) add `docs/The-Crew.md` with everything about the crew in one place: per PC name, playbook, look and nickname (no Heirloom pattern, no closing answers), then the firm reputation, crew abilities (Double Bookkeeping in one plain line with no Audit wording, plus the pick), both upgrades and the hunting ground; add it to the nav under The World; each PC is one section (`## Name { #first-name }`) with their own Friend and Rival under it, jump links at the top, then the firm; (b) `Our-Lair.md` gets only building canon: the coin code and any Wall-of-Rules rule a PC claimed; (c) **a Session 0 recap** (GM, 2026-11-30: every session gets a recap page, Session 0 included): `Session-00-Recap.md`, steps 1–3 below, with no banner; (d) Home switches to the campaign-first version (§4; done 2026-11-30 after Session 0); (e) start the Soundtrack page (§3c; each session's heading uses that session's recap title, so S0 is "Session 0 — The Bookshop Existed Before You Did") and the Our Map page (§3d, `map-city-s00`). No recap banner and no Anchor card for Session 0 (the recap page itself is published). Never publish the players' closing-question answers.
 
 **Recap naming:** file `Session-NN-Recap.md` (two digits). Nav label `"Session N — Title"` (always in double quotes: titles can contain colons), added newest-first inside the *Session Recaps* section (format in step 3.2); index line at the top; strip the template's front matter except `title`; keep staging `status: Draft` until the GM confirms.
 
@@ -59,11 +59,11 @@ In `The-Shadow-Exchange-Players/` (it has its own `MAINTAINING.md` and `CLAUDE.m
              - "Session 1 — Title": Session-01-Recap.md
          - The Anchor Ledger: The-Anchor-Ledger.md
    ```
-3. **Update** `docs/Session-Recaps.md` (the index): add one line — `- [Session NN Recap](Session-NN-Recap.md) — **Title** — one-sentence hook.`
-4. **Update** `docs/The-Anchor-Ledger.md`: add one row per Anchor transaction — *Date · Location · Anchor Description · Status* (exactly one of Seized / Destroyed / Returned / Refused; "kept" means Seized). On the first entry, replace the *"(No entries yet…)"* line under **## The Ledger** with the table; rows go **newest first**; *Date* = the session played (`S1`); *Description* = what the crew saw, naming whose Anchor it was when the crew learned it. "Active Crew Concerns" (above the ledger) = at most 3 bullets copied from the recap's Open Questions. **Do not** include GM-private consequences; use the *player-known* description.
+3. **Update** `docs/Session-Recaps.md` (the index): add one line — `- [Session N Recap](Session-NN-Recap.md) — **Title** — one-sentence hook.`
+4. **Update** `docs/The-Anchor-Ledger.md`: add one row per Anchor transaction — *Date · Location · Anchor Description · Status* (exactly one of Seized / Destroyed / Returned / Refused; "kept" means Seized). On the first entry, replace the *"(No entries yet…)"* line under **## The Ledger** with the table; rows go **newest first**; *Date* = the session played (`S1`); *Description* = what the crew saw, naming whose Anchor it was when the crew learned it. **Do not** include GM-private consequences; use the *player-known* description.
 5. **Update** `docs/Known-Contacts.md`: add NPCs the crew has *actually met*: **named (or given a clear crew nickname, animals included) and spoken with on screen**. Never an unnamed glimpse or background figure. `### Name`, one paragraph in-world from the crew's perspective, then `*Where to find them.*`; no secrets. Edit existing backstory entries (Harlan, Greta) on first appearance instead of duplicating them; for pre-cast NPCs (e.g. Thorne) surface behaviour only.
 6. **Update** `docs/Our-Lair.md` **only** if the lair changed (new upgrade, room, van, a new rule on the Wall).
-7. **Update** `docs/index.md` / `mkdocs.yml` only if a new top-level page is added.
+7. **Refresh Home** (`docs/index.md`, §4): point **both** the hero's Latest recap button and the Latest recap card at `Session-NN-Recap.md`, and rewrite *Where we left off* and *What we're wondering*. Update `docs/Our-Map.md`'s "Last updated after Session N" line when the map changes. `mkdocs.yml` changes only for a new recap or a new page.
 8. **Check the build (mandatory):** `mkdocs build --strict` — it fails on broken links, and the site's CI builds with `--strict`, so a broken link means it silently does not publish. **Spoiler sweep:** run `grep -n -i -E "architect|kress|casting|understud|mimic|omen|decay|stalls|subway|tell" <changed files>`; every hit needs a reason the crew saw it, or it goes; no NPC from an unplayed session may be named.
 
 ### 3b. Wiki images — dedicated portraits only *(rule adopted 2026-11-17)*
@@ -104,18 +104,16 @@ In `The-Shadow-Exchange-Players/` (it has its own `MAINTAINING.md` and `CLAUDE.m
 - For each new Anchor Ledger row, one picture of the object **as the crew last saw it** (mended, broken, kept), alone on a plain dark surface, no scene, no hands, no text. Flash, `--aspect 1:1 --size 1K`, the painted-style block.
 - Save as `wiki-anchor-<name>.png`; resize to 400 px JPG as the players' `docs/assets/anchors/<name>.jpg`. In `The-Anchor-Ledger.md`, under the table, keep an `## Anchor cards` section: `<div class="anchor-cards">` holding one `<figure><img src="../assets/anchors/<name>.jpg" alt="" loading="lazy"><figcaption>Session N · Description</figcaption></figure>` per Anchor, newest first.
 
-### 4. Evolve the Home page *(after Session 1 is played, then every session)*
-Home (`docs/index.md`) is the site's front door. **Before Session 1 it is an onboarding page** (the three "Start here" cards; after Session 0 its hero buttons point to The Crew and the Session 0 recap, and "Where to go next" lists Our Map and Soundtrack). **After Session 1's recap is published it becomes campaign-first** (Session 0's recap does not trigger the switch):
-- **Keep** the hero and the pitch quote.
-- **Replace** the three "Start here" cards with three **current-state cards** (template in the players repo's `MAINTAINING.md`):
-  1. **Latest recap** — link to the newest `Session-NN-Recap.md` + a one-sentence hook.
+### 4. Refresh the Home page *(every session)*
+Home (`docs/index.md`) is the site's front door. **Since Session 0 (GM, 2026-11-30) it is campaign-first**; the onboarding pages are retired (*Before Session 0* and the *Session 0 Agenda* are deleted; the Start Here tab is gone; Quick Start and *Build a New Character* live under The Rules; *Official Resources* is folded in (sheet links on Build a New Character and The Crew, official-rules links at the end of Rules and Mechanics); no "Next step →" boxes anywhere).
+- **Keep** the hero (buttons: `[Latest recap](Session-NN-Recap.md){ .md-button .md-button--primary }`, `[The Crew](The-Crew.md){ .md-button }`, `[Quick Start](Quick-Start.md){ .md-button }`), then the three cards, then the pitch quote (with the What Kind of Game link) and "Where to go next".
+- **Refresh the three "The story so far" cards** (template in the players repo's `MAINTAINING.md`):
+  1. **Latest recap** — link to the newest `Session-NN-Recap.md` + a one-sentence hook; also point the hero's Latest recap button at it.
   2. **Where we left off** — 2–3 sentences from the **crew's perspective** (what they carry into the next session).
-  3. **What we're wondering** — 2–4 open questions the *players* have, **no answers**.
-- **Add** a one-line pointer under the cards: *"New here? [Start here](Quick-Start.md)."* The **Start Here** tab and the onboarding pages stay for reference.
-- **Swap the hero buttons** (once, at Session 1's recap): `[Latest recap](Session-NN-Recap.md){ .md-button .md-button--primary }` and `[Our Map](Our-Map.md){ .md-button }`; refresh the recap link every session. Move the "This is not D&D" table and the "What you need is your character and your Vice" line off Home (into `Quick-Start.md`).
-- **Reorder the tabs** (once): Home · The Campaign · The World · The Rules · Start Here (last), and move *What Kind of Game* into Start Here. Remove the onboarding **Next step →** boxes from The World and The Rules pages (keep them only on the four Start Here pages).
+  3. **What we're wondering** — 2–4 open questions the *players* have, **no answers** (take them from the recap's Open Questions).
+- Tabs stay Home · The Campaign · The World · The Rules.
 - **Optional "Crew status" table** (Coin, Heat, Rep and any clock the players have actually *seen*; only clocks the GM has shown on the TV by name).
-- **Every session:** refresh the three cards. They get the **same spoiler check** as the recap.
+- The cards get the **same spoiler check** as the recap.
 
 ### 5. Build check (mandatory)
 Run `mkdocs build --strict` and fix every error before reporting.

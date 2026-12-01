@@ -10,7 +10,7 @@ Print one per player. Keep it next to your character sheet.
 
 ---
 
-**Free official playbook sheets and rules:** see the player site's *Official Resources* page (links to every playbook PDF and the official rules on bladesinthedark.com).
+**Free official playbook sheets and rules:** the player site's *Build a New Character* page (every playbook PDF and the other official sheets; each PC's own sheet is linked on *The Crew*) and the end of *Rules and Mechanics* (the official rules on bladesinthedark.com).
 
 ---
 

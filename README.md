@@ -65,6 +65,6 @@ These are the Shadow Exchange specifics — see `00-Canon/Tone-and-Style.md` for
 
 ---
 
-*This work is based on [Blades in the Dark](http://www.bladesinthedark.com/), product of One Seven Design, developed and authored by John Harper, and licensed for our use under the [Creative Commons Attribution 3.0 Unported license](http://creativecommons.org/licenses/by/3.0/). Free official playbook sheets and rules are linked from the player site's *Official Resources* page.*
+*This work is based on [Blades in the Dark](http://www.bladesinthedark.com/), product of One Seven Design, developed and authored by John Harper, and licensed for our use under the [Creative Commons Attribution 3.0 Unported license](http://creativecommons.org/licenses/by/3.0/). Free official playbook sheets are linked from the player site's *Build a New Character* page, and the official rules at the end of its *Rules and Mechanics* page.*
 
 **Player website:** https://delonsampaio.github.io/The-Shadow-Exchange-Players/ (source: the `The-Shadow-Exchange-Players` repo).
