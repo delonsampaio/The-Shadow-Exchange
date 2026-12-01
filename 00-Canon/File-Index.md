@@ -36,7 +36,7 @@ last_updated: 2026-11-28
 | Planted clues and threads | `09-Threads/Foreshadowing.md`, `Plot-Threads.md`, `Secrets-and-Reveals-Schedule.md` (every secret: who knows, clue routes, reveal window; GM-only) |
 | Anchors and loot | `08-Loot-and-Anchors/Anchor-Ledger.md`, `Inventory.md`, `Anchor-and-Heirloom-Catalog.md` (planned Anchor choices; Heirloom patterns) |
 | Heirloom patterns | `00-Canon/Heirloom-Degradation-Patterns.md` |
-| End of a session (XP + retrospective) | `00-Canon/End-of-Session-Ritual.md` |
+| End of a session (Zoltar, XP) | `00-Canon/End-of-Session-Ritual.md` |
 | Heat, Wanted and Entanglements | `07-Clocks/Heat-and-Entanglements.md` |
 | Between-session factions and the Apex clock | `02-Factions/Faction-Turn-Procedure.md` |
 | A no-prep night; street scenes, rumours, gags, derailment fixes | `05-Sessions/Evergreen-Episodes.md`, `10-Generators/Improv-Kit.md` (§5 = the table zigs) |

@@ -113,5 +113,5 @@ date: 2026-11-20
 5. **Twist (d6, halfway):** 1 the client lied · 2 the target is protecting someone · 3 the Anchor belongs to someone the crew knows · 4 a form that reads wrong (a harmless clerical mix-up) · 5 it pays well because it's bait · 6 the cat is involved.
 6. **Choice with a cost:** two options, each saying what the crew gets and who it hurts. Surface the human cost before the payout. 🔴, no jokes.
 7. **Out:** payoff (the Board's 4 Coin standard; 2 for Subway odd jobs); Heat per `07-Clocks/Heat-and-Entanglements.md` §1 (all its modifiers, including the Overhang and kills); a Turnstile exit or the van; Zoltar's card.
-*After the score:* Payoff (Rep 2 ± the target's Tier), Heat per `Heat-and-Entanglements.md` §1 (kill +2, well-connected +1), the Entanglement, and the finished-session close (XP, retrospective).
+*After the score:* Payoff (Rep 2 ± the target's Tier), Heat per `Heat-and-Entanglements.md` §1 (kill +2, well-connected +1), the Entanglement, and the finished-session close (XP).
 **Time:** ~20 min per step from step 3; on a short evening, stop after step 3 or 4 and run the Pause.

@@ -88,7 +88,7 @@ List every ❌ in `11-Visuals/ASSET-TODO.md`; prompts live in `Pre-Campaign-Imag
 - [ ] Anything that depends on an earlier session's choice is a branch or fill-in, and item names match the earlier prep.
 - [ ] Every rule line was checked against the SRD / Teaching Ladder.
 - [ ] Every score has a Payoff step (Coin and Rep numbers), ONE Heat rule (no other Heat statement in the file), an Entanglement with picks per cell, and a 🔒 fight-to-kill block.
-- [ ] The close runs in order: Zoltar → PC XP then crew XP (card 22 if a track fills) → retrospective → Faction Turn → Night Log; and a Pause is described for a sitting that ends mid-session.
+- [ ] The close runs in order: Zoltar → PC XP then crew XP (card 22 if a track fills) → Faction Turn → Night Log; and a Pause is described for a sitting that ends mid-session.
 - [ ] **Clocks:** every clock that will appear on the TV for the first time this session has a `🗣 SAY` at *that beat* explaining it in one line (what it is, what fills it, what changes when it fills; Ladder card 17), and the Run Sheet lists which clocks appear and when. Secret clocks (the Omen, Decay while hidden, the Mimic) never go on the TV and are never explained to the players.
 
 ## 11. Writing the next prep (from the Night Log and the last session's outcome)

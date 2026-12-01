@@ -65,7 +65,7 @@ Season changes of flavour: S1→S2 the crew moves from small-time hunters to und
 | 28 | **SEASON FINALE** | Mid-Arc 6 | *Line 0: Non-Stop* — the rig; the pass-by train; choice |
 | 29–30 | Buffer | — | Overflow episodes, or the Season 1 epilogue and a cold open for Season 2 |
 
-*Reorder rule:* anything marked "episode (choice)" or "spotlight" can move; the hard anchors are S15 and S28 (hold them by arc order, ±2 sessions; S15 may come earlier only through the crew's own success). Mid-Arcs 1→2→3→4 and 3→6 (the shard) are chained; only Mid-Arc 5 floats. **Spotlights** are keyed to each PC's Session 0 Friend, Rival, Heirloom and Table Promise (`Campaign-Current-State.md`): round 1 at S5, S9, S13; round 2 at S17, S22, S24. After every mid-arc climax ask the table **"What do you want more of?"**
+*Reorder rule:* anything marked "episode (choice)" or "spotlight" can move; the hard anchors are S15 and S28 (hold them by arc order, ±2 sessions; S15 may come earlier only through the crew's own success). Mid-Arcs 1→2→3→4 and 3→6 (the shard) are chained; only Mid-Arc 5 floats. **Spotlights** are keyed to each PC's Session 0 Friend, Rival, Heirloom and Table Promise (`Campaign-Current-State.md`): round 1 at S5, S9, S13; round 2 at S17, S22, S24. Claude does not poll the table; if the GM says what the players want more of, use it when choosing the next slot.
 
 *(The full score list with status is `06-Scores/Score-Catalog.md`.)*
 
@@ -131,7 +131,7 @@ People come from the bench and the cast cards; only the creatures are new. Write
 - **One big reveal per session.** Where the pacing map stacks a twist, a reveal and a death in four sessions (Mid-Arc 3), spread them so each lands.
 - **Spotlight (done 2026-11-30).** Two rounds: S5, S9, S13 and S17, S22, S24, each keyed to that PC's Session 0 answers (`Campaign-Current-State.md` → Table Promises, Friend, Rival, Heirloom).
 - **Blades math is not verified.** Tier, Rep, upgrade and Heat costs named in Gemini's cards were not checked against `Blades-in-the-Dark-SRD.md`; verify each before it goes into a prep file.
-- **Reorderability.** Every arc should survive losing a session to sickness or travel; keep the "what do you want more of?" rule.
+- **Reorderability.** Every arc should survive losing a session to sickness or travel; use what the GM says the table wants more of when choosing the next slot (Claude does not ask).
 - **Crew progression (SRD):** a crew starts at strong hold with 2 Coin (this campaign deliberately starts Weak hold, 0 Coin — a house rule). Each score earns 2 Rep (+1 per Tier of the target above the crew). 12 Rep makes a weak hold strong; the next 12 Rep plus **new Tier × 8 Coin** raises the Tier. Targets: **Tier I around S12–14, Tier II around S26–28**. Upgrades come only from crew advancement; a cohort costs two upgrades.
 - **Heirloom pacing:** stage 2 by ~S15, stage 3 by ~S41, stage 4 at ~S67; mid-arc beats are symptoms within a stage.
 - **Aldric on screen:** guarantee three contacts before S25 (Scanner Station AM fragments from S4; Merton's collar fixed at the Workshop with Aldric in S5–S8 downtime if Merton was spared, or a Scanner Station repair with Aldric by S11 if not; the Radio Signal episode or a Workshop visit that ties him to the AM voice by S18) so his silence hurts.

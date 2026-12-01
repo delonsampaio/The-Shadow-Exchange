@@ -154,7 +154,7 @@ Read the Ledger aloud at the end: every name, every choice. *"These are the peop
    - *Quiet Compact* → **the first embassy** between the Subway and the surface; the Understudied's rehabilitation.
    - *Subway Walks* → **the Road** (a long Away Job: following the Subway to wherever it relocates).
 
-**Pace rule:** after every spine session, ask the table *"What do you want more of?"* — then pick the next side-score from that answer. The anchors hold by arc order, ±2 sessions.
+**Pace rule:** pick the next side-score from the plan and from anything the GM says the table wants more of (Claude does not poll the players; no end-of-night questions). The anchors hold by arc order, ±2 sessions.
 
 ---
 

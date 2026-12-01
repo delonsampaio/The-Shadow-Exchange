@@ -1,15 +1,15 @@
 ---
 entity_type: Procedure
 status: ADOPTED 2026-11-20 (from the gap list; checked against the SRD XP rules)
-purpose: "The last ten minutes of every session: XP, a three-minute retrospective, and the log. Taught at the close of Session 1 and run every session after."
+purpose: "The last minutes of every session: Zoltar's card, XP, and the log. No retrospective or 'more of' questions (GM, 2026-12-01: the players say so when they want something). Taught at the close of Session 1 and run every session after."
 ---
 
-# End-of-Session Ritual (≈10 minutes)
+# End-of-Session Ritual (≈5 minutes)
 
-**The Zoltar card fires at the close (Boot §2a) before XP.** **Order:** the session's last beat → Zoltar → XP → retrospective → Co-GM logs. XP and the retrospective run **at the end of every finished session from Session 1** (Session 0 has no score). In a mock, rehearse XP and the retrospective like a real session (XP is a Session 1 lesson), but skip the logs (§1b, §3, §4).
+**The Zoltar card fires at the close (Boot §2a) before XP.** **Order:** the session's last beat → Zoltar → XP → Co-GM logs. XP runs **at the end of every finished session from Session 1** (Session 0 has no score). **There is no retrospective** (GM, 2026-12-01): the table says what it wants or what is wrong when it happens. In a mock, rehearse XP like a real session (XP is a Session 1 lesson), but skip the logs (§1b, §3, §4).
 
 ## 0b. The Pause (a sitting ends mid-session)
-When the evening ends at a safe stop and the session is **not** finished: show the "To be continued" card (see `scene.js` below), 🗣 **SAY** one line of recap for next time (where the story stands, no spoilers), append the Night Log row (`05-Sessions/Night-Log.md`), and make sure the Live Ledger is current. **Do not** reset `feed.js`, edit `INIT_*`, bump `SAVE_VERSION` or clear `Live-Ledger.md`. Set `scene.js` to `card:{style:'note', title:'To be continued'}`, `clocks:[]`, `crew:null`. Ask for the dashboard's end-of-session snapshot and paste it into the Live Ledger together with the GM-private resume state (Load and engagement Position, live clock values, held results, who has which item). Write the recap line player-safe; it is the source of the next sitting's "Previously" card. **No Zoltar card, no XP tally, no retrospective and no Faction Turn** until the session is finished. The next sitting opens with a "Previously" recap card and continues at the saved beat.
+When the evening ends at a safe stop and the session is **not** finished: show the "To be continued" card (see `scene.js` below), 🗣 **SAY** one line of recap for next time (where the story stands, no spoilers), append the Night Log row (`05-Sessions/Night-Log.md`), and make sure the Live Ledger is current. **Do not** reset `feed.js`, edit `INIT_*`, bump `SAVE_VERSION` or clear `Live-Ledger.md`. Set `scene.js` to `card:{style:'note', title:'To be continued'}`, `clocks:[]`, `crew:null`. Ask for the dashboard's end-of-session snapshot and paste it into the Live Ledger together with the GM-private resume state (Load and engagement Position, live clock values, held results, who has which item). Write the recap line player-safe; it is the source of the next sitting's "Previously" card. **No Zoltar card, no XP tally and no Faction Turn** until the session is finished. The next sitting opens with a "Previously" recap card and continues at the saved beat.
 
 ## 1. XP (SRD)
 Per PC, for each **XP trigger** on their sheet: **1 XP if it happened, 2 if it happened a lot**; mark it on **any track** (an attribute or the playbook track). Desperate-roll XP was already marked on the attribute in the moment. Then the **crew XP triggers** (`GM-Rules-Reference.md` Part 3): 1 each, 2 if multiple or major.
@@ -20,14 +20,10 @@ Per PC, for each **XP trigger** on their sheet: **1 XP if it happened, 2 if it h
 - Co-GM keeps the tally; the GM confirms. Log it on the advancement note in the crew file (what was taken, when, and the one-sentence "how we got it").
 
 ## 1b. Night log (every sitting)
-On a finished session, after the retrospective (on a Pause, as part of §0b), append the night's row to `05-Sessions/Night-Log.md` (beat reached, finished or not, natural stop or out of time, and the GM's one word: dragged, right, or rushed). No clock.
+On a finished session, after XP (on a Pause, as part of §0b), append the night's row to `05-Sessions/Night-Log.md` (beat reached, finished or not, natural stop or out of time, and the GM's one word: dragged, right, or rushed). No clock.
 
-## 2. Three-minute retrospective
-`❓ ASK EACH PLAYER`, one player and one question at a time (the Co-GM asks one question per message):
-1. "One highlight from this session?"
-2. "One thing you want **more** of?"
-3. "One thing you want **less** of?"
-After a **mid-arc climax**, also ask: "What do you want more of in the next arc?" The answers choose the next episode slot in `06-Scores/Score-Catalog.md`. Claude corrects nothing and does not argue.
+## 2. No questions to the table (GM, 2026-12-01)
+Claude asks the players nothing at the close beyond XP. If the GM says what the table wants more or less of (the players tell the GM unprompted), use it when picking the next episode slot in `06-Scores/Score-Catalog.md`; otherwise follow the plan. Claude corrects nothing and does not argue.
 
 ## 3. Co-GM logs (before the GM closes the laptop)
 - XP tally, Heat, Wanted, Coin, Rep (`crew` op), stress/trauma, clocks moved, NPCs met (update `03-NPCs/NPC-Index.md`).

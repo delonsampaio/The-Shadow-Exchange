@@ -9,7 +9,7 @@ purpose: "The GM-side routine for the week between sessions, so a weekly 2–3 h
 ## Day after a **finished** session (15 min)
 *(After a Pause, nothing here runs except checking that the Night Log row and the Live Ledger are saved; the next sitting starts with "continue session N".)*
 - [ ] Say **"end session"** to the Co-GM if it was not run; check the end-of-session checklist in `Session-Boot.md` §6 ran (the ritual, the dashboard feed, the recap).
-- [ ] Ask the Co-GM for the **Faction Turn** (`02-Factions/Faction-Turn-Procedure.md`) and the **next lead** from the Score Catalog, using the table's "more of / less of".
+- [ ] Ask the Co-GM for the **Faction Turn** (`02-Factions/Faction-Turn-Procedure.md`) and the **next lead** from the Score Catalog (and anything the GM says the table wants more of).
 - [ ] Publish the recap and update the players' site (`Wiki-Update-Protocol.md`); strict build passes; **say "push" only when you want it live.**
 
 - [ ] **Nothing stale:** the Co-GM ran `Change-Propagation-Map.md` and `python3 -I docs/tools/consistency_check.py` printed CLEAN (ask it to run the check again if unsure).
