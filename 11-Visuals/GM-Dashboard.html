@@ -22,7 +22,7 @@
 
     // Bump SAVE_VERSION whenever the INIT_* constants below are updated at end of session.
     // The dashboard auto-saves to this browser; a refresh will NOT lose state mid-session.
-    const SAVE_VERSION = 'S2-v1';
+    const SAVE_VERSION = 'S2-v2';
     try { Object.keys(localStorage).filter(k => k.startsWith('se_') && !k.startsWith('se_' + SAVE_VERSION + '_')).forEach(k => localStorage.removeItem(k)); } catch (e) {}   // drop old versions' saves
     function usePersist(key, init) {
       const k = 'se_' + SAVE_VERSION + '_' + key;
@@ -81,7 +81,7 @@
       { id: 3, name: 'Twice-Born',   standing: 3 },
       { id: 4, name: 'Subway',       standing: 3 },
       { id: 5, name: 'Hunter Underground', standing: 4 },
-      { id: 6, name: 'Harrow & Sons',      standing: 1 },
+      { id: 6, name: 'Harrow & Sons',      standing: 2 },
       { id: 7, name: 'Castellan Retrieval', standing: 2 },
       { id: 8, name: 'Meridian Group',     standing: 2 },
     ];

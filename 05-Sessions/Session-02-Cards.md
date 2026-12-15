@@ -13,7 +13,7 @@ purpose: "Card-mode run of Session-02-Prep.md. Rules in Session-Boot §3a. Run s
 **Safe stops:** after the choice's passage (before leaving the building) · after the Favor lesson · after the exit. **Never at the railing.**
 **If they attack anyone:** `Lethal-Path-Quick-Table.md`.
 
-**Carried in from Session 1** (checked 2026-12-14): Gerald kept (the players know why he has hands) · Merton's collar chosen for the Ministry (no Favor; Twice-Born still 0: nobody knows yet; −1 if it comes out) · no Gland · Heat 0, Rep 2, Coin 3 (Owen 1, Johnny 1, vault 1) · Owen Level 1 clawed leg, Stress 2 · Thatch Level 2 wrenched bow arm (healing clock 3/4), now a **Physicker** · crew XP 3/8 · Harrow & Sons −2 · tells 1 and 2 planted.
+**Carried in from Session 1** (checked 2026-12-14): Gerald kept (the players know why he has hands) · Merton's collar chosen for the Ministry (no Favor; Twice-Born still 0: nobody knows yet; −1 if it comes out) · no Gland · Heat 0, Rep 2, Coin 3 (Owen 1, Johnny 1, vault 1) · Owen Level 1 clawed leg, Stress 2 · Thatch Level 2 wrenched bow arm (healing clock 3/4), now a **Physicker** · crew XP 3/8 · Harrow & Sons −1 · tells 1 and 2 planted.
 
 ---
 
@@ -24,7 +24,7 @@ purpose: "Card-mode run of Session-02-Prep.md. Rules in Session-Boot §3a. Run s
 **Remember:** (read each)
 - "Gerald is yours, hands and all. His hands came from the collar leaking Resonance."
 - "Merton thought his collar was going to be mended. You knew it wasn't, and without it he won't last the night."
-- "The firm has 2 Rep and 3 Coin. Harrow & Sons asked after your licence, and you showed it. They didn't like that."
+- "The firm has 2 Rep and 3 Coin. Harrow & Sons asked after your licence, and you showed it. That was the end of it."
 - "Elias Thorne is the Ministry's liaison on your file. A courier looked in through the stage-door window as you left, and nobody followed her."
 
 🔒 **BEFORE THE ENVELOPE**
@@ -388,7 +388,7 @@ The trouble itself can't be resisted; harm or Heat inside it can. Never name the
 **Ways out**
 - **Gerald trouble:** lose 1 Rep · discipline him · take the consequences from whoever he wronged
 - **Friend picked up** (a player names who: Yennifer or Tessa for Owen, Rob or the Hotdog King for Johnny, Jolly Fen or Shoot and Ladders for Thatch; never a protected character): pay 1 Coin, or a fortune roll (2 dice): 1–3 +2 Heat · 4–5 they take Level 2 harm · 6 they say nothing
-- **Rivals** (Harrow & Sons, Meridian Group or Castellan): give up 1 Rep or 1 Coin per Tier (Harrow, Castellan 1 · Meridian Group 2), or stand up to them: −1 status (showing paperwork counts; Harrow & Sons is already at the −2 floor, so it costs nothing more)
+- **Rivals** (Harrow & Sons, Meridian Group or Castellan): give up 1 Rep or 1 Coin per Tier (Harrow, Castellan 1 · Meridian Group 2), or stand up to them: −1 status (a calm answer that settles it, such as showing paperwork that is in order, ends it free; standing up means a hostile or public confrontation; say who changes and why in one line)
 - **Questioning:** pay 2 Coin, or fortune roll (2 dice): 1–3 +2 Heat · 4–5 +1 Heat · 6 nothing
 - **Interrogation:** pay 3 Coin, or Level 2 harm and +3 Heat (each can be resisted)
 - **Reprisals:** a friend or supplier is squeezed: pay 1 Rep and 1 Coin per Tier of the enemy (Apex 4 · Ministry 5), let it happen, or fight back

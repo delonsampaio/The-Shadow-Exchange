@@ -377,7 +377,7 @@ The trouble itself can't be resisted; harm or Heat inside it can. Never Demonic 
 **Ways out**
 - **Gerald trouble:** lose 1 Rep · discipline him · take it from whoever he wronged
 - **Friend picked up** (a player names who; never a protected character): pay 1 Coin, or fortune roll (2 dice): 1–3 +2 Heat · 4–5 they take Level 2 harm · 6 they say nothing
-- **Rivals** (Harrow, Castellan Tier 1 · Meridian Group 2): pay 1 Rep or 1 Coin per Tier, or stand up to them: −1 status (showing paperwork counts; Harrow & Sons is already at the −2 floor, so it costs nothing more)
+- **Rivals** (Harrow, Castellan Tier 1 · Meridian Group 2): pay 1 Rep or 1 Coin per Tier, or stand up to them: −1 status (a calm answer that settles it, such as showing paperwork that is in order, ends it free; standing up means a hostile or public confrontation; say who changes and why in one line)
 - **Questioning:** pay 2 Coin, or fortune roll (2 dice): 1–3 +2 Heat · 4–5 +1 Heat · 6 nothing
 - **Interrogation:** pay 3 Coin, or Level 2 harm and +3 Heat (each can be resisted)
 - **Reprisals** (Apex Tier 4 · Ministry 5): pay 1 Rep and 1 Coin per Tier, let it happen, or fight back

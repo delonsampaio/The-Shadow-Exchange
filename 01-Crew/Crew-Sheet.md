@@ -77,4 +77,4 @@ A kept item is not just a trophy. Between scores the crew may use it in one of t
 
 ## Notes
 *(Add session notes, crew decisions, and ongoing situational details here after play begins.)*
-- **S1 (played 2026-12-07 and 2026-12-14), after Downtime:** Heat 0 · Rep 2 · Coin 3 (Owen 1, Johnny 1, the vault 1; each PC may carry up to 4) · crew XP 3/8 · Wanted 0. Harrow & Sons −2 (the crew stood up to them over the licence). The crew kept Gerald, handed Merton's collar and file to the Ministry (4 Coin, Rep +2), and took a polaroid of Merton: Barghest is on the Trophy Wall.
+- **S1 (played 2026-12-07 and 2026-12-14), after Downtime:** Heat 0 · Rep 2 · Coin 3 (Owen 1, Johnny 1, the vault 1; each PC may carry up to 4) · crew XP 3/8 · Wanted 0. Harrow & Sons stays −1 (the crew showed their licence and that ended it). The crew kept Gerald, handed Merton's collar and file to the Ministry (4 Coin, Rep +2), and took a polaroid of Merton: Barghest is on the Trophy Wall.

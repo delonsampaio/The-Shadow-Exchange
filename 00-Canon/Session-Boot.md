@@ -224,7 +224,7 @@ The scripts in the prep, generator and cue files are source material: turn them 
 | "make it" / "make an image of …" | Make one live image per §2c (quick model, background), check it, then offer it for the TV |
 | "show card [type]: …" | Set `card` in `scene.js` |
 | "tick [clock]" | Update the Mechanical Change Log; if public, update `scene.js` clocks |
-| "roll the entanglement" / "heat" | Compute Heat per `07-Clocks/Heat-and-Entanglements.md` §1; **ask the GM to roll** (dice = Wanted level; 0 → two dice, keep the lowest) and read the column for current Heat; give the city skin and the SRD ways out. The Co-GM never rolls |
+| "roll the entanglement" / "heat" | Compute Heat per `07-Clocks/Heat-and-Entanglements.md` §1; **ask the GM to roll** (dice = Wanted level; 0 → two dice, keep the lowest) and read the column for current Heat; give the city skin and the SRD ways out, and say in one plain line who changes standing or Rep and why (House Rules C12). The Co-GM never rolls |
 | "who's [NPC]?" | Check `03-NPCs/NPC-Index.md` status first (never resurrect the dead); give a `🔒` talk card (who, voice, wants, what they know, the "If they →" list); exact lines only where the wording matters (§3a) |
 | "stop the music" | Run the stop command: `fade-switch.sh stop` (a short fade, then silence) |
 | "music back" | Re-fire `currentLoop` (the scene's looping track) if the music was stopped |

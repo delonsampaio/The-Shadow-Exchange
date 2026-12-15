@@ -18,7 +18,7 @@ Under the stage was **Merton**, an eleven-year night watchman who is also a Barg
 
 At the choice the crew **told Merton they knew where his collar could be mended, and handed the collar and his file to the Ministry** (4 Coin). They know the collar is destroyed and he will be gone within hours. They **kept Gerald**. **Elias Thorne**, the Ministry liaison, met them at the stage door, warm and pressed and dry; Gerald hid behind a PC. A courier with a bag looked in through the stage-door window and hurried off; nobody followed.
 
-Back at the shop, Downtime: Owen healed his ribs and part of his leg, Thatch healed himself and played with his band, Johnny trained at a networking event and cleared the Heat. **Greta** put faces to two years of handwriting, and **Harrow & Sons** asked after the licence: the crew showed it and stood up to them. Zoltar's card: **A KINDNESS DONE AT MIDNIGHT IS STILL A KINDNESS.**
+Back at the shop, Downtime: Owen healed his ribs and part of his leg, Thatch healed himself and played with his band, Johnny trained at a networking event and cleared the Heat. **Greta** put faces to two years of handwriting, and **Harrow & Sons** asked after the licence: the crew showed it, and that ended it (no cost). Zoltar's card: **A KINDNESS DONE AT MIDNIGHT IS STILL A KINDNESS.**
 
 ## Beat by beat
 | Beat | What happened |
@@ -45,7 +45,7 @@ Back at the shop, Downtime: Owen healed his ribs and part of his leg, Thatch hea
 - Thatch's player asked about the brief and about a second creature; the GM answered that Thorne knows only the bulldog and such creatures sometimes stay together.
 - **Gerald:** the GM told the players why he has no anchor (he is a dog, not a disguised creature) and that his hands came from Merton's collar leaking Resonance. Public now.
 - **Coin:** the 4 Coin were split: Owen 1, Johnny 1, Thatch 1, vault 1. Thatch spent his on the third Recover. Crew Coin 3.
-- **Harrow & Sons:** asked after the licence; the crew stood up to them (showed it): status −1 → −2.
+- **Harrow & Sons:** asked after the licence; the crew showed it and that ended it. Harrow stays at −1 (first ruled −2, which did not make sense and was reversed 2026-12-15).
 
 ## GM rulings
 1. **Merton:** handing him in adds no +2 death Heat. **Twice-Born standing stays 0** (nobody knows); **−1 if it comes out** (2026-12-07).

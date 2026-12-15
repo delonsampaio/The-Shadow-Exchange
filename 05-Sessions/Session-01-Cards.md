@@ -148,7 +148,7 @@ purpose: "Card-mode run of Beat 8 to the Close, built on what happened in sittin
 
 **Then the held Entanglement, to their faces:**
 - **Gang Trouble:** Gerald, in the good armchair, is chewing a form. "That was a form." **If they →** apologise and eat the shame: Rep −1 · discipline him (no treats; he is devastated) · shrug it off: "Then I'll need everything in triplicate." (🔒 Audit +1, silent)
-- **Rivals:** "Harrow & Sons asked after your licence. By name. Politely. That's how it starts." **If they →** pay 1 Rep or 1 Coin · stand their ground (showing the licence counts): −1 status with Harrow & Sons (the floor is −2)
+- **Rivals:** "Harrow & Sons asked after your licence. By name. Politely. That's how it starts." **If they →** pay 1 Rep or 1 Coin · stand their ground in a hostile way: −1 status with Harrow & Sons · showing the licence calmly ends it free
 - **Quiet week:** nothing else
 
 ---

@@ -56,7 +56,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > **Remember:**
 > * Gerald is yours, hands and all. His hands came from the collar leaking Resonance.
 > * Merton thought his collar was going to be mended. You knew it wasn't, and without it he won't last the night.
-> * The firm has 2 Rep and 3 Coin. Harrow & Sons asked after your licence, and you showed it. They didn't like that.
+> * The firm has 2 Rep and 3 Coin. Harrow & Sons asked after your licence, and you showed it. That was the end of it.
 > * Elias Thorne is the Ministry's liaison on your file. A courier looked in through the stage-door window as you left, and nobody followed her.
 
 ---
@@ -66,7 +66,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 ### Session 1 Fallout Checklist
 *AI: Review the transcript or Recap-01 before starting this scene.*
 * [ ] **Audit Check (🔒 GM ONLY; the clock is secret until S4):** if it ticked in Session 1, add this to the opening: 🔊 **READ ALOUD** *"A man in a grey raincoat has read the same paperback by the window for twenty minutes. He leaves when the envelope arrives."* If asked: 🗣 *(the man)* *"Just browsing."* Never say "Audit".
-* [x] **Session 1 result (played 2026-12-07 and 2026-12-14; 🔒 GM ONLY):** Gerald KEPT (cohort; the players know why he has hands). Merton's collar and file went to the Ministry with a lie (no Gland, no Favor; Twice-Born standing 0, −1 if it comes out). Heat 0 · Rep 2 · Coin 3 · crew XP 3/8. Owen: Level 1 clawed leg. Thatch: Level 2 wrenched bow arm (healing clock 3/4: one Recover finishes it); he is now a **Physicker** (one-time swap from Saboteur). Johnny unhurt. Harrow & Sons −2. Thorne tells 1 and 2 planted, not caught. **No Gland, so ignore the Inventory Check below.**
+* [x] **Session 1 result (played 2026-12-07 and 2026-12-14; 🔒 GM ONLY):** Gerald KEPT (cohort; the players know why he has hands). Merton's collar and file went to the Ministry with a lie (no Gland, no Favor; Twice-Born standing 0, −1 if it comes out). Heat 0 · Rep 2 · Coin 3 · crew XP 3/8. Owen: Level 1 clawed leg. Thatch: Level 2 wrenched bow arm (healing clock 3/4: one Recover finishes it); he is now a **Physicker** (one-time swap from Saboteur). Johnny unhurt. Harrow & Sons −1. Thorne tells 1 and 2 planted, not caught. **No Gland, so ignore the Inventory Check below.**
 * [ ] **Inventory Check:** If **[Item: Barghest Adrenal Gland]** was kept, it is vibrating in the Cold Storage Locker. *(A kept item may come on tonight's job, one per job: +1d or +1 effect once.)*
   > 🎭 **COMEDY BEAT (🟡):**
   > 🔊 **READ ALOUD:** "Someone notices it before anyone says a word: the whole building has been vibrating all night. No one is sure when it started. Consequence the cat has relocated to the opposite end of the building."
