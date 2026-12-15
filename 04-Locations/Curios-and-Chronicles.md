@@ -82,7 +82,7 @@ Three bunks (one per PC), a window onto an airshaft, clothes line, a locked foot
 
 ## The Containment Suite (behind Zoltar) — one long, low, cold room
 
-> **Entering:** an iron stair, eleven steps down. The door seals behind you and the bookshop is gone. The smell changes: vanilla and old parchment replaced by a chemical tang — the clean you only smell in dental offices and morgues. Fluorescent panels click on overhead, one by one.
+> **Entering:** an iron stair, eleven steps down. The door seals behind you and the bookshop is gone. The smell of vanilla and old paper stops; down here it smells cold and chemical, like a dentist's office or a morgue. The ceiling lights click on one at a time.
 
 | Fixture | Description | Mechanic |
 |---|---|---|

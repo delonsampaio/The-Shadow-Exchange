@@ -13,7 +13,7 @@ Family operation, third generation. Stubborn refusal to sell to Apex Aegis. Curr
 
 - **Relationship to crew:** potential allies. Older methods, more conservative ethics.
 - **The patriarch** doesn't trust the crew's black-market work but respects their results.
-- **Standing:** 0
+- **Standing:** −2 (−1 at creation; −2 after S1)
 - **Hooks:** their financial pressure could become an alliance request, a betrayal, or a story about a firm too principled to survive.
 
 ## The Meridian Group *(Tier II, strong)*

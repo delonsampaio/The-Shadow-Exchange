@@ -3,7 +3,7 @@ entity_type: Tracker
 name: "NPC Index"
 status: ACTIVE — update after every session (and when Claude logs `npc_add`)
 purpose: "One table of every NPC: file, status, whether the crew has met them, last seen. Prevents name clashes and accidental resurrections. Mortality rules: 05-Sessions/Season-1-Plan.md §4."
-last_updated: 2026-11-30
+last_updated: 2026-12-14
 ---
 
 # NPC Index
@@ -13,11 +13,11 @@ last_updated: 2026-11-30
 ## Canon NPCs with files
 | Name | File | Status | Met | First appears | Notes |
 |---|---|---|---|---|---|
-| Merton | Active/Merton.md | CAN | N | S1 | Barghest; collar choice |
-| Gerald (the dog) | Active/Gerald.md | CAN (never cheaply) | N | S1 | Cohort if kept |
-| Greta Fenn | Active/Greta-Fenn.md | PROT (leave S2+ only) | N | S1 | Ministry liaison; forms |
-| Elias Thorne (the Understudied) | Active/Elias-Thorne.md | PROT; HINGE after S15 | N | S1 | Nine tells |
-| Bernard the Janitor | Active/Bernard-the-Janitor.md | CAN | N | S1 | |
+| Merton | Active/Merton.md | CAN | Y (S1) | S1 | Barghest; collar handed to the Ministry with a lie: gone within hours (S1) |
+| Gerald (the dog) | Active/Gerald.md | CAN (never cheaply) | Y (S1) | S1 | KEPT: the crew's cohort; hands permanent; hides from Thorne |
+| Greta Fenn | Active/Greta-Fenn.md | PROT (leave S2+ only) | Y (S1) | S1 | Ministry liaison; forms (Form 47-B(ii) for Gerald) |
+| Elias Thorne (the Understudied) | Active/Elias-Thorne.md | PROT; HINGE after S15 | Y (S1) | S1 | Nine tells (1 and 2 planted S1, not caught) |
+| Bernard the Janitor | Active/Bernard-the-Janitor.md | CAN | Y (S1) | S1 | Believes a coyote is loose; free alibi |
 | Emmerich | Active/Emmerich.md | CAN | N | S2 | Thimble |
 | Mabel Ashby | Active/Mabel-Ashby.md | CAN (S3) | N | S3 | Needle |
 | Renwick Stalls | Active/Renwick-Stalls.md | CAN (S7) | N | S3 | Apex shell; standby: Kip Hollander |
@@ -38,7 +38,7 @@ last_updated: 2026-11-30
 | Section Chief Kress | GM-Private/Section-Chief-Kress.md | HINGE (S28) | N | S7 name (binder letterhead); never earlier | 🔒 |
 | The Architect | GM-Private/The-Architect.md | PROT | N | — | 🔒 never read aloud |
 | The Casting Mask | GM-Private/The-Casting-Mask.md | PROT | N | — | 🔒 |
-| Mara (the Innocent Civilian) | GM-Private/The-Innocent-Civilian.md | ALIVE | glimpse S1 | S1 | 🔒 Corruption Clock from Stage 4 |
+| Mara (the Innocent Civilian) | GM-Private/The-Innocent-Civilian.md | ALIVE | glimpse S1 (through the stage-door window; nobody followed her) | S1 | 🔒 Corruption Clock from Stage 4 |
 
 ## PC Friends, Rivals and purveyors (created at Session 0, 2026-11-30; details in each PC file under `01-Crew/PCs/`, no separate NPC files yet)
 | Name | Tie | Status | Met | Notes |

@@ -17,7 +17,7 @@ Single-page state board. Update after every session. Detail lives in the per-fac
 | The Twice-Born *(distributed)* | N/A | — | 0 *(0/3 favors)* | Twice-Born Unease 0/4 |
 | The Hunter Underground | varies | — | +1 | Underground Restlessness 0/4 |
 | The Mimic / The Understudied | unknown | — | unknown — embedded | *(Decay Clock — see `07-Clocks/Active-Clocks.md`)* |
-| Harrow & Sons | I | weak | −1 | Harrow Records Sale 0/4 |
+| Harrow & Sons | I | weak | −2 | Harrow Records Sale 0/4 |
 | The Meridian Group | II | strong | −1 | Meridian Realignment 0/4 *(40% Apex-owned, most staff don't know)* |
 | Castellan Retrieval | I | weak | −1 | Castellan Suspicion 0/4 *(hunter is Twice-Born, handler doesn't know)* |
 | Vantage & Lowe *(Tier I — disappeared)* | 0 | — | — | *(disappeared three months ago — investigation hook; see `Rival-Firms.md`)* |
@@ -25,7 +25,7 @@ Single-page state board. Update after every session. Detail lives in the per-fac
 ## Starting standings (set at Session 0)
 Upgrades, the hunting ground and the favourite contact set the standings of the rival firms and the Hunter Underground (Harrow & Sons, Castellan Retrieval, Meridian Group, the Underground). **Floor −2: no firm starts lower; skip any reduction that would break it.** Record them here and on the dashboard (their rows under Faction Standing: `faction` ids 5–8).
 
-- Harrow & Sons: **−1** (hunting ground Old City).
+- Harrow & Sons: **−1** at creation (hunting ground Old City); **−2 after S1** (the crew stood up to them over the licence).
 - Castellan Retrieval: **−1** (Workshop, second upgrade: −2; then the favourite contact Rob Flavio, a Docks trucker: +1).
 - Meridian Group: **−1** (the favourite contact's rival-firm mark).
 - Hunter Underground: **+1** (Training, first upgrade).

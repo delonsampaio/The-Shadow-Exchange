@@ -1,6 +1,6 @@
 ---
 entity_type: GlobalState
-last_updated_session: "00 (played 2026-11-30)"
+last_updated_session: "01 (played 2026-12-07 and 2026-12-14)"
 current_location: "[Location: Curios & Chronicles]"
 active_score_status: "None"
 ---
@@ -8,7 +8,7 @@ active_score_status: "None"
 # Campaign Current State: The Shadow Exchange
 
 ## Immediate Narrative Focus
-The rainy season has settled over Old City, in **Brackwater**. The shop is open, the "Twenty-Dollar-a-Day" cover is in full effect, and the crew has worked here for two years. **Session 0 was played on 2026-11-30** (crew made, lair toured, the Trial Run rolled). Zoltar promised an envelope: damp, and not good news. **Session 1 opens with it.**
+Session 1 (*The Standard Job*) is finished (two sittings: 2026-12-07 and 2026-12-14). The crew took the Ministry pest-control order to the Fairground Grand Theater, found **Gerald** (a bulldog with human hands) and **Merton** (a night watchman who is a Barghest), and brought Merton through the worst of his night. They told him they knew where his collar could be mended, then **handed the collar and his file to the Ministry** (4 Coin; he will be gone within hours) and **kept Gerald**. **Elias Thorne** met them at the stage door; a courier glimpsed the crew through the stage-door window. The crew stood up to Harrow & Sons over their licence. **Session 2 opens with a second Ministry envelope** (Emmerich's thimble, the Meridian): see `Session-02-Prep.md` and `Session-02-Cards.md`.
 
 ## Priority Threads
 * **Primary Threat:** **[Faction: The Ministry]** oversight (Institutional).
@@ -16,14 +16,21 @@ The rainy season has settled over Old City, in **Brackwater**. The shop is open,
 * **Roadmap:** `05-Sessions/Campaign-Arc.md` (spine, truth table, triggers, endgame) · `05-Sessions/Season-1-Plan.md` (adopted season plan) · `05-Sessions/Express-Ending-Kit.md` ("wrap it N").
 
 ## Mechanical Baseline
-* **Crew Heat:** 0 · **Rep:** 0 · **Coin:** 0 *(house rule; the SRD start is 2)* · **Tier:** 0 · **Hold:** Weak
-* **Wanted:** 0 · **XP:** 0 (each PC's tracks; crew track 0/8) · **Crew abilities:** Double Bookkeeping, Pack Rats · **Crew upgrades:** Training (Playbook), Workshop · **Reputation:** Ambitious · **Hunting ground:** Old City (Extraction) · **Twice-Born Favor:** 0/3 · **Cohort:** (Gerald, if kept) · **Stress / Harm / Trauma:** all 0 · **Faction standings:** Hunter Underground +1 · Harrow & Sons −1 · Castellan Retrieval −1 · Meridian Group −1 (all others 0)
+* **Crew Heat:** 0 · **Rep:** 2 · **Coin:** 3 *(Owen 1, Johnny 1, vault 1; house rule start 0)* · **Tier:** 0 · **Hold:** Weak
+* **Wanted:** 0 · **XP:** Owen Insight 4/6 · Johnny playbook 5/8 · Thatch Resolve 1/6, playbook 2/8 · crew 3/8 · **Crew abilities:** Double Bookkeeping, Pack Rats · **Crew upgrades:** Training (Playbook), Workshop · **Reputation:** Ambitious · **Hunting ground:** Old City (Extraction) · **Twice-Born Favor:** 0/3 · **Cohort:** Gerald (kept, S1) · **Stress / Harm / Trauma:** Owen Stress 2, Level 1 clawed leg · Johnny none · Thatch Level 2 wrenched bow arm (healing clock 3/4) · no trauma · **Faction standings:** Hunter Underground +1 · Harrow & Sons −2 · Castellan Retrieval −1 · Meridian Group −1 (all others 0)
 * **PCs:** Owen "Null" O'Callahan (Hound) · Johnny Cashew (Spider) · Carl "Thatch" Thatcher (Leech): `01-Crew/PCs/`
-* **Mechanics taught (S0):** dice and Position *understood*; Effect, Stress and Resistance *introduced*.
+* **Mechanics taught:** dice and Position, Resistance *understood*; Effect, Stress, Load, Flashback, Devil's Bargain, Harm, Desperate XP, clocks, Heat and Entanglement, Vice, the XP tally *introduced* (S1). Assist: offered once, not yet used.
 * **Vault Status:** Open
 * **Omen:** 0/8 (Quiet) — first symptom lands in Session 2
 * **Ministry Audit:** 0/4 · **Subway Decay:** not yet introduced · **Detection:** resets per score
-* **Thorne tells caught:** 0/9
+* **Thorne tells caught:** 0/9 (tells 1 and 2 planted in S1, nobody questioned them)
+
+## Open threads from Session 1
+* **Twice-Born:** standing stays 0 because nobody knows the crew handed Merton's collar to the Ministry; it is **−1 if it comes out** (GM ruling 2026-12-07).
+* **Thorne** only mentioned the bulldog; a player asked about a second creature nearby and the GM said creatures sometimes stay together (an open hook).
+* **The courier** (Mara, never named) looked through the stage-door window; nobody followed her.
+* **Thatch's ability** was swapped once from Saboteur to **Physicker** (GM, 2026-12-14; not a precedent).
+* **Rivals entanglement:** Harrow & Sons asked after the licence; the crew showed it and stood up to them (status −2, the floor).
 
 ## Table Promises *(filled at the end of Session 0: the four closing answers, verbatim)*
 * Player 1, Owen (why they keep doing this work): "Nothing out there has any inherent meaning, so choosing to keep people safe — and keeping the worst things locked behind Zoltar — is the only purpose worth having."

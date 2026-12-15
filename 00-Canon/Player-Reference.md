@@ -148,7 +148,7 @@ These are not trick questions. The honest answer to each is a real choice that s
 
 ---
 
-*One last thing: this campaign is industrial-occult noir. Quiet dread, moral ambiguity, weather and texture. The work is interesting because it costs something. Take the costs. Spend the stress. Earn the trauma. And when something is funny — laugh. The game is built for it.*
+*One last thing: this campaign is industrial-occult with a quiet unease. Hard choices, strange details, and jokes in between. The work is interesting because it costs something. Take the costs. Spend the stress. Earn the trauma. And when something is funny — laugh. The game is built for it.*
 
 ---
 

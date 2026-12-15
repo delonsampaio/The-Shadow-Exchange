@@ -4,8 +4,8 @@ name: "Curios & Chronicles"
 crew_type: Hunters
 tier: 0
 hold: Weak *(house rule — the SRD starts a crew at strong hold)*
-rep: 0
-coin: 0   # lair storage max 8 (the old bank vault counts as the first Vault box; a second box = 16)
+rep: 2
+coin: 3   # lair storage max 8 (the old bank vault counts as the first Vault box; a second box = 16)
 heat: 0
 wanted: 0
 ---
@@ -66,13 +66,15 @@ A kept item is not just a trophy. Between scores the crew may use it in one of t
 - **Bee Swarm** (Johnny's polaroid, three weeks before S0: an unreasonably large swarm in the city)
 - **Ghosts** (past jobs, table canon S0)
 - **The Jersey Devil** (past job, table canon S0)
+- **Barghest** (Merton; polaroid taken in S1)
 
 
 ## Cohorts
-*(Link to `01-Crew/Cohorts.md`.)* — *Proposed first cohort option: **Gerald** (bulldog with human hands) — see `03-NPCs/Active/Gerald.md`.*
+*(Link to `01-Crew/Cohorts.md`.)* — **Gerald** (bulldog with human hands): kept by the firm in Session 1, a cohort by house rule. See `01-Crew/Cohorts.md` and `03-NPCs/Active/Gerald.md`.
 
 ## Crew XP
-* **Current XP:** 0 / 8  *(triggers: see `00-Canon/GM-Rules-Reference.md` Part 3)*
+* **Current XP:** 3 / 8  *(triggers: see `00-Canon/GM-Rules-Reference.md` Part 3)*
 
 ## Notes
 *(Add session notes, crew decisions, and ongoing situational details here after play begins.)*
+- **S1 (played 2026-12-07 and 2026-12-14), after Downtime:** Heat 0 · Rep 2 · Coin 3 (Owen 1, Johnny 1, the vault 1; each PC may carry up to 4) · crew XP 3/8 · Wanted 0. Harrow & Sons −2 (the crew stood up to them over the licence). The crew kept Gerald, handed Merton's collar and file to the Ministry (4 Coin, Rep +2), and took a polaroid of Merton: Barghest is on the Trophy Wall.

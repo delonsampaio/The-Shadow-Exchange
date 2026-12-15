@@ -37,7 +37,7 @@ My player rolled a mixed success (4–5) on [action] while trying to [objective]
 
 **Generate a read-aloud on the fly:**
 ```
-My players just entered [location] / encountered [NPC or monster]. Generate a 3–5 sentence READ ALOUD using industrial-noir sensory details (smell, sound, lighting). Do not describe how players feel — only what they perceive.
+My players just entered [location] / encountered [NPC or monster]. Generate a 3–5 sentence READ ALOUD in plain words with industrial-occult details and a quiet unease (no noir voice). Do not describe how players feel — only what they perceive.
 ```
 
 ---
@@ -114,7 +114,7 @@ Paste these into your Gemini image chat. Pre-written prompts for all major locat
 **On-the-fly image prompt format:**
 ```
 [Subject — what it looks like, what it's doing, where it is, key details.]
-Industrial-occult noir. Cinematic lighting, amber and cold blue tones, rain-slicked surfaces, dim reflections. Photorealistic, moody, detailed. Quiet unease — not horror. Modern city with century-old bones. Film grain texture. No text, no watermarks.
+Industrial-occult mood. Cinematic lighting, amber and cold blue tones, rain-slicked surfaces, dim reflections. Photorealistic, moody, detailed. Quiet unease — not horror. Modern city with century-old bones. Film grain texture. No text, no watermarks.
 ```
 
 Save outputs to `11-Visuals/_Saved-Images/` and log in `11-Visuals/Session-Image-Log.md`.

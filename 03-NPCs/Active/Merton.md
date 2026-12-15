@@ -38,5 +38,6 @@ To get through tonight without hurting anyone — and, very quietly, for someone
 |---|---|
 | Played it safe (Ministry) | Collar destroyed; he is gone within 1d6 hours. Photograph to evidence. |
 | Gland taken | Merton dies. |
+| **What happened (S1, 2026-12-14)** | Soothed, then the collar and his file were handed to the Ministry (4 Coin). The crew told him they knew where it could be mended: a lie. He is gone within hours. Twice-Born standing stays 0 (nobody knows); −1 if it comes out. The crew took a polaroid: Barghest is on the Trophy Wall. |
 | Shadow Ghost | Hunted by the Ministry within 48 h. |
 | **Mended & returned the collar** (Tinker/Attune to patch the crack) | Tonight's Surge subsides; he walks; he will need the Subway Workshop for a permanent fix. **Twice-Born hear.** He reappears (Subway, later) as a regular, with Doreen the fern. |

@@ -9,6 +9,8 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 # Session 2 — The Hollow Pedestrian
 
+> 🃏 **Run this session from [`Session-02-Cards.md`](Session-02-Cards.md)** (card mode). This file holds the run sheet, background and Cold Open; where talk, action or choices differ, the cards win.
+
 > **Tone for tonight:** 🟡 banter on the way in, 🔴 ZERO at the Emmerich choice, 🟢 FULL SCOOBY for the Door Chase — then the mood **drops**: **🔵 MYSTERY** for the entrance, the descent and the hall. **No jokes inside the Subway tonight.** A railing that appears where there is none is not a gag; it is the first thing in the campaign that *shouldn't be possible.* Let the laughter from the chase die on the stairs. Humor returns on the pier and at the shop. See `00-Canon/Comedy-Playbook.md` (Mystery overrides Comedy here).
 > **Runtime ~3 h (about 3 h 15 with everything; it may take two nights).** Nothing is cut: the safe stops are listed in the Run Sheet. The *entrance, the hall, PTOLEMY's charge and Cosma* are the debut; Aldric, the Job Board and the Broker are played too (they can be a second-night opening).
 
@@ -16,7 +18,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 ## RUN SHEET (read this first)
 
-**Time budget (estimates; nothing is cut; the session runs about 3 h 15, so expect two nights):** Cold open 5 → Envelope & plan 10 → Approach + Thorne on the street 10 → Observation 10 → Inside the Shop 5 → Moral choice 20 → **Door Chase 15** → Entrance + descent 10 → Hall + PTOLEMY + Cosma 30 → Aldric/Job Board/Broker 15 → Exit 5 → Return + Downtime (incl. Entanglement) + Greta + Thorne's call + quiet moment + Close (Zoltar + XP + retro) **60**.
+**Time budget (estimates; nothing is cut; the session runs about 3 h 15, so expect two nights):** Cold open 5 → Envelope & plan 10 → Approach + Thorne on the street 10 → Observation 10 → Inside the Shop 5 → Moral choice 20 → **Door Chase 15** → Entrance + descent 10 → Hall + PTOLEMY + Cosma 30 → Aldric/Job Board/Broker 15 → Exit 5 → Return + Downtime (incl. Entanglement) + Greta + Thorne's call + quiet moment + Close (Zoltar + XP) **60**.
 🔒 **If they attack anyone (Thorne, Greta, Emmerich, Drennick & Foss):** `05-Sessions/Lethal-Path-Quick-Table.md`. **Safe stops:** **Nothing is cut:** every beat is played in full. If the evening runs out, stop at one of these **safe stops**: run the short **pause** (a "To be continued" TV card, one line of recap for next time, and a `Night-Log.md` row), and the next sitting opens with a "Previously" card. **Zoltar's card, the XP tally and the Faction Turn happen only when the session itself is finished.** **Never end a night on a Choice, a reveal or an Anchor decision.** **(A)** after the Emmerich Choice: the matching passage read, before the crew leaves the building (resume with the Door Chase, caper music inline) · **(A2)** after Cosma's Favor lesson, before Aldric and the Job Board · **(B)** after the Exit, before the Return. **Never stop at the railing:** the chase, the Twist and "do we go down?" are all still open · then Downtime, Greta, Thorne's call and the Close together. PTOLEMY's charge, Cosma and every Subway beat are played in full.
 
 | # | Beat | Trigger | 🎵 Music | 🖼 Image | 🎭 Comedy | Teaches |
@@ -49,12 +51,13 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 > ⏸ **PAUSE — GM reads the cold open aloud to the table before continuing.**
 
-> **[AI FILLS IN AFTER SESSION 1]**
-> *Cover: the Merton job — what the crew chose about the Gland, what happened with Elias Thorne after, what the shop felt like when the night was done. End on what they are carrying into tonight.*
-
-> 🔊 **READ ALOUD (continued, the bullets are read too):** **Remember:**
-> * **[AI FILLS IN]** — the Gland (if the crew kept it, it is still humming in the Cold Storage Locker; **never mention the Ministry Audit clock**, it is GM-secret until S4)
-> * **[AI FILLS IN]** — Gerald's status, and how the crew left things with Elias Thorne *(mention a Thorne detail ONLY if a player explicitly caught and questioned it in Session 1; never say "Mimic" or "Tell")*
+> 🔊 **READ ALOUD:** "Last time, a Ministry order sent you to a theater basement for a bulldog with human hands. You found Gerald, and under him Merton, a night watchman who is also a Barghest. His collar was failing. You brought him through the worst of his night. You told him you knew where it could be mended, and then you handed the collar and his file to the Ministry. You kept the dog."
+>
+> **Remember:**
+> * Gerald is yours, hands and all. His hands came from the collar leaking Resonance, and they won't go away.
+> * Merton believes his collar is being mended. You know it isn't.
+> * The firm has 2 Rep and 3 Coin. Harrow & Sons asked after your licence, and you showed it. They didn't like that.
+> * Elias Thorne is the Ministry's liaison on your file. A courier looked in through the stage-door window as you left, and nobody followed her.
 
 ---
 
@@ -63,6 +66,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 ### Session 1 Fallout Checklist
 *AI: Review the transcript or Recap-01 before starting this scene.*
 * [ ] **Audit Check (🔒 GM ONLY; the clock is secret until S4):** if it ticked in Session 1, add this to the opening: 🔊 **READ ALOUD** *"A man in a grey raincoat has read the same paperback by the window for twenty minutes. He leaves when the envelope arrives."* If asked: 🗣 *(the man)* *"Just browsing."* Never say "Audit".
+* [x] **Session 1 result (played 2026-12-07 and 2026-12-14; 🔒 GM ONLY):** Gerald KEPT (cohort; the players know why he has hands). Merton's collar and file went to the Ministry with a lie (no Gland, no Favor; Twice-Born standing 0, −1 if it comes out). Heat 0 · Rep 2 · Coin 3 · crew XP 3/8. Owen: Level 1 clawed leg. Thatch: Level 2 wrenched bow arm (healing clock 3/4: one Recover finishes it); he is now a **Physicker** (one-time swap from Saboteur). Johnny unhurt. Harrow & Sons −2. Thorne tells 1 and 2 planted, not caught. **No Gland, so ignore the Inventory Check below.**
 * [ ] **Inventory Check:** If **[Item: Barghest Adrenal Gland]** was kept, it is vibrating in the Cold Storage Locker. *(A kept item may come on tonight's job, one per job: +1d or +1 effect once.)*
   > 🎭 **COMEDY BEAT (🟡):**
   > 🔊 **READ ALOUD:** "Someone notices it before anyone says a word: the whole building has been vibrating all night. No one is sure when it started. Consequence the cat has relocated to the opposite end of the building."
@@ -101,12 +105,12 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 ### The Job Arrives
 
 🔊 **READ ALOUD:**
-> "A second Ministry envelope arrives — damp, dropped on the counter without a word, the Ministry seal pressed into the flap."
+> "A second Ministry envelope arrives. It's damp, with the Ministry seal on the flap, and it's dropped on the counter without a word."
 
 ❓ **ASK THE TABLE:** *"Who opens it?"* ⏸ **REACTION STOP.**
 
 🔊 **READ ALOUD:**
-> "Inside is a grainy surveillance photo of a second-floor shop window, annotated in red."
+> "Inside is a grainy surveillance photo of a shop window on a second floor, marked up in red."
 
 🖼 **[PLAYER SCREEN: card style `contract`, title "MINISTRY — PEST CONTROL ORDER", lines: "ANCHOR ITEM RETRIEVAL" · "SUBJECT: EMMERICH (no first name on file)" · "LOCATION: THE MERIDIAN, SECOND FLOOR" · "ITEM: ONE SILVER THIMBLE, PRESUMED ANCHOR CLASS" · "PRIORITY: STANDARD" · "DO NOT DISTURB CIVILIAN ROUTINE."]**
 
@@ -146,7 +150,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > 🗣 **SAY** *(Thorne — warm, easy, a beat too well-calibrated)*: *"Elias Thorne — we met at the theater. I was in the neighborhood."*
 > 🔒 *If Gerald came along:* 🔊 *"Gerald goes behind the nearest pair of legs and stays there."* (Never explain it.)
 >
-> 🔊 **READ ALOUD:** "He looks past you, up at the gold leaf on the second-floor window, EMMERICH & DAUGHTER, the address in your envelope, and then back at you."
+> 🔊 **READ ALOUD:** "He looks past you, up at the gold letters on a second-floor window: EMMERICH & DAUGHTER, the address in your envelope. Then he looks back at you."
 >
 > ❓ **ASK THE TABLE:** *"What do you do?"* ⏸ **REACTION STOP — next part depends on:** whether anyone mentions his pause at the window or the coffee.
 >
@@ -161,12 +165,12 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 **[IMAGE CUE: location-meridian-street.png]** *(keep it up through the observation: its sign is on the second floor, as the text says. `location-emmerichs-shop.png` now shows the second-floor window at night, matching the text, so it can be shown instead if the crew wants a closer look; it is optional.)*
 
 > 🔊 **READ ALOUD:**
-> "Late afternoon on a weekday, the lamps coming on. The shopping district is loud in a way that drowns out your instincts: too many people moving too many things with too many minor Resonance signatures, none of them individually remarkable, all of them noise. Emmerich's shop is on the second floor: a window painted with the words **EMMERICH & DAUGHTER** in gold leaf. The 'and Daughter' has been there a long time. Not painted over. Not updated. They just never removed it."
+> "It's late afternoon on a weekday, and the street lamps are coming on. The shopping district is loud and crowded, with small Resonance signals everywhere, so many that no single one stands out. Emmerich's shop is on the second floor. Gold letters on the window say **EMMERICH & DAUGHTER**. The '& DAUGHTER' has been there a long time. Nobody ever took it down."
 
 > ⏸ **PAUSE — Wait for the table's reaction and confirm they move to observe before continuing.**
 
 > 🎭 **COMEDY BEAT — The Cologne (🟢) — laugh first, *then* land (this comes BEFORE the observation):**
-> 🔊 **READ ALOUD:** "Across the Meridian, a boutique clerk mistakes the three of you — lurking, trench-coated — for secret shoppers. He is thrilled. He raises a bottle labelled **MIDNIGHT IN BRUSSELS.**"
+> 🔊 **READ ALOUD:** "Across the street, a shop clerk sees the three of you hanging around in your coats and takes you for secret shoppers. He is thrilled. He holds up a bottle of perfume labelled **MIDNIGHT IN BRUSSELS.**"
 > ❓ **ASK THE TABLE:** *"Does anyone let him spritz them?"* ⏸ **REACTION STOP.**
 > → **If someone does:** 🗣 **SAY** *"You get +1d to blend in — and for the rest of the session every NPC in the Meridian remarks how expensive you smell, until you leave it."*
 > → **If nobody does:** 🗣 **SAY** *"He takes it personally. Nothing else happens."*
@@ -175,7 +179,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 ### Read Aloud (The Observation) — *stop joking here*
 *(TV: the street image stays through the observation; `npc-emmerich.png` shows him alone, so it fires inside the shop once the child and her mother have gone.)*
 > 🔊 **READ ALOUD:**
-> "Through the upstairs window, you can see him. He's measuring a small child for a school uniform — holding the tape at her shoulder, saying something that makes the child laugh. He waits for her to stop before writing the measurement down. There is a woman on the bench by the window — the child's mother, from the look of it. She is not watching him work. She is watching her daughter. The kind of watching that means she has seen this before, maybe many times, maybe this exact bench. Emmerich says something to the mother. She smiles. They have known each other a long time. Probably their whole lives. Probably more than that.
+> "Through the upstairs window you can see him. He's measuring a little girl for a school uniform. He holds the tape at her shoulder and says something that makes her laugh, then waits for her to stop before he writes the number down. Her mother sits on a bench by the window. She isn't watching him work. She's watching her daughter, like someone who has sat on that bench many times. He says something to her and she smiles. They have known each other a long time. Probably their whole lives. Maybe longer.
 >
 > He is a tailor. He has always been a tailor. The silver thimble is on his right hand."
 >
@@ -202,7 +206,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > 🔊 **READ ALOUD** *(pick the one that matches their plan)*:
 > - **Wait for the shop to empty:** "The child and her mother leave, and the bell rings behind them. The shop is empty except for one man with a tape measure around his neck."
 > - **Ministry pretense:** "The bell rings. Emmerich looks up, and does not look surprised."
-> - **Walk in as buyers:** "The bell rings. Emmerich smiles the way a shopkeeper smiles at a customer, and then looks at the room."
+> - **Walk in as buyers:** "The bell rings. Emmerich gives you a friendly shopkeeper's smile, and then looks around the room."
 > 🗣 **SAY** *(Emmerich — gentle, unhurried)*: *"You're not here for a coat."*
 > ❓ **ASK THE TABLE:** *"Who speaks, and what do they say?"* ⏸ **REACTION STOP.**
 > 🔒 **GM ONLY:** one roll at the engagement Position and the plan's Effect (Sway or Consort). **Ministry pretense:** he goes still; use his Aggro Trigger line in `03-NPCs/Active/Emmerich.md` and keep him gentle: he does not fight. Roll any action that matches their approach (Sway, Consort, Finesse, Command). **6:** he steps away from the window and gives them time; Detection starts at 0 and Drennick & Foss arrive late. **4–5:** he stays quiet but the street watches: Detection +1. **1–3:** early Apex pressure, a scanner chirps outside: Detection +2. Then run the Choice.
@@ -238,7 +242,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 ### If they SEIZE it
 **[IMAGE CUE: item-silver-thimble.png]** ✅ *(now: the thimble is off his hand)*
-🔊 **READ ALOUD:** "It's small enough to disappear in a closed fist. Silver, scratched from a lifetime of needles. It is warm — warmer than it should be, warm like something that was just let go of. Behind you, Emmerich has stopped talking. He is sitting down where he stands, hands in his lap, looking at the place where the thimble was. He does not look at you. He looks at the child's uniform on the table, half-pinned." *(If the shop was emptied first, there is no child: the half-pinned uniform lies on the table with nobody to collect it.)*
+🔊 **READ ALOUD:** "The thimble is small enough to hide in your fist. It's silver, scratched from years of needles, and it's warm, like someone just let go of it. Emmerich has stopped talking. He sits down right where he is, hands in his lap, and looks at the place where the thimble was. He doesn't look at you. He looks at the child's uniform on the table, still half pinned." *(If the shop was emptied first, there is no child: the half-pinned uniform lies on the table with nobody to collect it.)*
 🗣 **SAY** *(Emmerich — very quietly, to no one)*: *"She wanted the buttons shaped like stars."*
 
 ### If they WARN him
@@ -263,7 +267,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 **[IMAGE CUE: npc-drennick-foss.png]** ✅ *(required here: it clears the thimble from the TV)*
 
 > 🔊 **READ ALOUD:**
-> "Two of them wait at the bottom of the stairs: dark coats, earpieces, clipboards — standard compliance posture. They are in the middle of an argument. They finish it before they notice you."
+> "Two of them wait at the bottom of the stairs, in dark coats and earpieces, holding clipboards. They're in the middle of an argument, and they finish it before they notice you."
 >
 > 🗣 **SAY** *(Drennick — tall, calm, deadpan)*: *"—and I'm saying it's a vegetable, Foss. It's not a threat."*
 > 🗣 **SAY** *(Foss — short, intense, reading it like a charge)*: *"It has a **texture.**"*
@@ -324,11 +328,11 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 > 🔊 **READ ALOUD:**
 >
-> "The alley ends in a brick wall. That's what it should be. Except there's a green-painted iron railing set into the concrete at the far end — waist high, leading down, the kind of railing you'd find at any subway entrance in any city, except that this city has never had a subway. A sign above it, tiled in white ceramic, reads: **LINE 0 — ETHEREAL EXPRESS**. The tiles look original. They look like they've been there since the twenties.
+> "The alley ends at a brick wall. At least, it should. At the far end there's a green iron railing, waist high, with stairs going down: a subway entrance, in a city that has never had a subway. White tiles above it read **LINE 0 — ETHEREAL EXPRESS**. They look like they've been there since the 1920s.
 >
-> A man in a suit rounds the corner behind you at full stride, phone to his ear, and walks directly through the railing without slowing. Through the sign. Through the top step. He doesn't stumble. He doesn't notice. He walks on, back the way he came, and is gone.
+> A man in a suit comes around the corner behind you, walking fast, phone to his ear. He walks straight through the railing, through the sign and the top step, without slowing. He doesn't notice a thing. He walks on, back the way he came, and he's gone.
 >
-> The railing is still there. You can see it. You could reach out right now and put your hand on it and feel the cold paint. You didn't do anything to earn this. Nothing changed about you between the street and this alley. The railing is there anyway."
+> The railing is still there, close enough to touch. Nothing about you changed between the street and this alley. It's there anyway."
 
 > 🔵 **MYSTERY BEAT — use two or three of these, quietly, before they descend.** Read each straight. No jokes. Answer no questions.
 > - 🔊 **The map is wrong** *(if anyone checks a phone or street map)*: "The alley is a solid wall. It has always been a solid wall, on every map."
@@ -351,13 +355,13 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 > 🔊 **READ ALOUD:**
 >
-> "The stairs go down further than they should.
+> "The stairs go down much further than they should. Nothing under this city goes down more than one floor, and you are on step thirty-seven.
 >
-> This is not a figure of speech. Count them if you want — you have time. Whatever is above you is one storey of cellar at most. You are on step thirty-seven and still going — in a city where no cellar goes down more than a single floor. The city sounds — traffic, wind, the specific ambient noise of the world above — cut off completely on step fourteen. Not gradually. On step fourteen exactly, as though someone closed a door. After that: your own breathing. The iron railing under your hand is cold and real and completely dry.
+> At step fourteen the traffic and the wind stopped, all at once, like a door closing. Since then there has only been your breathing. The iron railing is cold, solid and completely dry.
 >
-> The light changes on the way down. Street-level sodium orange. Then fluorescent. Then something greenish and sourceless that you cannot locate — it's not coming from any fixture you can see. It's just there, ambient, like the light inside a fish tank.
+> The light changes on the way down, from orange street light to white fluorescent to a soft green that comes from nowhere you can see, like the inside of a fish tank.
 >
-> By the time you reach the bottom, you are not sure how far underground you are. You are sure it should be impossible."
+> At the bottom, there is no telling how deep you are. It should be impossible."
 
 > ⏸ **PAUSE — Say "go" when they reach the bottom.**
 
@@ -371,19 +375,17 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 > 🔊 **READ ALOUD:**
 >
-> "The space you step into is a vaulted hall — arched ceiling lost in greenish shadow somewhere high above, tile floors the color of old municipal bone. It shouldn't fit here. It is the size of a train station. Forty feet across, easy, and it extends in both directions further than you can see, curving gently out of sight like a runway.
+> "You step into a huge hall, as big as a train station. It shouldn't fit down here. The arched ceiling disappears into green shadow, and the floor is old, yellowed tile. It runs both ways, curving out of sight.
 >
-> There is a transit map on the north wall. None of the lines match anything: not the city above, not any city. One of them is drawn in faint pencil that looks newer than the rest. Your street is not on it. Nothing you recognize is.
+> A transit map hangs on the north wall. None of the lines match this city, or any city. One line is drawn in faint pencil that looks newer than the rest. Your street isn't on it.
 >
-> There are people here.
+> There are people here. Some of them aren't.
 >
-> Some of them aren't.
+> Someone in a business suit reads the classified ads on a bench, with their shoes on backwards. A woman in a yellow coat laughs with a friend who has too many fingers. A teenager in a school uniform sleeps against a pillar, and the teenager's shadow points the wrong way.
 >
-> A figure in a business suit reads a newspaper at a bench. Their shoes are on backwards. They are reading what appears to be the Classifieds. A woman in a yellow coat is laughing at something her companion said; her companion has too many fingers. A teenager in a school uniform is asleep against a pillar, a backpack in their lap, and their shadow is pointing the wrong direction.
+> Nobody looks at you yet. This place has manners you don't know, and getting them wrong would show right away.
 >
-> Nobody looks at you. Not yet. This is a place with etiquette you don't know yet, and you can feel that getting it wrong would be immediately obvious. Like walking into a dinner party mid-conversation and not knowing anyone's name.
->
-> In the far corner — before you have had time to take any of this in — a piece of old leather luggage shifts. Brass clasps, cracked leather. No visible eyes. The clasps are moving in a slow deliberate pattern, like morse code except it isn't morse code. It is looking at you. It has been looking at you since before you came down the stairs. It has been waiting."
+> In the far corner, a piece of old leather luggage with brass clasps moves. It has no eyes. The clasps click in a slow pattern. It is looking at you. It was looking before you came down the stairs. It has been waiting."
 
 > 🔒 **GM ONLY — PURPOSE:** the fresh pencil line is the Omen / Line 0 plant (the red Decay ink comes later, S6) (a route that is being drawn now). Never explain it; the crew may study it later.
 
@@ -394,7 +396,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > 🔵 **MYSTERY BEAT — PTOLEMY's Charges** *(uncanny, never a joke on the first visit — its funny charges begin in Session 3)*
 > **[IMAGE CUE: npc-ptolemy.png]** ✅ *(before the first charge)*
 >
-> 🔊 **READ ALOUD:** "The brass clasps on the top case click against the leather — *clack… clack-clack… clack* — flat, slow and patient. Somehow you understand it perfectly. It is charging you, each of you, **one thing it could not possibly know.**"
+> 🔊 **READ ALOUD:** "The brass clasps on the top case tap against the leather: *clack… clack-clack… clack*. Slow, flat and patient. You understand every word. It is charging each of you **one thing it could not possibly know.**"
 >
 > 🗣 **SAY** *(PTOLEMY, through the clasps — flat and patient; read each as a line from a ledger, one per PC; pick from these six)*:
 > 1. *"The ledger charges you: the exact weight of your Heirloom, in grams. It already knows."* *(🔒 GM: skip this charge for a PC whose Heirloom is Pattern 4, The Weight.)*
@@ -431,7 +433,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > **CHECK FIRST (read this branch before Cosma walks over):** if the crew carries the thimble (seized or partial): 🔊 **READ ALOUD** *"The hall goes quiet in a ring around you."* 🗣 **SAY** *(Cosma — flat, then kind)*: *"You're carrying someone."* She still sits, but the warmth costs something. **If Emmerich was killed:** Cosma does not get up; she stays at her table and says nothing unless asked. **If a sealed containment jar holds the thimble,** the hall does not react.
 >
 > → **Unless Emmerich was killed** *(then skip to the Favor lesson, unless a PC walks over to her table)*:
-> 🔊 **READ ALOUD:** "Near PTOLEMY's corner, a woman in a coat with too many pockets gets up from a folding table and walks toward you. She is not surprised. She moves like someone who has been making this walk — toward new arrivals who look exactly the way you look right now — for a very long time. She reaches into a pocket and offers the nearest of you a hard candy."
+> 🔊 **READ ALOUD:** "A woman in a coat with too many pockets gets up from a folding table near PTOLEMY and walks over. She doesn't seem surprised. She looks like she has welcomed a lot of people who looked just the way you do right now. She takes a hard candy from a pocket and holds it out to the nearest of you."
 > 🗣 **SAY** *(Cosma — warm, matter-of-fact)*: *"For the stairs. Everyone's stomach does something on the stairs."*
 > 🔊 **READ ALOUD:** "She pulls a chair from somewhere. There are more chairs than there should be."
 > 🗣 **SAY** *(Cosma — calm, unhurried)*: *"My name is Cosma. Sit down, if you like."*
@@ -469,7 +471,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 ### Subway Beat 5 — The Broker *(player-driven: one nod, nothing more)* and the Exit
 
 **[IMAGE CUE: npc-crossroads-broker.png]** ✅ *(show when the Broker is described — then do not develop further)*
-> 🔊 **READ ALOUD** *(only if the crew notices the back booth)*: "In the back booth sits a man in a gray suit with a narrow tie — dressed for 1987. He glances up when anyone looks at him. He nods, just at one of you."
+> 🔊 **READ ALOUD** *(only if the crew notices the back booth)*: "In the back booth sits a man in a grey suit and a narrow tie, dressed like it's 1987. He glances up when anyone looks at him. He nods at just one of you."
 > 🗣 **SAY** *(the Broker — calm, in no hurry; only if the crew approaches)*: *"Not tonight. I'm not going anywhere."* — **that is all he says tonight.**
 > 🔒 **GM ONLY:** he is planting a location. The Broker is not a first-visit resource; **do not play this out further.** The deal comes later.
 
@@ -481,11 +483,11 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 > 🔊 **READ ALOUD (The Exit):**
 >
-> "When you emerge it is evening. You are miles away — on a pier over the water, the city skyline behind you, the smell of low tide and diesel. Behind you is a brick wall with a faded advertisement for cigarettes that hasn't been sold since 1973. It was always a brick wall. There is no railing. There is no sign. There never was, from this side.
+> "You come out into the evening, miles from where you started, on a pier over the water. The city skyline is behind you, and the air smells like low tide and diesel. At your back is a brick wall with a faded ad for cigarettes nobody has sold since 1973. No railing. No sign. From this side, there never was one.
 >
-> You do not know where the entrance is now. It knows where you are. You know what it cost to get there. You know that a piece of luggage has your name in a ledger somewhere underground and the entry is already accurate.
+> You don't know where the entrance is now. It knows where you are. Somewhere underground, a piece of luggage has your names in its ledger. The entry is already correct.
 >
-> The city looks the same as it did this morning. It is not."
+> The city looks the same as it did this morning. It isn't."
 
 > 🔒 **GM ONLY — WHAT THE CREW NOW KNOWS:**
 >
@@ -511,9 +513,9 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 ### Read Aloud (The Return)
 > 🔊 **READ ALOUD:**
-> "It is late when you get back. The shop is dark except for the lamp above the counter — someone left it on. Outside the window the rain has started again, different rain than this morning, quieter. The scanner station in the back hums.
+> "It's late when you get back. The shop is dark except for the lamp over the counter, which someone left on. It's raining again, quieter than this morning. The scanner station hums in the back.
 >
-> Consequence the cat has relocated to the top of the filing cabinet. She is asleep. She does not seem troubled by the evening's events. She has been in this business longer than any of you."
+> Consequence has moved to the top of the filing cabinet. She is asleep. Tonight doesn't seem to bother her. She has been in this business longer than any of you."
 → **If they took the thimble (not in a containment jar):** 🔊 **READ ALOUD:** *"Wherever you put the thimble, it is still warmer than it should be."*
 → **If they left it with Emmerich:** 🔊 **READ ALOUD:** *"The counter is empty: no receipt to file, nothing to log."*
 

@@ -39,7 +39,7 @@ At the end of every session, generate a **Session Cold Open** for the next sessi
 
 **Format:**
 ```
-> "[2–3 sentences. What the crew did last time — specific choices, not general events. Written in second person, dry noir voice. End on the thing they are carrying into this session.]"
+> "[2–3 sentences. What the crew did last time — specific choices, not general events. Written in second person, plain words, quiet unease voice. End on the thing they are carrying into this session.]"
 >
 > **Remember:**
 > * [One load-bearing fact — an NPC state, a clock position, a choice that will matter tonight]

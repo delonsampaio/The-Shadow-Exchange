@@ -36,6 +36,8 @@ Elias Thorne is a face the Mimic has worn for eleven years. The real Thorne is *
 
 ## Planted Tells — Seed In Order
 
+**State after S1 (played 2026-12-14): tells 1 and 2 PLANTED, not caught.** Thorne arrived at the stage door; the crew asked about "the brief" (the same Ministry order they hold) and about a second creature (the GM: such creatures sometimes stay together). Gerald hid from him. Nobody asked how he knew a name or a basement.
+
 **Tell 1 (Session 1 — debrief, when he arrives after the Surge):**
 Thorne uses one PC's first name before formal introductions have been made. He moves past it without correction.
 

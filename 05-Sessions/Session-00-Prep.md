@@ -56,7 +56,7 @@ runtime: "~2.5–3 hours"
 > - [ ] Note each PC's Vice, Friend, Rival, and **[Item: Cursed Heirloom]** as introduced.
 > - [ ] Review `03-NPCs/Active/Elias-Thorne.md` — he appears in Session 1. The Mimic face is confirmed.
 > - [ ] `04-Locations/Curios-and-Chronicles.md` open for the lair tour (it is the canon layout).
-> - [ ] **City name:** (A) leave unnamed — "the city" — industrial-noir style; or (B) name it at the table and write it here: `__________`. Either is correct. Use consistently. **Decided (GM, 2026-11-30): Brackwater** ("You can't dig in Brackwater. Six feet down, you hit water."); write it into the canon and the wiki after Session 0.
+> - [ ] **City name:** (A) leave unnamed — "the city" — plain industrial style; or (B) name it at the table and write it here: `__________`. Either is correct. Use consistently. **Decided (GM, 2026-11-30): Brackwater** ("You can't dig in Brackwater. Six feet down, you hit water."); write it into the canon and the wiki after Session 0.
 > - [ ] **Pronouns/GM voice in handouts:** keep neutral ("the GM").
 
 ---
@@ -67,11 +67,11 @@ runtime: "~2.5–3 hours"
 
 > 🔊 **READ ALOUD:**
 >
-> "The world is exactly as it appears — if you're not looking closely. Governments function. Cities run. People go to work. And somewhere in the gap between a gas leak and a missing person report, something inhuman gets quietly erased from the record.
+> "The world looks normal if you don't look closely. The government works, the city runs, people go to work. And now and then, something that isn't human is quietly removed from the records.
 >
-> That's the job. You are a small, underfunded monster-hunting firm. You take government contracts, you clean up the messes, and you make sure nobody sees what you saw. The Ministry calls you pest control. You let them.
+> That's the job. You run a small, broke monster-hunting firm. You take government contracts, clean up the messes and make sure nobody else sees what you saw. The Ministry calls you pest control. You let them.
 >
-> But you also keep what you find. Monster parts, supernatural items, things the Ministry says should be destroyed — you sell them instead, to a market the Ministry doesn't know exists. You are not the heroes the official story describes. You're something more interesting. Welcome to The Shadow Exchange."
+> You also keep some of what you find: monster parts and strange objects the Ministry says to destroy. You sell them to a market the Ministry doesn't know about. You aren't the heroes of the official story. You're something more interesting. Welcome to The Shadow Exchange."
 
 ---
 
@@ -131,9 +131,9 @@ runtime: "~2.5–3 hours"
 
 > 🔊 **READ ALOUD — PART 1:**
 >
-> "Let's look at your home. A narrow, three-story brick building squeezed between two glass-and-steel towers the city let through the old wall, like a relic of a forgotten century. It shouldn't exist. This is **Curios & Chronicles**.
+> "Let's look at your home. It's a narrow, three-story brick building squeezed between two glass towers that the city let through the old wall. It looks much too old to still be here. This is **Curios & Chronicles**.
 >
-> To any passerby: a struggling bookstore. Vanilla, old parchment, floor wax. A rotary phone. A half-knitted sweater. A sleeping cat named **Consequence**. It makes twenty dollars a day on purpose. That's the point.
+> From outside it looks like a struggling bookstore. Inside it smells of vanilla, old paper and floor wax. There's a rotary phone, a half-knitted sweater and a sleeping cat named **Consequence**. It makes twenty dollars a day on purpose. That's the point.
 >
 > It used to be a savings bank."
 
@@ -164,7 +164,7 @@ runtime: "~2.5–3 hours"
 
 > 🔊 **READ ALOUD — PART 2a (stop at the dash):**
 >
-> "In the back corner, near the Occult & Folklore section, behind a stack of moldering atlases, stands an old **Zoltar machine** — a glass-fronted booth the size of a phone box. Inside: a robed automaton with a painted beard, a turban, brass hands resting on a velvet pedestal where a deck of fortune cards used to be. One bent card is still stuck to the velvet; the lamp on top glows anyway, and nobody knows why. The rest of the cards are long gone. The machine has been unplugged at the wall for decades. It opens for one thing only: the right coins, in the right order — a code that only the people in this building know —"
+> "In the back corner, near the Occult & Folklore shelves, behind a pile of moldy atlases, stands an old **Zoltar machine**, a glass booth the size of a phone box. Inside is a robed mechanical man with a painted beard and a turban. His brass hands rest on a velvet stand where the fortune cards used to be. One bent card is still stuck to the velvet. The lamp on top is lit, and nobody knows why. The machine has been unplugged for decades. It opens for only one thing: the right coins in the right order, a code only the people in this building know —"
 
 > 🎭 **COMEDY BEAT — The Coin Code (🟢 — the table invents canon):**
 >
@@ -195,7 +195,7 @@ runtime: "~2.5–3 hours"
 >
 > *(Fill the bracket: **[the code]** = the coins and extras the table named, e.g. "say please".)*
 >
-> "The coins go into the slot, one after another — **[the code, in the table's order, including any spoken word]**. Zoltar's glass eyes flicker once, green; his head turns one degree to the left; and the wall behind him slides back with the heavy pneumatic hiss of a train door."
+> "The coins go into the slot, one after another — **[the code, in the table's order, including any spoken word]**. Zoltar's glass eyes flicker once, green; his head turns one degree to the left; and the wall behind him slides back with a loud hiss, like a train door."
 
 **→ GM MOVE: STOP.** Then swap the image.
 
@@ -207,17 +207,17 @@ runtime: "~2.5–3 hours"
 
 > 🔊 **READ ALOUD — PART 3 (the stair and the room; stop before the Scanner Station):**
 >
-> "Eleven iron steps down. The pneumatic door seals behind you and the bookshop is gone. Vanilla and old parchment, replaced by something colder — a chemical tang, the sort of clean you only smell in dental offices and morgues. Fluorescent panels click on overhead, one by one.
+> "Eleven iron steps lead down. The door hisses shut behind you and the bookshop is gone. The smell of old paper stops, and down here it smells cold and chemical, like a dentist's office or a morgue. The ceiling lights click on one at a time.
 >
-> Along the far wall, a bank of stainless steel drawers, each one inscribed with thin silver runes. Pull one open and the cold air that spills out is sharp enough to fog. Things that should be spoiling don't. The runes are why. This is where the perishables stay perishable for as long as you need them — months, sometimes, when the wall is closed."
+> Along the far wall is a row of steel drawers, each marked with thin silver runes. Open one and cold fog spills out. Things in there don't spoil, because of the runes. Perishable things can last for months when the wall is closed."
 
 ❓ **ASK THE TABLE** *(stop reading here; one quick answer)*: *"What's the first thing each of you does every morning when you come down these steps?"* ⏸ **REACTION STOP.**
 
 > 🔊 **READ ALOUD — PART 3, continued (the vault and the table):**
 >
-> "Beside the drawers, set into the brick: the old bank vault door, heavy as a small car, lined with lead, a row of small mirrors sunk flush into the front face. When it's closed and sealed, what's inside goes quiet — stops humming, stops calling, stops being on the kind of map the Ministry's scanners read. You have tested this. They drive past the building. They find nothing. The mirrors are not for looking at.
+> "Next to the drawers, set into the brick, is the old bank vault door, very heavy and lined with lead, with a row of small mirrors set into its face. When it's sealed, whatever is inside goes quiet. It stops humming, stops calling and stops showing up on the Ministry's scanners. You've tested it. They drive past and find nothing. The mirrors are not for looking at.
 >
-> Centered under the brightest light: a zinc-topped surgical table with leather straps bolted to the corners. The zinc is scratched in patterns that suggest something was very interested in getting up. The straps have stains that didn't quite come out. This is where you open things, put them back together, or coax them into giving up what's inside them. Some jobs take an hour. Some take a week."
+> Under the brightest light is a metal operating table with leather straps bolted to the corners. The metal is scratched, as if something tried very hard to get up. The straps have stains that never came out. This is where you open things up and find what's inside. Some jobs take an hour. Some take a week."
 
 > 🗣 **SAY** *(Anchors, once: the hunters' first rule; about 20 seconds)*: *"One thing everyone in this building knows. Every monster that passes as human is tied to one personal object, its **Anchor**: a locket, a collar, a keepsake. Take the Anchor and the disguise starts to fail, in hours, not days. Every Anchor belongs to somebody, and what you do with it is what this job is."*
 
@@ -254,13 +254,13 @@ runtime: "~2.5–3 hours"
 
 > 🔊 **READ ALOUD — PART 4 (Scanner Station only):**
 >
-> "Half-buried in cabling against the side wall, the Scanner Station — three modified shortwave radios on a rolling cart, each tuned to a different government frequency. They intercept Ministry bounty traffic before the public list updates, which is how you sometimes know who's about to be hunted before whoever's hunting them does. Beside them sits a fourth unit, older than the rest, with a single green lamp that has not been off in two years: the Resonance detector. It reaches about two blocks. There is a soft wash of static at all hours. You stopped hearing it months ago. It is always there."
+> "Against the side wall, tangled in cables, is the Scanner Station: three altered shortwave radios on a rolling cart, each tuned to a government channel. They pick up Ministry bounties before the public list does. Next to them is an older fourth box with one green lamp that hasn't gone off in two years. That's the Resonance detector, and it reaches about two blocks. There is always soft static. You stopped hearing it months ago."
 
 ❓ **ASK THE TABLE** *(stop reading here; one quick answer)*: *"Whose job is it to check that green lamp every morning, and what do they say when it's still on?"* ⏸ **REACTION STOP.**
 
 > 🔊 **READ ALOUD — PART 4, continued (the AM voice):**
 >
-> "On clear nights, between the official broadcasts, you can pick up a signal that sounds like it comes from very far away — you have never been able to triangulate it. A man broadcasts on AM without a call sign. His voice is flat, unhurried, slightly too close to the microphone — the voice of someone who has been talking for a long time and expects to keep talking. He reports locations. Not addresses — coordinates, landmarks, the kind of description that tells you where something is without naming what the something is. He is wrong about the cause. He is wrong about the history. He is never wrong about where. You have driven to three of his locations. You found something at all three. You have not been able to reach him to ask how he knows."
+> "On clear nights, between the official broadcasts, you can pick up a very faint signal. A man talks on AM radio and never gives a call sign. His voice is flat and slow, a bit too close to the microphone. He reports places: not addresses, but directions and landmarks that tell you where something is without saying what. He is wrong about the cause and wrong about the history. He is never wrong about where. You've driven to three of his places and found something at all three. You haven't been able to reach him to ask how he knows."
 
 > 🔒 **GM ONLY — PURPOSE:** the AM voice is **Aldric Voss**'s broadcast (he meets the crew in Session 2 only if they go to his workshop doorway). Never identify him tonight.
 
@@ -274,11 +274,11 @@ runtime: "~2.5–3 hours"
 
 > 🔊 **READ ALOUD — PART 5:**
 >
-> "On the back wall, a corkboard pinned with polaroids. Each one annotated in red marker — a date, a name, a cause of death that is not the cause of death the Ministry filed. Every hunt that has happened in this building's life is on that wall. Look at it before a job involving anything you have already faced; there is always something pinned there that makes the next one easier. An old instant camera hangs from a nail beside the board, a half-used film pack tucked behind it. The earliest photo is older than one of you. None of you put it there.
+> "On the back wall is a corkboard covered in polaroids. Each has red marker on it: a date, a name and a cause of death that isn't the one the Ministry filed. Every hunt this building has seen is up there. Check it before you face something again, because something pinned there will help. An old instant camera hangs on a nail beside it, with a half-used pack of film. The oldest photo is older than one of you. None of you put it there.
 >
 > ⏸ **PAUSE — "go" for the Journal paragraph.** **[IMAGE CUE: item-hunters-journal.png]** *(inline: fire it first, caption "The Hunter's Journal", then read on)*
 >
-> And near the surgical table, on a reading stand: an old leather-bound journal. Half the handwriting in it is yours. Half of it isn't. When you open it before a hunt, the people who came before you are still helping — some in pencil, some in pen, one of them in red ink, four years ago, in handwriting none of you recognize."
+> And on a stand near the table is an old leather journal. Half the handwriting is yours and half isn't. When you open it before a hunt, the people before you are still helping, some in pencil, some in pen, and one in red ink from four years ago that none of you recognize."
 
 > 🔒 **GM ONLY:** The Trophy Wall and the Journal each give **+1d Study** vs. a monster type they've already hunted. The red-ink entry is the **Architect** thread (a Long-Term Project can chase it). **Do not** say "Spoilage Clock" or "Detection Clock" — those words don't exist for the players yet.
 
@@ -414,7 +414,7 @@ The crew starts with the lair fixtures above and **Double Bookkeeping** *(custom
 **[IMAGE CUE: npc-consequence-push.png]** ✅ *(caption "Consequence"; she is mid-push on the Journal. It stays up for the whole Trial Run and the banner pops over it. The sleeping picture `npc-consequence.png` is held for Beat 5.)*
 > 🗣 **SAY:** *"Downstairs, the shop floor. Afternoon."*
 > 🔊 **READ ALOUD:**
-> "A customer is about to walk in — you can see the shape of them at the front window. And Consequence, from the counter, with the slow deliberation of a creature who has never once regretted anything, pushes the **Hunter's Journal** — left on the counter after this morning's stock-take — off the edge with one paw. It hits the floor. It falls open. It is open to a page that says, in a hand that is not yours, **DO NOT SHELVE THIS WHERE CUSTOMERS CAN SEE.** You have about ninety seconds."
+> "A customer is about to walk in; you can see them at the front window. Consequence is on the counter. She looks at you, and slowly pushes the **Hunter's Journal**, left out since this morning, off the edge with one paw. It hits the floor and falls open to a page that says, in handwriting that isn't yours, **DO NOT SHELVE THIS WHERE CUSTOMERS CAN SEE.** You have about ninety seconds."
 
 > 🎭 **COMEDY BEAT (🟢):** **[PLAYER SCREEN: banner "CONSEQUENCE!"]**
 > 🔊 **READ ALOUD:** "Consequence stares at the nearest one of you. She does not apologize."
@@ -463,7 +463,7 @@ The crew starts with the lair fixtures above and **Double Bookkeeping** *(custom
 **[IMAGE CUE: npc-consequence.png]** ✅ *(caption "Consequence"; show it ONLY if the answer is the counter, a stack of papers, or the default; the picture shows her asleep on an old catalog by a rainy window. For any other spot, `image: null` with caption "Closing Time".)*
 > 🔊 **READ ALOUD:**
 >
-> "It's late. The shop is closed. Consequence the cat is asleep on **[wherever the table said she is — make it the worst possible place; if nobody answered, use: the counter, on top of a 1962 mail-order catalog that has no business being there]**. The rotary phone has not rung. The kettle is cooling. From the back room, behind the Zoltar machine, the Scanner Station is humming on its own frequency — a quiet wash of static that you stopped noticing months ago.
+> "It's late and the shop is closed. Consequence is asleep on **[wherever the table said she is — make it the worst possible place; if nobody answered, use: the counter, on top of a 1962 mail-order catalog that has no business being there]**. The phone hasn't rung. The kettle is cooling. In the back, behind Zoltar, the Scanner Station is hissing quietly to itself.
 >
 > Tonight there is no envelope on the counter. Tomorrow there will be."
 

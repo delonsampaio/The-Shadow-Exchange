@@ -24,10 +24,10 @@ trauma: 0
 - Resolve 2 (Attune 1 / Command 0 / Consort 0 / Sway 1)
 
 Stress 0 / 9 · Trauma: none
-Harm: none · Armor / Heavy / Special: —
+Harm: Level 2 "wrenched bow arm" (healing clock 3 of 4: one more Recover finishes it) · XP: **Resolve 1/6**, **playbook 2/8** · Armor / Heavy / Special: —
 
 ## Special Abilities
-- **Saboteur** (Leech): when you Wreck, the work is much quieter than it should be and the damage is very well hidden from casual inspection.
+- **Physicker** (Leech): you can Tinker with bones, blood and bodily humours to treat wounds or stress, and you get +1d to healing treatment rolls. Healing yourself costs 2 Stress (SRD, Recover). *(GM ruling 2026-12-14: a one-time swap from **Saboteur**, allowed because the players are new. It is not a precedent.)*
 
 ## Items / Load
 Light 3 · Normal 5 · Heavy 6 (Load is taught in S1). With the crew's **Workshop**, he crafts at +1 quality (SRD *Crafting*); Alchemist or Artificer would be a natural first playbook advance (Playbook Training speeds it).

@@ -14,7 +14,7 @@ Every Anchor Item the crew has seized, destroyed, returned, or refused. Names. C
 
 | Date / Score | Victim | The Anchor Item | The Choice Made | Moral Consequence |
 | :--- | :--- | :--- | :--- | :--- |
-| *Session 1* | **[NPC: Merton (Barghest)]** | **[Item: Leather Dog Collar]** | [To be filled] | [To be filled] |
+| *Session 1* | **[NPC: Merton (Barghest)]** | **[Item: Leather Dog Collar]** | Handed to the Ministry with his file (4 Coin, Rep +2). The crew told Merton they knew where it could be mended: a lie. Collar destroyed on receipt; he is gone within hours. | The crew chose the paycheck and lied to a man who had just let them stay. Twice-Born standing stays 0 (nobody knows); −1 if it comes out. No Favor. |
 | *Session 2* | **[NPC: Emmerich]** | **[Item: Silver Thimble]** | [To be filled] | [Did we earn a Favor, Enmity, or Ambivalence?] |
 | *Session 3* | **[NPC: Mabel Ashby (wraith)]** | **[Item: Mabel's Knitting Needle]** | [To be filled] | [Extracted, told about Thomas, or left alone?] |
 

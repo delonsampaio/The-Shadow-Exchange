@@ -79,4 +79,4 @@ purpose: "Every secret: who knows, first clue, three or more clue routes, reveal
 ## C. Flags
 
 - **Fewer than three routes:** #18 (one image), #23, #24, #27 (third route only as PROPOSAL); #26 is single by design.
-- **Aldric's three contacts** (S1P §7): the S4+ AM fragments; Merton's collar at the Workshop with Aldric (S5–8, if Merton was spared) or a Scanner Station repair with him by S11 (if not); and the Radio Signal episode or a Workshop visit that ties him to the AM voice by S18.
+- **Aldric's three contacts** (S1P §7): the S4+ AM fragments; a Scanner Station repair with Aldric by S11 (the collar went to the Ministry in S1, so the Workshop collar payoff is dead); and the Radio Signal episode or a Workshop visit that ties him to the AM voice by S18.

@@ -22,7 +22,7 @@
 
     // Bump SAVE_VERSION whenever the INIT_* constants below are updated at end of session.
     // The dashboard auto-saves to this browser; a refresh will NOT lose state mid-session.
-    const SAVE_VERSION = 'S1-v1';
+    const SAVE_VERSION = 'S2-v1';
     try { Object.keys(localStorage).filter(k => k.startsWith('se_') && !k.startsWith('se_' + SAVE_VERSION + '_')).forEach(k => localStorage.removeItem(k)); } catch (e) {}   // drop old versions' saves
     function usePersist(key, init) {
       const k = 'se_' + SAVE_VERSION + '_' + key;
@@ -38,15 +38,15 @@
     // ─── Campaign Data ──────────────────────────────────────────────────────────
     // After each session, update the values below to reflect final session state.
 
-    const INIT_CREW = { heat: 0, coin: 0, rep: 0, wanted: 0, tier: 0, xp: 0, hold: false, favor: 0 };
+    const INIT_CREW = { heat: 0, coin: 3, rep: 2, wanted: 0, tier: 0, xp: 3, hold: false, favor: 0 };
     // Caps shown next to the crew numbers: Heat 9 (then +1 Wanted), Rep 12 (SRD), Twice-Born Favor 3 held, Coin = what the lair vault holds
     // (8 with the old bank vault; 16 after the second Vault box: House-Rules). Change coin here when the vault grows.
     const CAPS = { heat: 9, coin: 8, rep: 12, favor: 3 };
 
     const INIT_PCS = [
-      { id: 1, name: 'Owen "Null" O\'Callahan', role: 'Hound', stress: 0, harm: [0, 0, 0], trauma: 0, xp: 0, vice: 'Pleasure (dive bars, a joint and a drink)', purveyor: 'Tessa Kwon (dive by the Ring El yards)', heirloom: 'Scratched brass compass; clicks at night; "points at hungry things" (his belief)', pattern: 'The Echo', stage: 1, friend: 'Yennifer Rincón (Ministry records clerk)', rival: 'Gavin Rourke (Apex field contractor)' },
-      { id: 2, name: 'Johnny Cashew', role: 'Spider', stress: 0, harm: [0, 0, 0], trauma: 0, xp: 0, vice: 'Pleasure (hot dogs)', purveyor: 'The Hotdog King (stand)', heirloom: 'Shipping-company folder he can almost read', pattern: 'The Fading', stage: 1, friend: 'Rob Flavio (trucker; favourite contact)', rival: 'Hentry (creep; always knows where Johnny is)' },
-      { id: 3, name: 'Carl "Thatch" Thatcher', role: 'Leech', stress: 0, harm: [0, 0, 0], trauma: 0, xp: 0, vice: 'Pleasure (playing with his band)', purveyor: 'Shoot and Ladders (upstairs dive bar)', heirloom: 'Bow of the golden fiddle (fiddle in Ministry evidence)', pattern: 'The Persistence', stage: 1, friend: 'Jolly Fen (apothecary in his band)', rival: 'Daryl Vance (corpse scavenger; no relation)' },
+      { id: 1, name: 'Owen "Null" O\'Callahan', role: 'Hound', stress: 2, harm: [0, 1, 0], trauma: 0, xp: 4, vice: 'Pleasure (dive bars, a joint and a drink)', purveyor: 'Tessa Kwon (dive by the Ring El yards)', heirloom: 'Scratched brass compass; clicks at night; "points at hungry things" (his belief)', pattern: 'The Echo', stage: 1, friend: 'Yennifer Rincón (Ministry records clerk)', rival: 'Gavin Rourke (Apex field contractor)' },
+      { id: 2, name: 'Johnny Cashew', role: 'Spider', stress: 0, harm: [0, 0, 0], trauma: 0, xp: 5, vice: 'Pleasure (hot dogs)', purveyor: 'The Hotdog King (stand)', heirloom: 'Shipping-company folder he can almost read', pattern: 'The Fading', stage: 1, friend: 'Rob Flavio (trucker; favourite contact)', rival: 'Hentry (creep; always knows where Johnny is)' },
+      { id: 3, name: 'Carl "Thatch" Thatcher', role: 'Leech', stress: 0, harm: [2, 0, 0], trauma: 0, xp: 3, vice: 'Pleasure (playing with his band)', purveyor: 'Shoot and Ladders (upstairs dive bar)', heirloom: 'Bow of the golden fiddle (fiddle in Ministry evidence)', pattern: 'The Persistence', stage: 1, friend: 'Jolly Fen (apothecary in his band)', rival: 'Daryl Vance (corpse scavenger; no relation)' },
     ];
 
     const INIT_CLOCKS = [
@@ -70,6 +70,9 @@
       { id: 7, name: 'Gavin Rourke',   faction: 'Apex Aegis',  note: 'Owen\'s rival · field contractor · poaches buyers', status: 2 },
       { id: 8, name: 'Hentry',         faction: 'Civilian',    note: 'Johnny\'s rival · creep · always nearby', status: 2 },
       { id: 9, name: 'Daryl Vance',    faction: 'Civilian',    note: 'Thatch\'s rival · corpse scavenger · no relation', status: 2 },
+      { id: 10, name: 'Merton',        faction: 'Twice-Born',  note: 'Night watchman, Fairground Grand · believes the crew is getting his collar repaired; it went to the Ministry: gone within hours', status: 2 },
+      { id: 11, name: 'Bernard',       faction: 'Civilian',    note: 'Theater janitor · believes a coyote is loose · free alibi', status: 1 },
+      { id: 12, name: 'Gerald',        faction: 'Crew',        note: 'Kept by the firm (cohort) · human hands · hides from Thorne', status: 0 },
     ];
 
     const INIT_FACTIONS = [
@@ -78,18 +81,20 @@
       { id: 3, name: 'Twice-Born',   standing: 3 },
       { id: 4, name: 'Subway',       standing: 3 },
       { id: 5, name: 'Hunter Underground', standing: 4 },
-      { id: 6, name: 'Harrow & Sons',      standing: 2 },
+      { id: 6, name: 'Harrow & Sons',      standing: 1 },
       { id: 7, name: 'Castellan Retrieval', standing: 2 },
       { id: 8, name: 'Meridian Group',     standing: 2 },
     ];
 
     // Anchors the crew has touched. status index: 0 In Vault · 1 Active · 2 Seized · 3 Destroyed · 4 Returned · 5 Refused
-    const INIT_ANCHORS = [];
+    const INIT_ANCHORS = [
+      { id: 1, name: 'Leather Dog Collar (Merton)', status: 2, note: 'Collar + file to the Ministry; Merton told it is going for repair' },
+    ];
 
     // GM-SECRET: the nine Thorne tells (all planted) (see 05-Sessions/Campaign-Arc.md). state: 0 unplanted · 1 planted · 2 caught by players
     const INIT_TELLS = [
-      { id: 1, label: '1 · First name before intros (S1)', state: 0 },
-      { id: 2, label: '2 · "Your setup in the basement" (S1)', state: 0 },
+      { id: 1, label: '1 · First name before intros (S1)', state: 1 },
+      { id: 2, label: '2 · "Your setup in the basement" (S1)', state: 1 },
       { id: 3, label: '3 · Pause outside Emmerich’s (S2)', state: 0 },
       { id: 4, label: '4 · "Dropping by my office last Tuesday" (S2)', state: 0 },
       { id: 5, label: '5 · Knows about the pier / Subway (S3)', state: 0 },
@@ -112,21 +117,21 @@
       { id: 'pos',   label: 'Position  (S0)',                         state: 2 },
       { id: 'eff',   label: 'Effect  (S0)',                           state: 1 },
       { id: 'str',   label: 'Stress  (S0)',                           state: 1 },
-      { id: 'res',   label: 'Resistance  (S0 practice → S1)',                       state: 1 },
-      { id: 'fb',    label: 'Flashback  (S1)',                        state: 0 },
-      { id: 'devil', label: "Devil's Bargain  (S1)",                  state: 0 },
-      { id: 'vice',  label: 'Heat → Entanglement → Vice  (S1)',         state: 0 },
+      { id: 'res',   label: 'Resistance  (S0 practice → S1)',                       state: 2 },
+      { id: 'fb',    label: 'Flashback  (S1)',                        state: 1 },
+      { id: 'devil', label: "Devil's Bargain  (S1)",                  state: 1 },
+      { id: 'vice',  label: 'Heat → Entanglement → Vice  (S1)',         state: 1 },
       { id: 'group', label: 'Group Action  (S2)',                     state: 0 },
       { id: 'assist',label: 'Assist  (S2)',                           state: 0 },
       { id: 'favor', label: 'Twice-Born Favor  (S2)',                 state: 0 },
-      { id: 'ent',   label: 'Entanglements  (S1; reinforce S2–S3)',  state: 0 },
+      { id: 'ent',   label: 'Entanglements  (S1; reinforce S2–S3)',  state: 1 },
       { id: 'acq',   label: 'Acquire Assets  (S3)',                   state: 0 },
       { id: 'push',  label: 'Push Yourself  (S1/S3)',                 state: 0 },
-      { id: 'load',  label: 'Load (the standard kit)  (S1)',          state: 0 },
-      { id: 'clocks',label: 'Clocks (what they are)  (S1)',           state: 0 },
-      { id: 'xptally',label: 'XP tally (S1 close)',                   state: 0 },
-      { id: 'despxp',label: 'XP: Desperate + end tally  (S1)',        state: 0 },
-      { id: 'harm',  label: 'Harm levels  (when it happens)',         state: 0 },
+      { id: 'load',  label: 'Load (the standard kit)  (S1)',          state: 1 },
+      { id: 'clocks',label: 'Clocks (what they are)  (S1)',           state: 1 },
+      { id: 'xptally',label: 'XP tally (S1 close)',                   state: 1 },
+      { id: 'despxp',label: 'XP: Desperate + end tally  (S1)',        state: 1 },
+      { id: 'harm',  label: 'Harm levels  (when it happens)',         state: 1 },
     ];
     const TAUGHT_LABELS = ['—', 'Introduced', 'Understood'];
     const TAUGHT_CLS = [
@@ -137,21 +142,21 @@
 
     // Running gags & table-invented canon. counters/notes the GM bumps live.
     const INIT_GAGS = [
-      { id: 'cons', label: 'Consequence was on…',          note: 'S0: asleep on Johnny\'s ledgers (papers on the counter), not moving' },
-      { id: 'cov',  label: 'Cover stories invented',       note: '' },
-      { id: 'greta',label: 'Greta’s highest form no.',     note: '' },
+      { id: 'cons', label: 'Consequence was on…',          note: 'S0: asleep on Johnny\'s ledgers (papers on the counter), not moving · S1: asleep on the envelope\'s return-address window; moved one inch when Owen asked · TABLE CANON: she likes chin scratches, for a short time' },
+      { id: 'cov',  label: 'Cover stories invented',       note: 'S1: BUG\'N YOU pest control · Owen\'s old name tag: BAM KESTROL, Pest Control · the van wears a Bug\'n You magnet · Johnny told Bernard a COYOTE is loose' },
+      { id: 'greta',label: 'Greta’s highest form no.',     note: 'S1: Form 47-B(ii), specimen retained by the firm (Gerald)' },
       { id: 'ptol', label: 'PTOLEMY’s charges so far',     note: '' },
-      { id: 'zol',  label: 'Zoltar cards dropped',         note: 'S0: ENVELOPE / NOT GOOD NEWS / DAMP' },
-      { id: 'gerald', label: 'Gerald status',              note: '' },
+      { id: 'zol',  label: 'Zoltar cards dropped',         note: 'S0: ENVELOPE / NOT GOOD NEWS / DAMP · S1: A KINDNESS DONE AT MIDNIGHT IS STILL A KINDNESS' },
+      { id: 'gerald', label: 'Gerald status',              note: 'KEPT by the firm (cohort). Hands permanent. Calmed Merton during the Surge. The players know the hands came from the collar leak' },
       { id: 'nick',  label: 'PC nicknames',                 note: 'Owen = "Dragonfly" · Johnny = "Lurch" · Thatch = "Egghead"' },
       { id: 'city',  label: 'City canon (avoided district…)', note: 'Avoids the Overhang if it can (nosy neighbours; cliff-face houses worst), but takes jobs there when it must' },
       { id: 'rules', label: 'Wall of Rules claims',         note: 'Rule One is Owen\'s: a CELLAR, not a basement; never discussed. Rule Six unclaimed' },
-      { id: 'trophy',label: 'Trophy Wall (+1d Study types)', note: '+1d Study: Bee Swarm (Johnny\'s polaroid) · Ghosts · the Jersey Devil. History only, no +1d: a Doppelganger (hardest job)' },
+      { id: 'trophy',label: 'Trophy Wall (+1d Study types)', note: '+1d Study: Bee Swarm (Johnny\'s polaroid) · Ghosts · the Jersey Devil · Barghest (Merton, S1 polaroid). History only, no +1d: a Doppelganger (hardest job)' },
       { id: 'crewdef',label: 'Crew: reputation / ability / upgrade', note: 'Ambitious · Double Bookkeeping + Pack Rats · Training (Playbook), Workshop · Old City (Extraction) · Tier 0, weak hold, 0 Coin' },
       { id: 'coin',  label: 'Zoltar coin code',             note: 'A quarter, a dime, then a Canadian penny' },
       { id: 'lease', label: 'Lease theories',               note: 'The Ministry pays the rent (never confirm)' },
       { id: 'promises', label: 'Table promises (closing answers)', note: 'P1 Owen (why): nothing has inherent meaning, so keeping people safe and the worst things behind Zoltar is the only purpose · P2 Johnny (fear): that he will die and leave his wife and child alone · P3 Thatch (alone): turns the music up downstairs, plays, dances, sings · Table: nothing specific' },
-      { id: 'rent', label: 'Who says "we have rent"', note: '' },
+      { id: 'rent', label: 'Who says "we have rent"', note: 'S1: nobody said it' },
       { id: 'stalls',label: 'Stalls: investment opportunities (target 4+)', note: '' },
       { id: 'origin', label: 'How the crew met', note: 'Owen overheard Thatch talking Mothman at Shoot and Ladders; Thatch found the work on the dark web; Johnny answered an accountant job ad' },
       { id: 'morning', label: 'Morning rituals', note: 'Thatch: lunch in the far-right cold drawer, greets the green lamp · Owen: checks drawers / music low · Johnny: one look, back upstairs' },

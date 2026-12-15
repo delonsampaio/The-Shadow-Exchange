@@ -5,13 +5,15 @@ status: canon
 
 # Tone & Style — Quick Reference
 
-Industrial-occult noir with a *Supernatural* / *Scooby-Doo* funny bone. Quiet dread is the default register; gore, graphic violence and cursing are allowed when they serve the scene (GM, 2026-11-20). Moral ambiguity over melodrama. Tactile, sensory detail. Never breezy about the cover-up — but the people living in it are *allowed to be funny.* **Laugh, then land:** the joke comes right before the gut-punch. See `Comedy-Playbook.md` (comedy rules) and `04-Locations/The-Subway/Overview.md` (the first Subway visit is pure mystery — no jokes).
+Industrial-occult with quiet unease and a *Supernatural* / *Scooby-Doo* funny bone, written in plain words (no noir voice, GM 2026-12-08). Quiet unease is the default register; gore, graphic violence and cursing are allowed when they serve the scene (GM, 2026-11-20). Moral ambiguity over melodrama. Tactile, sensory detail. Never breezy about the cover-up — but the people living in it are *allowed to be funny.* **Laugh, then land:** the joke comes right before the gut-punch. See `Comedy-Playbook.md` (comedy rules) and `04-Locations/The-Subway/Overview.md` (the first Subway visit is pure mystery — no jokes).
 
 ## What it sounds like
 
-The Subway smells of damp concrete and something underneath it that isn't quite food. PTOLEMY's brass clasps click in patterns that translate, somehow. Rain streaks the dusty windows of a bookstore that takes in twenty dollars on purpose. A Ministry courier drops a damp manila envelope on the counter and walks out without speaking.
+The pump is unplugged, but the pressure needle is still moving. There is a cot in the corner, neatly made, and the blanket is still warm. A courier in grey drops a damp envelope on the counter and leaves without a word.
 
-Reach for: weather, smell, texture, the hum of bad fluorescent light, small mundane details that survive into supernatural moments. The body of a hunted Twice-Born wears a wedding ring. The Barghest's locker has a keychain photo of children long dead.
+That is the style: plain words, short sentences, real things, and one detail that is wrong. Don't explain it, and don't say it is creepy.
+
+Reach for: pipes, wiring, brick, bad fluorescent light, a smell, and small everyday details that carry on into supernatural moments. The body of a hunted Twice-Born wears a wedding ring. The Barghest's locker has a keychain photo of children long dead.
 
 ## What it does not sound like
 

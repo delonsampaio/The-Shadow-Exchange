@@ -30,7 +30,7 @@ runtime: "one or more sittings (nothing is cut)"
 
 ## Session Cold Open *(Session 2+)*
 *Player-facing only. Written from the public recap. The TV shows a short `recap` card ("Previously…") at the same time; Beat 1 clears it.*
-> 🔊 **READ ALOUD:** "[2–3 sentences in dry noir second person. End on what the crew carries into tonight.]"
+> 🔊 **READ ALOUD:** "[2–3 plain sentences in second person (no noir voice). End on what the crew carries into tonight.]"
 > 🔒 **GM ONLY — Remember** *(facts to keep in mind; never a planted tell)*: • {load-bearing fact} • {something they may have forgotten}
 > 🔒 **GM ONLY — fallback if the Cold Open was not generated:** read the recap card's lines aloud as the Cold Open.
 
@@ -38,16 +38,23 @@ runtime: "one or more sittings (nothing is cut)"
 
 ## Beat 1 — {Name}
 **[MUSIC CUE: music-….mp3]** *(inline — fire first; add **`once`** if the track must not loop)* **[IMAGE CUE: ….png]** *(caption "{place or name}"; with no picture: `image: null`, caption only)*
-*(Optional: `[PLAYER SCREEN: banner "…"]` on a punchline — clear it in the next beat's write, never the same turn; `[PLAYER SCREEN: card style contract/note/newspaper, title, lines]` for a document the players hold.)*
-> 🔊 **READ ALOUD:** "…"
-> 🗣 **SAY** *({voice})*: "…"
+*(Optional, never a pop-up banner: `[PLAYER SCREEN: card style contract/note/newspaper, title, lines]` for a document the players hold.)*
+> 🔊 **READ ALOUD:** "…" *(description only: room, object, person, arrival, reveal)*
 > 🎭 **COMEDY BEAT ({dial}):** one `READ ALOUD` block — what the NPC does and says. *(No acting directions.)*
-> 🗣 **SAY** *(context the question needs — one plain sentence)*: "…"
-> ❓ **ASK THE TABLE:** "…" *(one idea)*
-> ⏸ **REACTION STOP — next part depends on:** {what the table says/does}
-> → *if they {A}:* … · *if they {B}:* …
-> 🔒 **GM ONLY:** {resolution, clocks, example answer, what it seeds, what NOT to say}.
-> 🗣 **SAY** *(only the first time a clock appears on the TV; one line, Ladder card 17)*: *"{clock name}: when it fills, {what happens}."*
+
+🔒 **{NPC or action}** — {how they sound}; wants {…} *(knows / hides, if they can speak)*
+
+★ {first: a Devil's Bargain · a new clock in one line · why a clue matters} · **Say it exactly:** "…" *(only when the wording matters)*
+
+**If they →**
+- {say or do this, in a player's words} → {what happens, enough to run it}
+- {…} → {…}
+
+**Rolls:** {action} · {Position} / {Effect} · **6** … · **4–5** … · **1–3** … · resist: {attribute}
+
+**Exit:** {what comes next}
+
+> 🔒 **GM ONLY:** {what it seeds, what NOT to say}.
 
 **→ GM MOVE: STOP.** *(⏸ PAUSE — say "go" before Beat 2.)*
 

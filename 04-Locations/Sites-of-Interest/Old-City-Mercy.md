@@ -28,7 +28,7 @@ gm_secret: true
 * **Greta Fenn** can supply **Form 141-J (Unidentified Patient, Resonance-Adjacent)**: *"Room number, and the square footage of the room."*
 
 ## The scene (default beats, S6)
-1. 🔊 **READ ALOUD:** "The fourth floor is quiet in the way a library is quiet at closing. A trolley stops. A night nurse, then no one. Through the glass of Room 412 a man in a hospital gown sits upright, hands folded around nothing."
+1. 🔊 **READ ALOUD:** "The fourth floor is very quiet. A cart stops. A night nurse walks past, and then there's nobody. Through the window of Room 412 you see a man in a hospital gown sitting straight up, with his hands folded as if he's holding something. They're empty."
 2. 🗣 **SAY** *(Kemble)*: "He hums. It's the same four notes. I keep waiting for the fifth."
 3. ❓ **ASK:** "How do you get into Room 412?" ⏸ REACTION STOP. *(Then, after they are in:)* ❓ **ASK:** "What do you tell him?"
 4. **Restoring his memory:** needs the Anchor (the paper boat), a quiet hour, or the right word. A player rolls **Consort or Attune** (Risky / Standard, or Controlled with the boat): **4–5** a fragment, then panic; **6** he tells the crew what he saw.

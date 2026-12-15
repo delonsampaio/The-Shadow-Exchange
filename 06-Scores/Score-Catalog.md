@@ -13,7 +13,7 @@ last_updated: 2026-11-20
 ## A. Season 1 spine and mid-arc scores (Sessions 1–28)
 | S | Title | Arc | Target / premise | Choice (cost) | Thread planted | Dread | Status |
 |---|---|---|---|---|---|---|---|
-| 1 | The Standard Job | Pilot | Merton (Barghest) + Gerald | Collar: Ministry, return it, or Gland (kills him) | Thorne tells 1–2; Mara glimpse | 🟡🔴 | PREP |
+| 1 | The Standard Job | Pilot | Merton (Barghest) + Gerald | Collar: Ministry, return it, or Gland (kills him) | Thorne tells 1–2; Mara glimpse | 🟡🔴 | PLAYED (2026-12-07 and 2026-12-14): collar and file to the Ministry (a lie to Merton), Gerald kept; tells 1–2 planted; the courier glimpsed, not followed |
 | 2 | The Hollow Pedestrian | Pilot | Emmerich's thimble → first Subway | Seize, warn, or both | Tells 3–4; PTOLEMY; Cosma | 🟡🔴🔵 | PREP |
 | 3 | Tea and Consequences | Pilot | Mabel Ashby's needle | Extract, tell her about Thomas, or leave | Stalls = Apex; tell 5 | 🟢🔴 | PREP |
 | 4 | The Bounty That Wasn't | MA1 Paper Pipeline | Apex sweeps a job first; Harlan's diner debut; Stalls Holdings exposed on paper (he goes to ground) *(with the prep: add an out-of-town / diner street-scene table to `Improv-Kit.md` §1, batch 7 gap)* | — | Wall of the Missing; "ASK THE ARCHITECT" (one Study roll on the S0 red line) | 🟡 | PLAN |

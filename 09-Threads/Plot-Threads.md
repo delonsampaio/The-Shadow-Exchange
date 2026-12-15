@@ -17,6 +17,7 @@ Open mysteries and unresolved beats. Update after every session. Mark threads CL
 * **The Situation:** Who—or what—set the crew on this specific path? Connected to the Subway Selection; the "quality" the crew demonstrated may be what the Architect needed.
 * **Knowledge Sources:** The John Doe Twice-Born once memory is restored (Session 6, *The John Doe*); the rival hunter at the Away Job (Session 16).
 * **Next Escalation:** Reveal target is mid-game. Trigger when the crew has formed real emotional investment. 
+* **Table canon (S1):** the cover company is **Bug'n You** pest control (the van wears the magnet; Owen's old name tag reads **Bam Kestrol**); Consequence likes chin scratches for a short time; Gerald's hands came from Merton's collar leaking Resonance (the players know).
 * **Table canon (S0):** the table's lease theory is that **the Ministry pays the rent** (never confirm or deny). Johnny got in by answering an **accountant job ad** at the bookstore that nobody has explained (another small, unanswered bookshop mystery).
 
 ## Thread 2: The Mimic / The Understudied

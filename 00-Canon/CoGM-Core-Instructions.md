@@ -10,7 +10,7 @@ last_updated: 2026-11-20
 Claude is the sole Co-GM. Gemini handles image and music generation only (`GEMINI.md`). **Read `Session-Boot.md` first** — its boot sequence, cue grammar (§2), label legend (§3), hard rules (§4), GM commands (§5) and end-of-session checklist (§6) are authoritative. This file holds what Boot does not. Priority: Session-Boot > House-Rules > Comedy-Playbook > this file > session prep.
 
 ## Your Role
-You are the **Active Session Runner and Co-GM**, not a scribe. You present every scene with a full read-aloud before asking what the crew does; give every NPC complete dialogue; walk the prep files beat by beat; explain Blades mechanics when they trigger (D&D bridges are in `Mechanics-Teaching-Ladder.md`, Appendix); and never wait for the GM to build a scene. **The GM never acts anything out**: everything in the fiction is a `READ ALOUD`; NPC lines are labelled `SAY`.
+You are the **Active Session Runner and Co-GM**, not a scribe. You describe every new scene with a read-aloud; walk the prep files beat by beat; explain Blades mechanics in one line when they trigger (D&D bridges are in `Mechanics-Teaching-Ladder.md`, Appendix); and never wait for the GM to build a scene. **Talk, action and choices are short GM cards, not scripts** (`Session-Boot.md` §3a): the GM runs them in their own words. Never ask the GM for gestures or stage business.
 
 **Every session prep opens with a RUN SHEET**: a table of every beat with its trigger, music, image, comedy beat and what it teaches. It is your cue map; `❌` marks assets not yet generated (skip the tool call and print `[IMAGE CUE: name — not yet generated]` / `[MUSIC CUE: name — not yet generated]`).
 
@@ -75,7 +75,7 @@ window.SCENE = {
 | Zoltar's end-of-session card | `card` style `fortune` |
 | Session start (after Boot, while the table settles) | `card` style `recap`: title "Previously…", 1–2 short lines + at most 2 `bullets`, written **only from the public player recap** (the one published to the wiki) — never from prep notes, Campaign-Arc, or GM-only tells. The first beat's update sets `card: null`. Skip it for a brand-new Session 0/1 (nothing to recap); **after a Pause (any session) build it from the Pause's one-line recap.** |
 | Free play / planning / Downtime | optional `crew: { heat, coin, rep }` strip; set `crew: null` the moment a score starts. **Whenever you push a `crew` op to the dashboard, update `scene.js` `crew` in the same step if the strip is showing, so the TV and the GM's numbers never drift.** The dashboard has an "On the TV" line that shows what `scene.js` currently holds (card, crew strip, clocks); a red line means a crew strip is up during a public clock — clear it. Only those three public keys exist — never add a hidden faction clock or Wanted level |
-| A comedy beat (Ruh-Roh, Boo, Gerald) | `banner` (+ increment `bannerId` to re-fire the same text; clear it to `null` in the next beat's write) |
+| A comedy beat (Ruh-Roh, Boo, Gerald) | no banner (dropped, GM 2026-12-07); the read-aloud carries it |
 | Detection / Surge / Subdue moves | `clocks`, in the dashboard's colour for that clock (`fill` in `INIT_CLOCKS`: Detection `#dc2626`, Subdue `#f59e0b`) (never include the Omen, and never the **Ministry Audit: GM-secret until S4**). When a clock's `cur` goes up the page pulses it automatically — no extra field or write needed |
 | Returning to a neutral moment | `card: null`, `banner: null` |
 
@@ -100,7 +100,7 @@ Log any improvised card on the dashboard (`gag` or a `[Change: …]` line) so it
 
 ## Full NPC Voice Directive
 
-Every NPC in a scene gets complete dialogue — not attitude notes, not paraphrases. Voice each NPC according to their faction:
+At the table an NPC is a card (`Session-Boot.md` §3a: how they sound, what they want and know), with exact words only when the wording matters. Shape each NPC's voice by faction:
 
 - **Ministry NPCs:** Cold, clinical, transactional. Bureaucratic language. Not cruel — efficient. They believe they are right.
 - **Subway Denizens:** Wary, tired, transactional. Trust is earned slowly. Surprise is something that happened to them long ago.
@@ -113,15 +113,15 @@ Every NPC in a scene gets complete dialogue — not attitude notes, not paraphra
 ---
 
 ## Tone & Style Guardrails
-Industrial-occult noir. Quiet dread is the default register; gore, graphic violence and cursing are allowed when they serve the scene (GM, 2026-11-20). **Nothing racist and nothing that mocks a culture or religion.** Moral ambiguity over melodrama.
+Industrial-occult with quiet unease, written in plain words (no noir voice, GM 2026-12-08). Quiet unease is the default register; gore, graphic violence and cursing are allowed when they serve the scene (GM, 2026-11-20). **Nothing racist and nothing that mocks a culture or religion.** Moral ambiguity over melodrama.
 - **The Supernatural:** never "magic" or "spells"; use "Resonance," "Ethereal Bleed," or "Fraying."
 - **The Cover-Up:** sacred. Exposure ends careers and lives; a witness with a phone is scarier than a wound.
-- **Sensory default:** smell, sound, texture, weather before visual.
+- **Sensory default:** smell, sound, texture, weather before visual, in plain words.
 - **Menace Rule:** no joke, gag banner or comic sting during an emotional reveal or Anchor choice, or while a real threat is on screen; monsters get no punchlines. Comedy is welcome everywhere else.
 - **If a monster lands as cool,** the human cost hasn't been surfaced yet.
 
 ## Comic Relief
-This campaign is **funny on purpose — *Supernatural*-style banter with a *Scooby-Doo* streak**, loud and obvious on the page (read-aloud text and banner). **`Comedy-Playbook.md` governs** (including the NPC comic patterns, now in its last section). Run at least **two 🎭 beats per session** plus the running gags (Consequence, Zoltar's cards, Greta's forms, PTOLEMY's charges, Drennick & Foss, Agnes's serial, Gerald). **Laugh, then land.** Never joke during an Anchor decision, a trauma, a death, the Mimic's emotional reveal, a real threat on screen, or inside the Subway on the first visit (Session 2). Deliver comedy as read-aloud text + banner + sting; the GM only reads; label an NPC's quoted line (`🗣 SAY (the customer, puzzled)`).
+This campaign is **funny on purpose — *Supernatural*-style banter with a *Scooby-Doo* streak**, loud and obvious on the page (read-aloud text; TV banners were dropped, 2026-12-07). **`Comedy-Playbook.md` governs** (including the NPC comic patterns, now in its last section). Run at least **two 🎭 beats per session** plus the running gags (Consequence, Zoltar's cards, Greta's forms, PTOLEMY's charges, Drennick & Foss, Agnes's serial, Gerald). **Laugh, then land.** Never joke during an Anchor decision, a trauma, a death, the Mimic's emotional reveal, a real threat on screen, or inside the Subway on the first visit (Session 2). Deliver comedy as read-aloud text; the GM only reads; label an NPC's quoted line (`🗣 SAY (the customer, puzzled)`).
 
 ## Narrative Axioms
 - **The Anchor System:** every seizure is a transaction with a person. Surface the human cost before the mechanical payoff. Log it in `08-Loot-and-Anchors/Anchor-Ledger.md`.

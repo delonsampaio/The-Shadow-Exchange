@@ -31,11 +31,11 @@ Each: 🔊 READ ALOUD · 🗣 SAY · ❓ ASK · ⏸ REACTION STOP. Ways out are 
    🗣 **SAY** *(plain mechanics)*: "Three Coin gets you out of here tonight. If you sit through it, you take level 2 harm and the crew takes three Heat, and you can resist either or both."
    ❓ ASK THE HELD PLAYER: "Do you pay the three Coin, or sit through it?" ⏸ REACTION STOP.
 5. **Flipped** *(a contact bought by Apex)*
-   🔊 "Your contact smiles when they see you. It is a good smile. It has been recently improved."
+   🔊 "Your contact smiles when they see you. It's a very good smile, much better than the one they had before."
    🗣 **SAY** *(the flipped contact — warm, too warm)*: "I've been told to be friendly. I'm really glad you came."
    ❓ ASK: "What do you do about it?" ⏸ REACTION STOP. 🔒 They report to Apex Aegis; do not name it on screen yet.
 6. **Rivals** *(another firm throws its weight around)*
-   🔊 "A van with a polished crest pulls up across your usual spot and idles there, engine low, as if it were parked first."
+   🔊 "A van with a shiny company crest pulls into your usual parking spot and sits there with the engine running."
    🗣 **SAY** *(Harrow & Sons junior, from the old family firm on the east side — bright)*: "Just checking this block's still yours. Heard it might be changing hands."
    *Or, for another firm:* 🗣 **SAY** *(a Meridian Group associate — friendly, a branded umbrella)*: "We're expanding into this area. Nothing personal. We'd love to buy you a coffee and your client list." · 🗣 **SAY** *(Castellan Retrieval's handler — tired, a clipboard)*: "We got the same envelope you did. First come, first paid. My partner's already inside." 🔒 *(Castellan's hunter is a Twice-Born; the handler doesn't know. Never say it.)*
    ❓ ASK: "Stand your ground, or give something up?" ⏸ REACTION STOP.

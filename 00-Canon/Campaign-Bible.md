@@ -2,14 +2,14 @@
 entity_type: Core_Canon
 version: 5.0
 authority_level: absolute
-tone_profile: "Industrial-Occult Noir"
+tone_profile: "Industrial-occult, quiet unease, plain words"
 system: "Blades in the Dark (Modified)"
 last_updated: 2026-05-04
 ---
 
 # THE SHADOW EXCHANGE: Campaign Bible
 
-> **AI CORE AXIOM:** This is the primary source of truth. All improvisation must align with the "Quiet Dread" and "Industrial-Occult" tone defined here. There is no magic; there is only Resonance and Ethereal Mechanics.
+> **AI CORE AXIOM:** This is the primary source of truth. All improvisation must align with the "quiet unease" and "industrial-occult" tone defined here, in plain words. There is no magic; there is only Resonance and Ethereal Mechanics.
 
 ---
 

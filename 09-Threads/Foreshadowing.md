@@ -10,15 +10,15 @@ purpose: "Track narrative seeds planted but not yet resolved."
 
 ### Plant 1 — Thorne Knows the Name (Session 1)
 * **Seed:** Thorne greets the crew and uses one PC's first name before formal introductions. He moves past it without correction.
-* **Planted:** Session 1 (debrief, after the Surge)
+* **Planted:** Session 1 (debrief, after the Surge), played 2026-12-14
 * **Target Payoff:** Mimic reveal — "How did he know your name before you told him?"
-* **Status:** Dormant
+* **Status:** Planted, not caught
 
 ### Plant 2 — The Basement He Shouldn't Know (Session 1)
 * **Seed:** Thorne refers to "your setup in the basement" when discussing the Containment Suite. No Ministry liaison would know a licensed firm's private lair without a formal inspection on record.
-* **Planted:** Session 1 (Post-score debrief)
+* **Planted:** Session 1 (Post-score debrief), played 2026-12-14
 * **Target Payoff:** Mimic reveal — confirmation Thorne has been inside the shop without the crew's knowledge.
-* **Status:** Dormant
+* **Status:** Planted, not caught
 
 ### Plant 3 — The Pause Outside Emmerich's Shop (Session 2)
 * **Seed:** Walking past Emmerich's shop pre-score, Thorne pauses a half-second too long before looking away. He says he "heard it was a good shop." He has no Meridian connections in his cover story.
@@ -68,7 +68,7 @@ Every plant needs a payoff, and every payoff a plant at least two sessions earli
 | The vault mirrors ("not for looking at") | S0, `Curios-and-Chronicles.md` | **S13** *Do Not Look in the Vault*: they show the room from a PC's Table Promise, and Entry 47's writer behind the glass |
 | Rule Six's red hand, Entry 47's handwriting break | S0, lair file | S4 or S8: the same hand as the red-ink warning and "HE WENT BACK"; **S28**: his face on the pass-by train |
 | The rotary phone ringing twice at 3 a.m. | lair file | **S25** *Dead Air*: it rings three times and plays five seconds of tunnel wind |
-| Merton's cracked collar ("bring it down some time") | S1, S2 | **S5–S8 downtime** (if Merton was spared): a 6-segment Workshop clock with Aldric, who gives no name until S9 (`Living-Subway.md`), so the crew knows Aldric before S25 |
+| Merton's cracked collar ("bring it down some time") | S1, S2 | **Dead (S1, 2026-12-14): the collar went to the Ministry.** Aldric's first contact falls back to the Scanner Station repair by S11 (`Season-1-Plan.md` §7); the S2 Workshop line is only said if the collar was mended after all |
 | PTOLEMY's IOUs (two minutes of silence; a door for a double knock in the rain; the umbrella) | S2, S3 | **S25** (the silence, during an escape) and **S27** (someone knocks twice in the rain with a brass-clasp receipt) |
 | The sealed red-pin envelope on the Job Board | S2 | **S24**: it finally lifts; inside, the claim ticket for the shop's original lease at Wim's counter |
 | Job Board #2 ("someone asking about Line 0 above ground, no uniform") | S2 | **S8–S10**: Tamsin Solano, sleepwalking her old survey corners |

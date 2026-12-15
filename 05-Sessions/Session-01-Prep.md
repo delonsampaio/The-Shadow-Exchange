@@ -2,7 +2,7 @@
 entity_type: Session
 session_number: 1
 title: "The Standard Job"
-status: Prep
+status: Played (2026-12-07 and 2026-12-14)
 runtime: "~3 hours"
 goal: "Teach the Blades loop — Engagement → Action → Consequence → Resistance → Downtime — through a job that is funny on the way in and heartbreaking at the locker."
 mechanical_focus: "TEACH (four lessons): gear = Load + Flashback; Devil's Bargain + Clocks; Heat → Entanglement → Vice (the downtime sequence); XP (Desperate + the end-of-session tally). REINFORCE: Resistance (practised in S0), Position/Effect, Stress. DEFER to Session 2: Group Action. (See 00-Canon/Mechanics-Teaching-Ladder.md — max 4 new mechanics tonight.)"
@@ -10,13 +10,15 @@ mechanical_focus: "TEACH (four lessons): gear = Load + Flashback; Devil's Bargai
 
 # Session 1 — The Standard Job
 
+> 🃏 **Run Beat 8 to the Close from [`Session-01-Cards.md`](Session-01-Cards.md)** (card mode; built on what happened in sitting 1). Where the two differ, the cards win.
+
 > **Tone for tonight:** 🟡→🟢 on the way in (Gerald, the janitor, cover stories), 🔴 ZERO at the locker and the collar, 🟡 again at the debrief. See `00-Canon/Comedy-Playbook.md`.
 
 ---
 
 ## RUN SHEET (read this first)
 
-**Time budget (estimates; nothing is cut):** Cold open 5 → Free play 10 → Plan/Engagement 10 → Approach 10 → Theater 25 → Locker 10 → The Surge 30 → The Choice 15 → Thorne debrief 10 → Mara glimpse 3 → Downtime 35–45 (35 if the crew carries little Stress; incl. the Entanglement, 5) → Close: Zoltar + XP tally (per trigger, incl. crew XP) + polaroid + retro 20–25 (≈3 h 15 + slack; the fight path runs long, so plan a safe stop).
+**Time budget (estimates; nothing is cut):** Cold open 5 → Free play 10 → Plan/Engagement 10 → Approach 10 → Theater 25 → Locker 10 → The Surge 30 → The Choice 15 → Thorne debrief 10 → Mara glimpse 3 → Downtime 35–45 (35 if the crew carries little Stress; incl. the Entanglement, 5) → Close: Zoltar + XP tally (per trigger, incl. crew XP) + polaroid 15–20 (≈3 h 15 + slack; the fight path runs long, so plan a safe stop).
 🔒 **If they attack anyone (Thorne, Bernard, Gerald, the Councilman):** `05-Sessions/Lethal-Path-Quick-Table.md`. **Safe stops:** **Nothing is cut:** every beat is played in full. If the evening runs out, stop at one of these **safe stops**: run the short **pause** (a "To be continued" TV card, one line of recap for next time, and a `Night-Log.md` row), and the next sitting opens with a "Previously" card. **Zoltar's card, the XP tally and the Faction Turn happen only when the session itself is finished.** **Never end a night on a Choice, a reveal or an Anchor decision.** **(A)** after Plan & Gear, before the approach · **(B, last resort)** after the aftermath gags, before the Choice (never mid-Surge or at the locker plea; log Merton's state: down, held or soothed, the collar, the Surge and Subdue values; resume with one 🔴 READ ALOUD line of the stage, then the Beat 7 "go") · **(C)** after Beat 9 (Mara), before Downtime. Downtime Steps 1–5 are one unit (never pause between the Entanglement roll and Greta); the XP tally runs when the session finishes.
 
 | Beat | What | Trigger | 🎵 Music | 🖼 Image | 🎭 Comedy | Teaches |
@@ -51,7 +53,7 @@ mechanical_focus: "TEACH (four lessons): gear = Load + Flashback; Devil's Bargai
 > 🔒 **GM ONLY — how this works (one spec):** after Session 0 the Co-GM replaces the placeholder below with a short READ ALOUD that covers what the table decided (the coin code, the heirlooms, who found who) and ends on "Tonight there is no envelope. Tomorrow there will be." (It's tomorrow.), plus the two **Remember** bullets, which are read too. **The bullets must never prime a Mimic tell** (for example, "nobody says basement" sets up Tell 2): pick neutral facts. **If it was not generated:** read only the fallback below, with no bullets.
 >
 > 🔊 **READ ALOUD** *(generated 2026-11-30, after Session 0)*:
-> "Last time, you showed us the shop. A Hound from Lockwood who reads anything put in front of him and carries a compass that clicks at night. A Spider who answered an ad for a bookshop accountant and talks to every customer who walks in. A Leech who saw the Mothman one radio night, and kept the bow of a golden fiddle the Ministry never knew was missing. A quarter, a dime and a Canadian penny open Zoltar. The firm calls itself Ambitious and makes twenty dollars a day. Consequence fell asleep on Johnny's ledgers, and Zoltar dropped a card. Tonight there was no envelope. Tomorrow there would be.
+> "Last time, I showed you the shop. One of you is a Hound from Lockwood who reads anything put in front of him and carries a compass that clicks at night. One of you is a Spider who answered an ad for a bookshop accountant and talks to every customer who walks in. And one of you is a Leech whose radio started glitching one night, went out to check the antennas, and saw the Mothman. The same Leech kept the bow of a golden fiddle, and the Ministry never knew it was missing. A quarter, a dime and a Canadian penny open Zoltar. The firm calls itself Ambitious and makes twenty dollars a day. Consequence fell asleep on Johnny's ledgers, and Zoltar dropped a card. Tonight there was no envelope. Tomorrow there would be.
 >
 > It's tomorrow."
 >
@@ -97,9 +99,9 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 
 > 🔊 **READ ALOUD:**
 >
-> "It's raining. A steady, miserable drizzle streaking the perpetually dusty windows of **Curios & Chronicles**. Inside: old parchment, floor wax, tea on the hot plate. Out front it looks like a bookstore that makes twenty dollars a day — exactly what you want.
+> "It's raining, a steady drizzle running down the dusty windows of **Curios & Chronicles**. Inside it smells of old paper and floor wax, and there's tea on the hot plate. From the street it looks like a bookstore that makes twenty dollars a day, which is exactly what you want.
 >
-> The bell above the door chimes. A courier in a grey **Ministry** uniform drops a damp manila envelope on the counter without a word and walks back out into the rain."
+> The bell over the door rings. A courier in a grey **Ministry** uniform drops a damp envelope on the counter without a word and goes back out into the rain."
 
 **[MUSIC CUE: music-s01-envelope-drops.mp3]** *(fire on "go", **once**: a 45-second stinger that must not loop)*
 **[IMAGE CUE: item-s01-gerald-photo.png]** ✅ *(the grainy evidence print, caption "Evidence"; on the same "go", with the contract card over it, before the second read-aloud)*
@@ -107,7 +109,7 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 
 > 🔊 **READ ALOUD (continued):**
 >
-> "Inside the envelope: a grainy photograph of a local politician's dog — a bulldog sitting very upright, looking directly at the camera — except the dog has two human hands where its front paws should be. One of them is waving. Attached is a wanted poster. **PEST CONTROL AUTHORIZED.** Retrieval of biological anomaly required. Do not discuss with media. Do not engage civilians. Payout: minimal."
+> "Inside the envelope is a grainy photo of a local politician's dog, a bulldog sitting very straight and looking right at the camera. Instead of front paws it has two human hands. One of them is waving. There's also a wanted poster: **PEST CONTROL AUTHORIZED.** Retrieve the animal. Don't talk to the media. Don't involve the public. The pay is minimal."
 
 
 **[MUSIC CUE: music-bookshop-loop.mp3]** *(inline: fire it as this beat begins; the stinger has ended)*
@@ -205,12 +207,12 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 
 > 🔊 **READ ALOUD:**
 >
-> "The Fairground District at midnight: closed stalls, padlocked with chains that have been there so long they've rusted to the color of the wood. A carousel under canvas, the cover lashed down tight, one painted horse visible through a gap at the bottom — its expression hasn't changed since 1947. The smell is sugar and cold grease and something underneath both of those, older, like wet sawdust after a long season.
+> "The Fairground District at midnight is all closed stalls, locked with chains so old they've rusted. A carousel sits under a tied-down cover, with one painted horse showing through a gap. It smells of sugar, cold grease and something like wet sawdust.
 >
 > ⏸ **PAUSE — "go" for the second paragraph.**
 > **[IMAGE CUE: location-fairground-theater.png]** ✅ *(inline: fire it first, then read the second paragraph, the marquee; caption "The Fairground Grand"; it stays up through the "go on arrival" pause)*
 >
-> The street is empty. The empty street carries every footstep. At the far end of the block, the theater marquee is mostly dark — a few tubes still stutter magenta and amber, and the rest have been out long enough that nobody has noticed. At street level, a basement window glows pale cyan. It has glowed every night for eleven years."
+> The street is empty, and every footstep carries. At the end of the block, most of the theater sign is dark. A few tubes still flicker pink and orange. Down at the sidewalk, a basement window glows pale blue-green. It has glowed every night for eleven years."
 
 > ⏸ **PAUSE — "go" on arrival at the theater (Beat 4).**
 
@@ -247,9 +249,9 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 **[IMAGE CUE: location-theater-auditorium.png]** ✅ *(on the TV as the read-aloud begins, like every first entry to a location (GM decision 2026-11-21))*
 > 🔊 **READ ALOUD:**
 >
-> "The auditorium is the kind of dark that makes you turn your head trying to triangulate sound. Velvet seats breathe out decades of dust. Somewhere above the rigging, a pipe ticks as it cools. The stage is bare except for a ghost light — a single bare bulb on a stand — and it makes everything past ten feet a rumor.
+> "The auditorium is very dark, and it's hard to tell where sounds come from. The velvet seats are full of dust. A pipe ticks somewhere overhead. The only light is one bare bulb on a stand on the stage, and you can't see much past ten feet.
 >
-> On the left side of the stage as you face it, a door painted the same black as the wall is propped open with a brick. Warm air comes up the stairwell, carrying wet dog, cold coffee, and under both, old leather. Someone goes down there every night. The someone has not come back up yet."
+> On the left side of the stage, a black door is propped open with a brick. Warm air comes up the stairs, smelling of wet dog, cold coffee and old leather. Someone goes down there every night. They haven't come back up yet."
 
 ### Gerald — the Ruh-Roh
 *No music cue — the scene music keeps playing through the Ruh-Roh. (GM decision 2026-11-17: the sting clashed with the loop; the read-aloud carries the joke.)*
@@ -257,7 +259,7 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 
 > 🎭 **COMEDY BEAT — GERALD (🟢 FULL SCOOBY):**
 > 🔊 **READ ALOUD (the dread build-up; TV: caption "The basement stairs", no image):**
-> "At the bottom of the stairs, in the dark, something large is sitting on a stool. It is very still. It is *shaped* wrong — broad, hunched, sitting upright with great dignity. Whatever it is, it has been waiting for you. Slowly, it turns its head to look at you."
+> "At the bottom of the stairs, something big is sitting on a stool in the dark. It's very still and the *shape* is wrong: wide, hunched and sitting very upright. It has been waiting for you. Slowly, it turns its head."
 >
 > ⏸ **PAUSE — a beat of silence, then "go" for the flip** *(the Gerald image goes on the TV now)*.
 >
@@ -300,11 +302,11 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 
 > 🔊 **READ ALOUD:**
 >
-> "The padlock isn't even closed. Inside Locker 7: a work shirt on a wire hanger, a name patch stitched over the pocket (MERTON), pressed by someone who has pressed it many times. A thermos that smells like instant coffee. A paperback western with a bus ticket for a bookmark, still on page 112, as if for years. Inside the door, a keychain photograph behind a layer of plastic gone yellow with age: a woman and two children, squinting at a sun that set a century and a half ago.
+> "The padlock is open. Inside Locker 7 there's a work shirt on a wire hanger, neatly pressed, with a name patch that says MERTON. There's a thermos that smells of instant coffee, and a paperback western with a bus ticket marking page 112, which looks like it has been there for years. A small photo hangs inside the door in yellowed plastic: a woman and two children squinting into the sun, in clothes from a century and a half ago.
 >
-> Someone made it for him. Someone who knew exactly what he wanted to hold onto.
+> Someone made it for him, someone who knew what he wanted to hold onto.
 >
-> And on a nail beside it, where a man would hang his keys: a leather dog collar, worn soft and dark, its brass tag rubbed smooth. It is warm. It should not be warm."
+> And on a nail beside it, where you'd hang your keys, is a leather dog collar, soft and dark from wear, with a brass tag rubbed smooth. It is warm. It shouldn't be."
 
 ❓ **ASK THE TABLE:** *"What do you do?"* ⏸ **REACTION STOP — next part depends on:** their first action (Study the locker or the collar, take the collar, or leave it). **Do not joke.** Merton arrives **right after their first action** (see "Merton appears" below).
 > 🔒 **GM ONLY — if they Study the locker or the collar** *(Study; Controlled / Standard; this is the Study lesson on the Run Sheet)*: **6:** 🔊 *"There's a crack in the collar's leather beside the brass tag, glowing faintly from inside: it is failing. And on the back of the photograph, in faded ink, a year: 1852."* · **4–5:** 🔊 *"The collar is very old, and warm, and failing: a thin crack glows beside the brass tag."* · **1–3:** 🔊 *"Before you can look closer: footsteps in the corridor behind you."* · **Critical:** as 6, plus the Holy Weakness (Three Layers, below).
@@ -319,9 +321,7 @@ Councilman Pruitt's bulldog **Gerald** is boarded most nights at the Fairground 
 It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears behind them (he heard the nail). If no one takes it, he takes it down himself.
 
 ### Merton appears — as the man *(the human beat; added 2026-11-21)*
-**[IMAGE CUE: npc-merton-corridor.png]** ✅ *(**only if nobody has touched the collar**: it shows the collar still glowing on its nail. If a PC took it or handed it back, use `image: null`, caption "The corridor", until the reveal. On "Behind you, the corridor light catches a man…": Merton standing in the corridor, keys in one hand, the other empty, the open locker and the glowing collar behind him. It replaces the locker picture and is the "before" state of the reveal. `music-s01-mertons-locker` keeps playing.)*
-> 🔊 **READ ALOUD:**
-> *(Same opening in every branch:)* "Behind you, the corridor light catches a man in a gray security uniform, ironed to a razor's edge. Late fifties, a little stooped, a ring of keys in one hand. He stands very still, the way a man stands who has apologised to a lot of doors. 'Sorry,' he says."
+**[IMAGE CUE: npc-merton-corridor.png]** ✅ *(**only if nobody has touched the collar**: it shows the collar still glowing on its nail. If a PC took it or handed it back, use `image: null`, caption "The corridor", until the reveal. On "Behind you in the corridor stands a man in a gray security uniform, very neatly ironed. He's in his late fifties, a little stooped, with a ring of keys in one hand. He stands very still. 'Sorry,' he says."
 > → **A PC took the collar:** 🔊 **READ ALOUD** *"'I heard the nail.' His eyes go to your hands, and then, quickly, to the open locker, as if to check the photograph is still there."* 🗣 **SAY** *(Merton, tired, courteous)*: *"That one's mine, if you don't mind. It isn't a good night for it."*
 > → **Nobody took it:** 🔊 **READ ALOUD** *"He steps past you, lifts the collar from its nail himself, and holds it a moment. His eyes go to the open locker, as if to check the photograph is still there."* 🗣 **SAY** *(Merton, tired, courteous)*: *"It isn't a good night for company."*
 > → **A PC hands it back at once:** 🔊 **READ ALOUD** *"He takes it in both hands. The warmth in it does not change, and neither does the crack."* 🗣 **SAY** *(Merton)*: *"Thank you. It isn't enough, but thank you."* *(The Surge still starts: go straight to the transition below.)*
@@ -341,7 +341,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 
 > 🔊 **READ ALOUD:**
 >
-> "What he is now is taller than what he was. The shoulders of the night watchman have gone broad and wrong; the gray uniform has split along every seam. There is dog in it — the long jaw, the ears flat back, the eyes with too much light in them — and there is man in it, too, in the way he stands, and in the way he holds his hands out, like something he's about to be asked to give back. He is breathing through teeth that no longer fit a mouth, very slowly, the way you breathe when you're trying not to. Behind him, the locker he steadied himself on has a hand-shaped dent pressed into the steel.
+> "He is taller now. His shoulders are huge and bent, and the gray uniform has split at every seam. Part of him is dog: the long jaw, the flat ears, eyes that shine too much. Part of him is still a man, in how he stands and how he holds out his hands. He breathes slowly through teeth that don't fit his mouth, like someone trying hard to stay calm. The locker he leaned on has a dent in the steel shaped like a hand.
 >
 > 'You came for the collar,' he says. It is not a question."
 
@@ -450,7 +450,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 **[MUSIC CUE: music-s01-elias-thorne.mp3]** *(on "go")*
 
 > 🔊 **READ ALOUD:**
-> "The stage door opens on a man in a charcoal field coat, pressed underneath, rain on the shoulders and nowhere else. He takes in the room the way someone does who has seen worse rooms and is genuinely glad this one went well. He's carrying a clipboard he doesn't look at."
+> "The stage door opens, and a man in a charcoal field coat steps in. His shoulders are wet with rain, but the clothes under the coat are neatly pressed and dry. He looks around the room and seems glad it went well. He holds a clipboard he never looks at."
 
 > 🗣 **SAY** *(Thorne — warm, easy; to a PC he has not been introduced to)*: *"[PC first name]. Good, you're all still here. I'm the liaison on your contract tonight. I read the brief."* 🔒 **GM ONLY:** *(The "brief" is the Ministry pest-control order from the envelope: the crew can see he means the job. He arrives after the Choice; "I heard the van" explains it. **Do not say "basement" yet:** that word is Tell 2, and it means the crew's own shop.)*
 > ⏸ **REACTION STOP — next part depends on:** whether anyone notices he used a first name before introductions.
@@ -473,7 +473,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 
 > → **If they chose the Ministry for Gerald:** 🗣 **SAY** *(Thorne, easy)*: *"The Ministry will collect the dog in the morning. Leave him in the stage-door office."*
 > 🗣 **SAY** *(Thorne, warm, wrapping up; no new tell)*: *"Good night's work. Log it, get some sleep, and I'll be in touch."*
-> 🔊 **READ ALOUD:** "He nods to each of you in turn, tucks the clipboard under his arm, and goes out the way he came. The stage door swings shut behind him on its slow hinge. The theater is quiet again, except for the pipes."
+> 🔊 **READ ALOUD:** "He nods to each of you, tucks the clipboard under his arm and leaves the way he came. The stage door swings slowly shut. It's quiet again, except for the pipes."
 > ⏸ **PAUSE — "go" when the crew heads out.** *(After Mara, carry out Gerald's fate: see the end of Beat 9.)*
 
 ---
@@ -484,7 +484,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 > 🔒 **GM ONLY — music:** stop the music as they step into the alley (`fade-switch.sh stop`: a fade of under a second) and leave it silent through this beat; `music-bookshop-loop` returns at Downtime.
 
 > 🔊 **READ ALOUD (inline — on "go", as the crew reaches the stage door):**
-> "You reach the stage door. Through its glass: the alley, the rain thinner now, and a woman in a worn canvas jacket rounding the corner of the alley with a courier bag over her shoulder, looking down at a delivery slip. She looks up. She sees *something* — a shape on the far side of the glass, a sound that is not a sound — and stops. For one second her face is the face of someone who has just noticed a step that isn't there. Then she is walking again, faster, the slip crumpled in her fist."
+> "Through the little window in the stage door, you can see the alley and the back of your van. A woman with a courier bag comes around the corner, reading a delivery slip. She looks up at your window and stops. Something behind the glass has caught her eye. For a second she looks like she just missed a step. Then she walks off fast, crushing the slip in her fist."
 
 > ❓ **ASK THE TABLE:** *"What do you do?"* ⏸ **REACTION STOP.**
 
@@ -550,7 +550,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 > *(Greta's picture shows her just inside the shop door, rain on her coat, clipboard in hand: fire `npc-greta-fenn.png` with "Ah. You're real.", not before; the entry read-aloud runs over the shop picture.)*
 >
 > 🔊 **READ ALOUD:**
-> "The shop door opens and a woman in a Ministry-grey coat steps in, shaking rain off a clipboard. She looks at the three of you for a long moment, the way you'd look at a name you've only ever seen on paper."
+> "The shop door opens, and a woman in a grey Ministry coat comes in, shaking rain off a clipboard. She looks at the three of you for a long time, like she's matching faces to names on paper."
 >
 > 🗣 **SAY** *(Greta Fenn — dry, quietly delighted to finally have faces for the handwriting)*: *"Ah. You're real."*
 >
@@ -573,7 +573,7 @@ It hangs on the nail. If a PC takes it, **the moment they do**, Merton appears b
 ## Close
 **[IMAGE CUE: location-curios-exterior.png]** *(clears Greta)*
 > 🔊 **READ ALOUD:**
-> "The shop is quiet. Consequence is asleep on something that probably mattered. In the back, Zoltar's slot gives a small, apologetic *clunk.*"
+> "The shop is quiet. Consequence is asleep on something that was probably important. From the back, Zoltar's slot gives a small, apologetic *clunk.*"
 
 **[PLAYER SCREEN: card style `fortune`, "ZOLTAR SAYS" — "A KINDNESS DONE AT MIDNIGHT IS STILL A KINDNESS."]**
 > 🔊 **READ ALOUD:** "A card drops into the tray: **A KINDNESS DONE AT MIDNIGHT IS STILL A KINDNESS.**"

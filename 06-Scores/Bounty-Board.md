@@ -17,3 +17,12 @@ purpose: "The crew's view of the jobs on offer: in-fiction wording only. Rewritt
 * DO NOT DISCUSS WITH MEDIA
 * DO NOT ENGAGE CIVILIANS
 * PAYOUT: MINIMAL
+
+*(Done in Session 1: collar and file handed in, 4 Coin.)*
+
+### Ministry — Pest Control Order *(Session 2, Anchor Item Retrieval)*
+* ANCHOR ITEM RETRIEVAL
+* SUBJECT: EMMERICH (no first name on file)
+* LOCATION: THE MERIDIAN, SECOND FLOOR
+* ITEM: ONE SILVER THIMBLE, PRESUMED ANCHOR CLASS
+* PRIORITY: STANDARD · DO NOT DISTURB CIVILIAN ROUTINE

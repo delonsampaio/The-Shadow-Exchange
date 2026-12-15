@@ -23,7 +23,7 @@ trauma: 0
 - Resolve 2 (Attune 0 / Command 0 / Consort 2 / Sway 1)
 
 Stress 0 / 9 · Trauma: none
-Harm: none · Armor / Heavy / Special: —
+Harm: none · XP: **playbook 5/8** (2 from Train, 2 from calculation or conspiracy, 1 for helping decide to hand Merton over) · Armor / Heavy / Special: —
 
 ## Special Abilities
 - **Ghost Contract** (Spider): when you shake on a deal, you and your partner (human or otherwise) both bear a mark of your oath. If either breaks the contract, they take level 3 harm, "Cursed". *(🔒 Check it against Mabel's tea contract before S3, and remember the Crossroads Broker only ever nods: he never shakes hands before Arc IV.)*

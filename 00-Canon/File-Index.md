@@ -52,6 +52,10 @@ last_updated: 2026-11-28
 | Teaching Spoilage / Audit / Decay / XP / Trauma / Wanted (XP tally taught at S1; the rest S4+) | `00-Canon/Mechanics-Teaching-Ladder-S4-Plus.md` |
 | The hospital and Room 412 (S6, The John Doe) | `04-Locations/Sites-of-Interest/Old-City-Mercy.md` |
 | How far a real night gets / table pace (for sizing new preps) | `05-Sessions/Night-Log.md` |
+| Session 1, sitting 2, as cards (Thorne to the Close) | `05-Sessions/Session-01-Cards.md` |
+| Session 2 as cards | `05-Sessions/Session-02-Cards.md` |
+| Session 3 as cards | `05-Sessions/Session-03-Cards.md` |
+| Session 3 to-do list | `05-Sessions/Session-03-ToDo.md` |
 | What happened in a past session (GM-side recap, rulings, table answers) | `05-Sessions/Session-Logs/Session-NN-Log.md` (one per session, from S0); the players' version is `Session-NN-Recap.md` on their site |
 | "They fight to kill" (the same rules everywhere + a row per encounter) | `05-Sessions/Lethal-Path-Quick-Table.md` |
 | A missing hunter on Harlan's wall / a case from the Wall | `03-NPCs/Wall-of-the-Missing-Roster.md` |

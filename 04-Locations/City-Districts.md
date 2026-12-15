@@ -17,7 +17,7 @@ Five districts that matter for this campaign. Each has a sensory signature and a
 
 Narrow brick lots between glass-and-steel intruders. Streets built for horse carts. Gas lamps converted to electric and never fully convincing.
 
-**Sensory signature:** Wet brick, old paper, the specific silence of a street that was busy a hundred years ago. Sound echoes wrong — too many hard surfaces, too close.
+**Sensory signature:** Wet brick, old paper, and a quiet street that was busy a hundred years ago. Hard walls close together, so sound echoes oddly.
 
 **Key locations:** Curios & Chronicles. Ministry field office (six blocks east — plain door, no sign). *(Harlan Okafor's diner is outside the five districts — forty minutes out, at the city's edge; see the regional map in `11-Visuals/Living-Map.md`.)*
 

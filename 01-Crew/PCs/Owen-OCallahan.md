@@ -5,7 +5,7 @@ player: "Player 1 (plays remote)"
 playbook: "Hound"
 status: Active
 vice: "Pleasure"
-stress: 0
+stress: 2
 trauma: 0
 ---
 
@@ -22,8 +22,8 @@ trauma: 0
 - Prowess 2 (Finesse 1 / Prowl 1 / Skirmish 0 / Wreck 0)
 - Resolve 1 (Attune 0 / Command 0 / Consort 1 / Sway 0)
 
-Stress 0 / 9 · Trauma: none
-Harm: none · Armor / Heavy / Special: Focused (special armor)
+Stress 2 / 9 · Trauma: none
+Harm: Level 1 "clawed leg" (the bruised ribs healed in Downtime) · XP: **Insight 4/6** (2 from Desperate rolls, 2 from tracking and violence) · Armor / Heavy / Special: Focused (special armor)
 
 ## Special Abilities
 - **Focused** (Hound): expend special armor to resist a consequence of surprise or mental harm (fear, confusion, losing track of someone), or to push yourself for ranged combat or tracking.

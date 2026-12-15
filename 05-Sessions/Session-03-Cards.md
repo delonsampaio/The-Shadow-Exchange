@@ -1,0 +1,447 @@
+---
+entity_type: Session
+session_number: 3
+title: "Tea and Consequences — cards"
+status: Ready (cold open and carry-overs wait for the end of Session 2)
+purpose: "Card-mode run of Session-03-Prep.md. Rules in Session-Boot §3a. Run sheet, safe stops and background stay in the prep. GM-private except READ ALOUD. † = answer added by Claude, not in the prep."
+---
+
+# Session 3: cards
+
+**Tone:** the funniest one so far · **no jokes from "Why are you here?" onward** · never joke with the November 1991 jar.
+**Teach tonight:** Acquire Assets, Push Yourself, the Anchor Ledger.
+**Resistance:** offer it after **every** consequence tonight.
+**Safe stops:** after Acquire Assets, before the approach · after Agnes leaves (last resort; not if the 1991 jar opened) · after the choice's passage · after the Return, before downtime.
+**If they attack anyone:** `Lethal-Path-Quick-Table.md` (Mabel and Agnes: `g11F`).
+**Secret:** Stalls = Apex. Plant it, never explain it.
+
+**Carried in from Session 2** (fill after "end session"):
+- Emmerich and the thimble · Twice-Born standing and Favor (has anyone learned about Merton?)
+- Did they go down the stairs and come out at the pier? (changes `g5` and `g15`)
+- Who owes PTOLEMY · did they keep Pack Rats · Gerald · harm, Stress, Heat, Coin, Rep
+- Which Thorne tells were caught
+
+---
+
+## `g0` · Opening
+`[MUSIC CUE: music-bookshop-loop.mp3]` *(inline)* · TV `recap` card "Previously…"
+🔊 **READ ALOUD:** the Cold Open in `Session-03-Prep.md` *(written when Session 2 ends)*
+
+🔒 **BEFORE THE ENVELOPE**
+- Emmerich unravelled → 🔊 "A folded card has been pushed under the shop door. It says: *We noted the choice. We always do.*" Cosma does not appear tonight
+- 🔒 Audit ticked: say nothing; Greta only asks about the square footage again (`g2`)
+- The shop clock is still four minutes slow every morning. Never explain it
+
+---
+
+## `gs` · Second Subway visit (only if they ask to go back)
+🔒 **If they never went down in Session 2:** this is their first visit: **no jokes**; run Session 2 cards `g8a`–`g12` instead of this (skip the Drennick and Foss chase lines).
+
+**Getting in:** somewhere quiet and out of sight; no roll. Where do they go? A green railing is there. Never while Apex or the Ministry watch.
+`[MUSIC CUE: music-subway-loop.mp3]` · `[IMAGE CUE: location-subway-main-hall.png]` caption "Line 0"
+
+**Seized the thimble** → 🔊 "The talking stops in a circle around you." No Cosma tonight; PTOLEMY charges each of them twice.
+
+**Pick what fits**
+- **Cosma's coat:** 🔊 "Cosma pulls a 1987 train timetable out of one pocket." **Exactly:** "For exactly this." 🔊 "It doesn't come up. Later, another pocket has something that does."
+- **Announcement, exactly:** "Passenger [name]: your train is delayed."
+- **The café:** 🔊 "A tiny coffee bar sits under an arch. The man behind it hands a coffee to a woman in a grey coat. She takes it in both hands. She has no mouth." 🔒 He is Dev; no name until he gives it
+- **Officer Bram:** 🔊 "A stone gargoyle sits on a pillar with a notebook and a hat that's too small." **Exactly:** "Loitering with intent. I have views."
+- **PTOLEMY's second charge, exactly,** one each: "The ledger charges you: the name of your first pet, and the pet's opinion of you." · "…the exact sound you make when you laugh at something you shouldn't." · "…the weight of your grudges, in pounds." · "…a promise to return a borrowed umbrella to someone you haven't met."
+
+**If they →**
+- try to board a train → 🔊 "The red platform is empty. The departure board ticks."
+- go to the workshop or job board → as Session 2 `g11` (the repairman is never named)
+- find the man in the back booth → one nod, no deal
+- ask for help or news → give one rumour, or a Favor spend; it costs something
+
+**Exit:** 🔊 "The turnstile lets you out somewhere different every time." Roll 1 die: 1 a pier · 2 a laundromat at 3 am · 3 a cemetery gate · 4 behind a closed theater · 5 a bus shelter (the bus doesn't stop) · 6 their own front door. Then cue `location-curios-exterior.png`.
+
+---
+
+## `g1` · The envelope
+`[IMAGE CUE: location-curios-exterior.png]` caption "Curios & Chronicles"
+🔊 **READ ALOUD:** "The envelope this time is delivered by a man in a new coat that doesn't fit him. He works for a property developer named Renwick Stalls. He hands you a business card with two phone numbers on it, and neither one is Mr. Stalls'. Inside the envelope is a Ministry Haunting Removal Authorization, Form 88-D, already signed."
+`[PLAYER SCREEN: card style contract, title "FORM 88-D — HAUNTING REMOVAL AUTHORIZATION"]` "PROPERTY: late-Victorian townhouse" · "SUBJECT: M. ASHBY, 14 CALLOWAY ST" · "LAST RECORDED HABITATION: 1991" · "ANCHOR ITEM: ONE SILVER KNITTING NEEDLE, WORN IN SUBJECT'S HAIR" · "PAYOUT: STANDARD EXTRACTION RATE" · "+2 COIN IF CLEARED BEFORE END OF MONTH"
+
+---
+
+## `g2` · Greta is already here
+TV `card:null`
+🔊 **READ ALOUD:** "Greta Fenn is already in the building. She's in the reading chair with the shop's half-knitted sweater in her lap, knitting it. She has been waiting."
+
+🔒 **GRETA** — dry, unhurried
+★ **Exactly:** "I have a copy of Form 88-D with two additional pages the envelope version doesn't have. I need initials on the additional pages."
+★ **Exactly:** "Also: you left 'approximate square footage of premises' blank on last week's form. I brought a fresh copy."
+★ 🔊 "The sweater is longer than it was."
+★ Who is going to tell her about that form?
+
+**If they →**
+- read the extra pages → money from selling the house goes to **STALLS HOLDINGS LLC**. The name means nothing to them yet
+- Study the pages → the sale contract is dated **before** the haunting complaint
+- ask "Who is Stalls Holdings?" → "It's on the form." She doesn't know more †
+- refuse to initial → she waits, knitting; still no → she leaves the pages on the counter and the job goes ahead †
+
+★ **Then, in your words:** Stalls will meet them this afternoon if they want the pitch. The form only covers removal; what happens to the needle after is their business.
+**Exit:** meet Stalls (`g3`) or get ready (`g4`).
+
+---
+
+## `g3` · Stalls's pitch (only if they take the meeting)
+`[IMAGE CUE: npc-renwick-stalls.png]` caption "A coffee shop" · `card:null`
+🔊 **READ ALOUD:** "A nervous man in an expensive coat that's a size too big is already at the table. He has two cups in front of him and doesn't seem to know which one is his. He stands, sits, and stands again."
+
+🔒 **STALLS** — eager, sweaty, talks too fast; wants the house empty **soon**
+- Work in "investment opportunity" as often as you can (4 or more)
+- **Exactly:** "The property is — it's not haunted. It's **encumbered.**"
+- 🔒 He doesn't know what Apex does. He knows it pays
+
+**If they →**
+- ask who his investor is → **exactly:** "A holding structure. A very professional holding structure. Don't write that down."
+- ask for the investor's name → **exactly:** "Stalls Holdings."
+- ask why the hurry → his buyer wants it by the end of the month †
+- ask why the sale is dated before the complaint → "Standard due diligence." He drinks from the wrong cup †
+- ask whose numbers are on the card → "An answering service. And legal." †
+- ask about Mrs. Ashby → he has never been past the front hall †
+- ask for more money → he can't; it's all "structured" †
+
+---
+
+## `g4` · Get ready: Acquire Assets
+🔒 **SAY IT ONCE** (new tonight, in your words)
+- One of you can **Acquire an Asset**: borrowed gear, a service or records for this job. Tonight is a free practice; normally it costs a downtime activity
+- **Dice:** Tier 0. With Pack Rats roll **1 die**; without it, 2 dice keep the lowest. A friend helping: +1 die
+- **Result is the quality:** 1–3 shoddy (below 0) · 4–5 quality 0 · 6 quality 1 · crit quality 2. 1 Coin afterwards raises it one step. Below the quality needed, they don't get it
+
+| What they might get | Quality needed | What it does |
+|---|---|---|
+| Resonance dampener | 0 | muffles ghost activity in a small area; Mabel asks where they got it |
+| Salt barrier kit (seals a doorway) | 0 | keeps a wraith back; she has opinions about salt on her floors |
+| **Parish records** | 1 | marriage, her death in 1986, **Thomas died 1991** (opens the Thomas option) |
+| Photo from 1952 | 1 | a rosebush Thomas planted by the porch; it is gone now (Mabel won't say why; studied, it hints at the Thomas option) |
+
+- **Helpers (+1 die):** Greta, who is right there, or a PC's Friend (Yennifer, Owen's records clerk, for records or the photo)
+- Bombs, poisons or alchemicals → allowed, but **+2 Heat**
+
+*(Safe stop here.)*
+
+---
+
+## `g5` · The approach
+`[MUSIC CUE: music-ashby-approach.mp3]` **once** · `[IMAGE CUE: map-city-s03.png]` caption "Old City → The Overhang" (`card:null`; if they never used the pier: `image:null` and the same caption, because the map shows the pier)
+- ★ Is Gerald coming? (if kept)
+- 🔒 The Overhang is the district the firm avoids (their own Session 0 choice). Agnes is its nosy witness; no separate roll
+
+Then **"go"** on arrival.
+
+---
+
+## `g6` · The house
+`[IMAGE CUE: location-ashby-exterior.png]` caption "14 Calloway Street"
+🔊 **READ ALOUD:** "Most of the houses on this street have been updated. The Ashby house hasn't. Someone still trims the ivy. A light is on in the upper right window. The front path was swept recently."
+
+🔒 **THE WAY IN** (say the plan and the line; the rest is yours)
+
+| Plan | In a line | Effect | 🔒 What happens |
+|---|---|---|---|
+| Walk in | up the path to the front door | Standard | she has set out biscuits; she knows why they came |
+| Breach and clear | fast and loud | Standard | on a bad roll: three steps in, every light goes out |
+| Watch first | look before you go | Standard | a neighbour may notice |
+
+- One detail for the plan, then everyone picks Light, Normal or Heavy
+- **Engagement:** 1 die; +1 for a detail that hits a weak point or a Friend; −1 tangled plan (0 dice = 2 dice keep the lowest). 6 Controlled · 4–5 Risky · 1–3 Desperate · crit past the first obstacle
+- Stuck → offer: knock anyway · friendliest one leads · one goes round the back. Still won't choose → walk in, Controlled / Standard
+
+**Watch first** → one Survey or Study roll at that Position
+- **6** 🔊 "Through the front window you can see a clock on the mantel. It says 11:47. So does the wall clock behind it, and so does the one on the stove. The curtains move when you look straight at them, and stop when you look at the window. A dry teacup sits on the porch railing. It wasn't there this morning."
+- **4–5** the same line, and a curtain twitches across the street: Detection +1
+- **1–3** the front door swings open before they see anything → `g7`
+
+**If they →**
+- ask the neighbour across the street → she isn't surprised, and says so
+- bring Gerald → in his boots and jacket nobody stares; without them: Detection +1 †
+- attack on sight → `g11F`
+
+🔒 **Detection:** four segments; show it at the first tick; full = Drennick and Foss knock (`gx`).
+
+---
+
+## `g7` · The door
+🔊 **READ ALOUD:** "The front door is unlocked. It opens before anyone knocks. There is no one behind it. Every clock you can see in the hall reads 11:47."
+🔒 On "breach": their hand reaches for the lock and it is already open. · Flashbacks are open from here.
+★ **Exactly,** from upstairs, unhurried: "I'll be down in a moment. Put the kettle on."
+
+---
+
+## `g8` · Mabel
+`[MUSIC CUE: music-ashby-interior.mp3]` (keep it even in a fight) · `[IMAGE CUE: location-ashby-interior.png]` caption "Inside", then `[IMAGE CUE: npc-mabel-ashby-alive.png]` caption "Mrs. Ashby" as she comes down
+🔊 **READ ALOUD:** "She comes downstairs. She is about seventy, in a cardigan, with a thin silver needle holding up her hair. She doesn't look at the steps; she knows every one. She looks at the three of you like a teacher who has had worse classes."
+
+🔒 **MABEL ASHBY** — brisk, dry, a schoolteacher; not a monster, not a joke
+- **Hides:** she knows she is dead (1986), and that Thomas died (1991). She'll face it when she is ready
+- Knits the whole time (other needles; the one in her hair stays)
+- Moves things they put down to somewhere awkward · walks through anyone in her way: "Excuse me." · asks pointed questions about their gear
+- On any **1–3** in this house she saw it coming. She says nothing. She just looks
+
+★ **Exactly:** "You're younger than I expected. The last ones they sent were older. Terrible posture. Sit down."
+
+**If they →**
+- sit → 🔊 "Mabel nods once, as if you passed a small test."
+- stay standing → 🔊 "Mabel looks at your shoulders and gives a long, disappointed sigh."
+- say they're here to remove her → "After tea." †
+- ask if she lives alone, or about Thomas → she looks toward the kitchen: "I am waiting. There is a difference." †
+- tell her Thomas is dead → she stops knitting: "Sit down first." Go to `g11` when they're ready †
+- ask how long she has lived here → "Forty years." Which forty she doesn't say †
+- snatch the needle from her hair → Finesse · Desperate / Limited · 1 XP; if they get it, that is taking it by force (`g11F`) †
+- attack → `g11F`, no more comedy
+
+---
+
+## `gP` · Push and bargains (keep beside you in the house)
+★ **First risky or desperate roll, before they roll:** **Push Yourself**: 2 Stress for +1 die **or** +1 effect (4 Stress for both), or to act despite a harm that would stop you.
+🔒 The push die and a bargain die **don't stack**. A push for effect can go with a bargain die. **Assist** (+1 die, the helper takes 1 Stress) stacks with either.
+
+**Devil's Bargains** (offer one, before they roll; they decide first)
+- The dampener goes to full power and every stopped clock starts running backwards
+- (sneaking) Mabel comments on you, only you, for the rest of the scene
+- (jars) one jar opens, and I pick which
+- (drank her tea) she holds you to it: when she asks why you're here, you can't lie †
+
+---
+
+## `g9a` · Tea and inspection
+🎭 🔊 **READ ALOUD:** "Mabel offers tea. The kettle clicks on by itself. Then she walks down the line of you, knitting in hand, like a drill sergeant, scoring your posture out of ten. 'Six,' she tells the first. 'Four.' And to the last: 'Whatever you're doing with your shoulders is a two.'"
+★ Have them score each other. Who gets the lowest?
+★ 🔊 "She gives the lowest scorer a biscuit." **Exactly:** "For your blood sugar."
+
+**If they →**
+- drink the tea → it's good; now they've sat at her table, which she treats as a promise
+- ask who turned the kettle on → she asks about their posture
+- (Johnny) offers his hand on a deal → she shakes it: **Ghost Contract** binds them both (break it: Level 3 harm "Cursed"). Tea alone is not a handshake †
+
+🔒 Rule Six on the Wall at home: *Do not trust anything that offers you tea.* If nobody remembers, remind them after the first sip.
+
+---
+
+## `g9b` · The fake haunting
+🎭 🔊 **READ ALOUD:** "Mabel decides you should be scared. It is her house, and there are *standards.* The lights dim. A door rattles. She floats halfway through the wall and gives a long, flat ghost moan that lasts four whole seconds. In the middle of it, in her normal voice, she says: 'Stand up straight, please.' Then she goes back to haunting."
+★ Does anyone want to moan back?
+**If they** panic → she apologises and offers biscuits. **If they** attack → `g11F`.
+
+---
+
+## `g9c` · Looking around
+🔊 **READ ALOUD:** "Mabel settles back into her knitting. The needles click. The parlour, the hall clocks and the kitchen are all open to you."
+🔒 What does each of them do? Risky / Standard unless it's clearly safer or worse. **Ghosts are on their Trophy Wall: +1 die to Study her.**
+
+| They do | 6 | 4–5 | 1–3 |
+|---|---|---|---|
+| Kitchen or upstairs (Prowl, Finesse) | 🔊 "In the kitchen there's a cabinet marked PRIVATE. Nobody has touched it." → `g10` | find it, bump a jar: **one opens** | 🔊 "Mabel is already standing in the kitchen doorway." **Exactly:** "Looking for the spoons?" A jar opens |
+| Keep her talking (Consort, Sway) | she says Thomas hasn't come down for tea lately (+1 die later toward the Thomas option) | she pours them tea | their voice carries outside: Detection +1 |
+| Look at clocks, needle, photos (Study, Attune) | 🔊 "Every clock stopped at the same minute. In this cold house, the needle in her hair is warm." | 🔊 "The needle in her hair is warmer than anything else here." | she walks through them. **Exactly:** "Excuse me." Level 1 harm "Chilled" (resist: Resolve) |
+
+A **crit** on Study or Attune opens the Thomas option.
+
+---
+
+## `g10` · The Grief Jars
+`[IMAGE CUE: item-grief-jars.png]` caption "The kitchen cabinet"
+🔊 **READ ALOUD:** "A kitchen cabinet is labelled **PRIVATE** in firm capital letters. Inside are dozens of small glass jars with handwritten labels: *Tuesday, 1978. Thomas's birthday, the good one. The argument about the curtains — I was right. March. November, 1991 — the quiet one.* Each is sealed with wax. The jars are warm."
+
+🔒 Never open one for them: a die or their choice does it. Read only the one that opens.
+- **Tuesday, 1978** 🔊 "A kitchen. Someone is singing badly in the next room. Something is burning a little, and nobody minds. You feel completely happy."
+- **Thomas's birthday** 🔊 "He doesn't like the cake. You know he doesn't. He eats three pieces anyway. You don't talk about it. You never have to."
+- **The curtains** 🔊 "You are right about the curtains. They do look better on the east window. You aren't in the memory. Only the curtains are."
+- **November, 1991** 🔊 "A kitchen. The kettle is on. A chair is pulled out from the table, as if someone just got up, with a man's coat folded over the back. The front door closes. It is the last morning anyone else lived here. Thomas is gone, and she has been making his tea ever since."
+- **March** 🔊 "Rain on the kitchen window. Two mugs by the sink. Nobody speaks, because nobody needs to." †
+
+★ After any jar, from another room, **exactly:** "Put that back."
+
+**The hum** (only after Tuesday or the birthday; **never** after November)
+🎭 🔊 "You find you're humming a flat, cheerful, wrong tune, and you can't stop."
+- Want to hum it, or say what it sounds like? (their choice) · **Exactly,** Mabel: "He never did get the second verse." · no game effect
+- 🔒 Never bring it up during the choice or a fight. If they tell her about Thomas, the tune stays with that PC
+
+**Exit:** once a jar has opened, or after about ten minutes in the house → Agnes.
+
+---
+
+## `g10b` · Agnes
+`[MUSIC CUE: music-comic-interlude.mp3]` · `[IMAGE CUE: npc-agnes-pell.png]` caption "A visitor"
+🔊 **READ ALOUD:** "Someone knocks at the front door." **Exactly,** Mabel, not looking up: "That'll be Agnes." What do they do about the door?
+- head her off → 🔊 "Mabel opens the front door herself." **Exactly:** "Don't be silly, Agnes, come in."
+- hide for the whole visit → group Prowl, Risky / Standard: success, she never sees them and tells Mabel about the serial while they listen; 1–3, she spots one of them †
+
+🔊 **READ ALOUD:** "Agnes Pell comes in carrying a big pot of leek and potato soup, still hot. She brought her own ladle. She puts it on the counter without asking and says she is staying twenty minutes."
+
+🔒 **AGNES** — warm, cheerful, notices nothing; the soup is good
+★ **Exactly:** "I've read about you, you know. In the **Brass Lantern Irregulars.** One of you has — what is it — 'a jaw like a butcher's slab.' I won't say which."
+- She quotes the serial with total confidence and every detail wrong ("the one with the beard wields a sword made of moonlight")
+- Who does the serial think each of them is? Let them argue; she is thrilled with the wrong one
+- 🔒 Saw them → Detection +1, and Heat counts it later. Never saw them → neither
+- 🔒 The serial comes back every session; one day a detail is right
+
+**If they →**
+- ask about Mabel → "Forty years of Thursdays. She never changes." †
+- try to rush her out → she serves the soup first †
+- ask where she got the story → a weekly penny-dreadful; she lends them an issue †
+- (Gerald is there) → she takes him for a character in the serial †
+- threaten or hurt her → `g11F`
+
+★ **To end it:** Mabel, **exactly:** "Agnes. Not a good time." Agnes: "You look peaky." 🔊 "In the doorway light, Mabel does look pale. Agnes leaves, and promises to be back next Thursday."
+**Exit:** stop the comic music, let it go quiet → the choice.
+*(Safe stop only if you must, and never if the 1991 jar opened. Resume with 🔊 "The house is quiet. Every clock reads 11:47. Mabel stands in the kitchen doorway with the teapot.")*
+
+---
+
+## `g11` · The choice — no jokes
+`[MUSIC CUE: music-s01-the-choice.mp3]` **once** · `[IMAGE CUE: npc-mabel-ashby-alive.png]` caption "Mrs. Ashby" · clear the clocks (`clocks: []`)
+
+★ **Exactly,** a pot of tea in her hands: "Why are you here?"
+- they lie or stall → **exactly:** "I know why you're here. I made the kettle first."
+
+🔒 **Ask openly what they do.** Make the human cost plain, in your words, before any money: without the needle she fades. **Keep the table to yourself**; if they're stuck, offer the choices, cost first. Offer the third **only if** they have the parish records, the November jar or a crit on Study or Attune.
+
+| Choice | Cost | Pays | What follows |
+|---|---|---|---|
+| **Take the needle** | she fades over a few minutes and doesn't fight | 4 Coin (+2 before month end), Rep +2 | Form 88-D done; jars they found can be taken |
+| **Leave her** | she stays; she sees them to the door | 2 Coin, Rep +2 | Stalls rings with 17 questions (+1 Heat) |
+| **Tell her about Thomas** | no Ministry pay; the needle stays | 0 Coin, Rep +2 | **Twice-Born +1 and +1 Favor** (if standing is below 0, from the thimble or Merton: +1 standing only); the jars are theirs |
+
+- Ask about Thomas without the proof → Study, Risky / Standard, to piece it together from the jars (+1 die if she mentioned him or they studied the 1952 photo †)
+- Keep the needle off the books (**Double Bookkeeping**): Sway · 6 clean · 4–5 Audit +1 · 1–3 Audit +1 and hand it in. Mabel still fades †
+- Told her, then try to hand in the cold needle → it's an ordinary needle now; Greta won't pay on it †
+- Leaving with a jar in a pocket → she asks for it back at the door †
+- 🔒 Record it on the **Anchor Ledger**, and say so: every one of these choices gets written down
+
+**Read only the matching one**
+- **Needle** → `[IMAGE CUE: npc-mabel-ashby-wraith.png]` caption "Mrs. Ashby" 🔊 "She stands by the chair near the window and folds her hands. The needle slides out of her hair. It is warm, much warmer than it should be. Her knitting slips off its needles, and she doesn't look down. You can see light through her. Each time you look, there is less of her."
+- **Thomas** → 🔊 "'I know,' she says, very quietly. 'I've known for a long time.' She waits a moment. 'He was terrible at curtains, you know. Completely wrong about curtains.' She takes the needle out of her hair and sets it on the table. She smiles. Then she isn't there. The needle is cold now. It is just a needle. On the kitchen cabinet there is a note in firm capital letters: FOR YOU." Then `image:null`, caption "The Ashby House" (or `item-mabel-knitting-needle.png`)
+- **Leave** → 🔊 "She sees you to the door. She offers biscuits for the road. She has already wrapped them."
+
+*(Safe stop after the passage.)*
+
+---
+
+## `g11F` · If they fight (Mabel or Agnes)
+- Blows pass through Mabel. Needle: Limited · salt or iron: Standard
+- She turns cold: their roll is **Desperate (1 XP)**, she does **Level 1 cold harm** (resist: Resolve). 🔊 "The room gets very cold. Her cardigan stops moving. She looks at you and doesn't blink." **Exactly:** "Sit. Down."
+- Taking the needle by force counts as taking it; the Twice-Born hear (**−1**), and so does Agnes
+- Agnes hurt → +2 Heat, Detection +2, Mabel turns on them. If she dies, that +2 is the kill: don't add it again at downtime
+- Offer once: there are other ways out
+
+---
+
+## `gx` · Drennick and Foss (only if it gets loud or Detection fills)
+TV `image:null`, caption "Compliance"
+🔊 **READ ALOUD:** "A knock at the door. Two people in dark coats stand on the porch, halfway through a sentence."
+**Exactly:** Drennick: "—it's braised, Foss." · Foss: "It's **wet.**"
+🔊 "They don't stop when they see you. They finish the point first. Then they look around."
+**Exactly,** Foss: "Unlicensed extraction. Calloway Street. Residential." Who talks to them?
+
+**If they →**
+- talk → Consort or Sway · Risky / Standard · 6 they leave · 4–5 they leave, "we'll be in touch" · 1–3 they call it in, +1 Heat †
+- show the signed Form 88-D → the talk roll is **Controlled**; they have never heard of Stalls Holdings †
+- fight → Skirmish Desperate / Limited (armour) · 1 XP · their blows Level 2 harm (resist: Prowess) · a kill: +2 Heat, Apex −2, Cleaners later
+- stall → Drennick brings the beet back up
+
+---
+
+## `g12` · Home
+`[MUSIC CUE: music-bookshop-loop.mp3]` · `[IMAGE CUE: location-curios-exterior.png]` · `clocks: []`
+🔊 **READ ALOUD:** "You are back at the shop. The lamp is on. Consequence is on the counter, sitting right on the envelope from Renwick Stalls. She is awake, so something in the room must need watching."
+Then one:
+- took the needle → 🔊 "The needle is in an evidence bag. The house on Calloway Street is dark. Next Thursday, Agnes Pell will knock with soup, and the Thursday after that. One day she will work out what the quiet means."
+- told her → 🔊 "The needle isn't with you. The house on Calloway Street is dark. Next Thursday, Agnes Pell will knock with soup, and the Thursday after that. One day she will work out what the quiet means."
+- left her → 🔊 "Back at the house on the hill, a lamp is still on in the upper right window. Next Thursday, Agnes Pell will bring soup."
+
+★ Someone drank the tea → who adds the tally under Rule Six?
+*(Safe stop here, before downtime.)*
+
+---
+
+## `g13` · Pay, Heat, trouble
+🔒 **PAY** as in the choice table. **Jars** (if theirs): sell for 4 Coin (no activity needed), or keep: +1 die on Consort or Attune with ghosts. The vault holds 8 Coin; anything over is spent or shared out before the next job
+🔒 **HEAT:** quiet 0 · Agnes or a neighbour saw them 2 · Drennick and Foss came 4 · then +1 the Overhang · +2 if anyone died (0 with Death Veil) · +1 if they left her · at war with anyone: +1. At 9: Wanted +1, Heat clears, the rest rolls over
+
+★ **Entanglement now, before activities:** Wanted 0 = 2 dice keep the lowest; Wanted 1+ = that many dice, take the highest. Column = current Heat.
+
+| Roll | Heat 0–3 | Heat 4–5 | Heat 6+ |
+|---|---|---|---|
+| 1–3 | Gerald trouble (if kept), else a friend picked up | Questioning (Agnes is asked about them) | Interrogation |
+| 4–5 | Rivals | Reprisals (Agnes's street gets "inspected") | Show of Force |
+| 6 | quiet night (Cooperation if a faction is at +3) | Show of Force (an Apex van on Calloway Street) | Arrest |
+
+The trouble itself can't be resisted; harm or Heat inside it can. Never Demonic Notice tonight; never bring Mabel back as a scary ghost. Unquiet Dead only if the needle was taken by force. Opening lines: `Entanglement-and-Complication-Cues.md`. 🔒 Ministry results tick the Audit silently, never past 3.
+
+**Ways out**
+- **Gerald trouble:** lose 1 Rep · discipline him · take it from whoever he wronged
+- **Friend picked up** (a player names who; never a protected character): pay 1 Coin, or fortune roll (2 dice): 1–3 +2 Heat · 4–5 they take Level 2 harm · 6 they say nothing
+- **Rivals** (Harrow, Castellan Tier 1 · Meridian Group 2): pay 1 Rep or 1 Coin per Tier, or stand up to them: −1 status
+- **Questioning:** pay 2 Coin, or fortune roll (2 dice): 1–3 +2 Heat · 4–5 +1 Heat · 6 nothing
+- **Interrogation:** pay 3 Coin, or Level 2 harm and +3 Heat (each can be resisted)
+- **Reprisals** (Apex Tier 4 · Ministry 5): pay 1 Rep and 1 Coin per Tier, let it happen, or fight back
+- **Unquiet Dead:** hire help (Acquire Asset) or deal with it themselves
+- **Cooperation:** do the favour, or lose 1 Rep per Tier of the friend, or 1 status
+- **Show of Force:** with no claims, the lair is threatened (lose 1 hold), or go to war (−3 status)
+- **Arrest:** pay Coin equal to Wanted + 3, hand someone over (clears Heat; Wanted −1 only if convicted), or evade
+
+---
+
+## `g13a` · Downtime activities
+🔒 **TWO EACH** — extras 1 Coin or 1 Rep (only 1 each if at war)
+- **Vice:** roll your lowest attribute, clear Stress equal to the highest die (Owen 1 die · Johnny 2 · Thatch 2). Clear more than you had → overindulge: attract trouble · brag (+2 Heat) · vanish a few weeks · get cut off
+- **Recover:** healer rolls onto a 4-part clock (1–3: 1 · 4–5: 2 · 6: 3 · crit: 5); full = every harm down one level, extra ticks carry over. Jolly Fen can treat (2 dice). No healer: 1 Stress, 2 dice keep the lowest. New harm wipes the clock
+- **Reduce Heat:** action roll; clears 1 / 2 / 3 / crit 5
+- **Long-Term Project:** marks 1 / 2 / 3 / crit 5
+- **Train:** 1 XP on an attribute or playbook track, not the firm's (2 on the playbook track), once per track
+- **Acquire Asset:** as tonight, but now it uses an activity
+- A friend or contact helping: +1 die. After any roll, 1 Coin raises the result one step
+
+---
+
+## `g14` · Greta, the window, the clock
+`[IMAGE CUE: npc-greta-fenn.png]` caption "Greta Fenn" after her first line
+- **Took the needle** → 🔊 "Greta files Form 88-D and gives you back the shop's half-knitted sweater. It is finished. It has three sleeves." **Exactly:** "The pattern was ambiguous."
+- **Told her or left her** → 🔊 "Greta puts a form on the counter: Form 31, Incomplete Engagement." (Told her: "Subject Departed, Voluntary" · left her: "Spectral Subject Declined Removal.") **Exactly:** "Who had the tea?"
+
+**Only if someone looks out the window:** 🔊 "Across the street, a woman in a worn canvas jacket sits on a step with a notebook. She looks up at the shop, then at you, then leaves." Followed → she has already turned the corner † · 🔒 Mara; never named, face never shown.
+
+🔵 **The clock** 🔊 "One of you notices the shop clock. It didn't just run slow this morning. It stopped at 11:47 last night. It's going again now. Nobody touched it."
+- ask how they know → the Scanner Station's overnight printout stops at 11:47 and starts again †
+🔒 Omen +1 (secret). Never explain it.
+
+---
+
+## `g15` · Thorne calls
+TV `image:null`, caption "The bookshop"
+🔊 **READ ALOUD:** "The rotary phone rings." Who answers? After his first line, change the caption to "Thorne's call".
+
+🔒 **THORNE** — warm, easy
+★ **Exactly:** "I heard about the Ashby house. Whatever you decided, I hope it was kind to the neighbors." (Took the needle: "Heard you cleared the Ashby house. Well done.")
+★ **Tell 5, exactly** (pick one):
+- came out at the pier: "And I hear you made it back from the eastern pier all right, after the Meridian."
+- already told him about the pier on the last call: "Nothing down there but the old drainage tunnels."
+- never went down the stairs: "Funny how Drennick and Foss lost you in a brick dead end off the Meridian."
+
+🔒 Nobody told him any of that.
+
+**If they →**
+- let it pass → "Good night, then." `tell 5 planted`
+- ask how he knows → "It was in the Meridian report." (for the tunnels line: "Every old harbour map shows them." †) `tell 5 caught`
+- ask about Stalls Holdings → "Doesn't ring a bell. Developers come and go." †
+
+🔊 "The line clicks off."
+
+---
+
+## `g16` · Close
+`[PLAYER SCREEN: card style fortune, "ZOLTAR SAYS", "THE DEAD ARE POLITE. THE LIVING ARE NOT. SEE, THURSDAY."]`
+🔊 **READ ALOUD:** "From the back of the shop comes a small, apologetic *clunk.* A card drops into the tray: **THE DEAD ARE POLITE. THE LIVING ARE NOT. SEE, THURSDAY.**"
+
+🔒 **XP** — 1 if it happened, 2 if a lot
+- Each player: (1) playbook trigger: Owen tracking or violence · Johnny calculation or conspiracy · Thatch technical skill or mayhem · (2) showed beliefs, drives, heritage or background · (3) struggled with vice or trauma (just indulging doesn't count unless they overindulged)
+- Firm: did what the firm is for (a quiet ending counts) · took on something above its station · built its reputation · showed what kind of firm it is
+- A full track: attribute (6) one action dot · playbook (8) a new ability · firm (8) a crew ability or two upgrades, and each character gets Tier + 2 stash. First time one fills, explain advancement then
+
+**Exit:** `end session`.

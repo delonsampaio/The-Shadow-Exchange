@@ -36,7 +36,7 @@ Create `The-Shadow-Exchange/Public-Wiki/Session-Recaps/Session-NN-Recap.md` from
 - **Mechanical Outcomes** — Coin, Heat, Rep, only clocks the GM has shown on the TV by name; *never* the Omen, Subway Decay or the tells.
 - **Open Questions** — only things the *players* are wondering. **No answers.**
 - **Who You Met** — one sentence each, from the crew's perspective.
-- Tone: dry noir, with the funny parts left funny (only the funny parts that actually happened this session).
+- Tone: plain words with a quiet unease (no noir voice, GM 2026-12-08), with the funny parts left funny (only the funny parts that actually happened this session).
 
 ### 2. Spoiler check (mandatory)
 Before copying anything to the wiki, scan for these and **remove** them:

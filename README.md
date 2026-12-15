@@ -1,7 +1,7 @@
 ---
 campaign: The Shadow Exchange
 system: Blades in the Dark / Forged in the Dark
-tone: industrial-occult noir — quiet dread, moral ambiguity
+tone: industrial-occult — quiet unease, moral ambiguity, plain words
 ---
 
 # The Shadow Exchange — Project Index
