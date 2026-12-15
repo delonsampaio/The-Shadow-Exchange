@@ -14,7 +14,9 @@ This page ranks **second** in the priority order, right after `Session-Boot.md` 
 |---|---|---|
 | Crew start | **Weak hold, 0 Coin** | Strong hold, 2 Coin |
 | Lair Coin storage | **8 Coin**: the old bank vault counts as one Vault upgrade box (the second box, 16 Coin, is a normal upgrade) (GM decision 2026-11-28) | 4 Coin; Vault upgrade 8, then 16 |
+| Coin carried | Each PC may carry up to **4 Coin** (SRD); the vault holds 8; extra is spent, shared or stashed before the next score (GM, 2026-12-14) | same |
 | Gerald | Counts as the crew's **cohort** (a "house rule" in the same sense) | n/a |
+| Rivals (Entanglement) | An in-fiction answer such as showing the paperwork counts as "standing up to them" (−1 status); a firm already at the −2 floor loses nothing more (GM, 2026-12-14) | SRD: lose 1 status |
 | Resistance | The Co-GM **offers it after every consequence through Session 3** ("You can resist that: want to?"); after that the players call for it themselves | player's choice |
 | Twice-Born Favor | Earned by protecting Twice-Born; **max 3 held**; spend on Safe Harbor, Rare Items or Lore | n/a |
 | Double Bookkeeping | Crew ability: fudge Ministry paperwork to skim an Anchor, Relic or Biological | n/a |
@@ -37,7 +39,7 @@ Players roll every action and resistance roll. **The GM never rolls against the 
 1. **Ten-minute envelope.** The contract card is on the TV within ten minutes of the start.
 2. **Two-minute decision clock.** After five minutes of planning the Co-GM offers three options; at minute eight the GM reads: "Two minutes, then we go with whatever's on top."
 3. **Every PC rolls in the key scene.** Point the next complication at whoever has rolled least.
-4. **One big reveal per session.** A second reveal becomes the next session's cold open.
+4. **At most one big reveal per session, and often none** (GM, 2026-12-14). A second reveal becomes the next session's cold open.
 5. **Cover-up first.** When a consequence is needed and nobody wants harm, use exposure (a witness, a phone, a form) before injury.
 6. **Rules lookups take 60 seconds.** Otherwise the GM rules, the Co-GM logs it, and it is checked against the SRD afterwards.
 7. **Hard stop at the agreed time.** If the evening is ending, stop at a safe stop and run the Pause (item 9). Never fast-forward. Never run more than 15 minutes over without the table agreeing.

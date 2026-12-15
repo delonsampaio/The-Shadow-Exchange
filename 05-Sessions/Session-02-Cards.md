@@ -313,8 +313,8 @@ In the far corner, a piece of old leather luggage with brass clasps moves. It ha
 🔒 **COSMA** — warm, unhurried, honest. She answers only what is asked, then stops. She is not hiding things; she does not know.
 
 **If they →**
-- ask who is down here → **exactly:** "I'll answer the questions that don't get you killed. The ones that might — you'll have to work out. The Twice-Born aren't what the Ministry's paperwork says they are. They're people. Some of them have been people longer than anyone in this room has been alive. The ones down here aren't hiding from you — they're hiding from Apex, and from the parts of the Ministry that would rather they didn't exist. There's a difference."
-- ask "Why can we see this?" → **exactly:** "You're wondering why you can see this. Everyone wonders that first. I couldn't tell you why — I've watched it do this for sixty years and I still couldn't. What I can tell you is that it can stop being there."
+- ask who is down here → **exactly:** "People. Some have been people longer than anyone in this room has been alive. They aren't hiding from you. They're hiding from Apex, and from the parts of the Ministry that would rather they didn't exist." Then, in your words: the Ministry's paperwork has them wrong, and she'll only answer questions that don't get anyone killed
+- ask "Why can we see this?" → **exactly:** "Everyone wonders that first. I couldn't tell you why. I've watched it do this for sixty years. What I can tell you is that it can stop being there."
 - ask about the luggage → **exactly:** "The luggage in the corner is PTOLEMY. Not a man — just the luggage. You already owe it something. Everyone does, eventually. I'd pay soon. It's very fair about it, and it does accrue."
 - push on who runs it or why them → "Why do you think you can see it?" · "I've watched this place choose people for sixty years. I still couldn't tell you how." · pressed: "Ask PTOLEMY. It already knows what you'll say."
 - tell her the truth about Merton → she is quiet a long moment, then: "I see." 🔒 Twice-Born −1; less warmth tonight †
@@ -379,7 +379,7 @@ The trouble itself can't be resisted; harm or Heat inside it can. Never name the
 **Ways out**
 - **Gerald trouble:** lose 1 Rep · discipline him · take the consequences from whoever he wronged
 - **Friend picked up** (a player names who; never a protected character): pay 1 Coin, or a fortune roll (2 dice): 1–3 +2 Heat · 4–5 they take Level 2 harm · 6 they say nothing
-- **Rivals** (Harrow & Sons, Meridian Group or Castellan): give up 1 Rep or 1 Coin per Tier (Harrow, Castellan 1 · Meridian Group 2), or stand up to them: −1 status
+- **Rivals** (Harrow & Sons, Meridian Group or Castellan): give up 1 Rep or 1 Coin per Tier (Harrow, Castellan 1 · Meridian Group 2), or stand up to them: −1 status (showing paperwork counts; Harrow & Sons is already at the −2 floor, so it costs nothing more)
 - **Questioning:** pay 2 Coin, or fortune roll (2 dice): 1–3 +2 Heat · 4–5 +1 Heat · 6 nothing
 - **Interrogation:** pay 3 Coin, or Level 2 harm and +3 Heat (each can be resisted)
 - **Reprisals:** a friend or supplier is squeezed: pay 1 Rep and 1 Coin per Tier of the enemy (Apex 4 · Ministry 5), let it happen, or fight back
@@ -391,13 +391,22 @@ The trouble itself can't be resisted; harm or Heat inside it can. Never name the
 
 🔒 **TWO ACTIVITIES EACH** — any two; extras 1 Coin or 1 Rep; no Acquire Asset tonight
 - **Vice:** roll your lowest attribute, clear Stress equal to the highest die (Owen 1 die · Johnny 2 · Thatch 2). Clear more than you had → overindulge: attract trouble · brag (+2 Heat) · vanish a few weeks · get cut off
-- **Recover:** healer rolls onto a 4-part clock (1–3: 1 · 4–5: 2 · 6: 3 · crit: 5); full = every harm down one level. Patching yourself: 1 Stress, roll 2 keep the lowest
+- **Recover:** healer rolls onto a 4-part clock (1–3: 1 · 4–5: 2 · 6: 3 · crit: 5); full = every harm down one level. Patching yourself: 1 Stress, roll 2 keep the lowest. **Thatch (Physicker):** Tinker 2 + 1 = 3 dice; healing himself costs 2 Stress (the GM waived it once in S1)
 - **Reduce Heat:** action roll; clears 1–3: 1 · 4–5: 2 · 6: 3 · crit: 5
 - **Long-Term Project:** marks 1–3: 1 · 4–5: 2 · 6: 3 · crit: 5
 - **Train:** 1 XP on an attribute or playbook track, not the firm's (2 on the playbook track), once per track
 - A friend or contact helping: +1 die. After any roll, 1 Coin raises the result one step
 - **Jolly Fen** can treat (2 dice). New harm wipes the healing clock
 - Recheck Owen's vice dice if they raised a Resolve action when Session 1 ended
+
+**If they ask what a word means** (one line each)
+- **Heat:** the attention a job draws; at 9 you become Wanted and Heat resets
+- **Wanted:** the authorities know your names. Each level adds a die to the trouble roll after a job (at 0 you roll 2 and keep the lowest). Only a conviction of someone tied to the crew lowers it
+- **Rep:** the firm's name in the city, not any one PC's. 2 for a finished job; it builds toward upgrades
+- **Coin:** each PC carries up to 4; the shop vault holds 8; extra is spent or shared before the next job. It buys a third activity, one step on a roll, Acquire Asset quality, and some Entanglement ways out
+- **Stash:** personal savings that only matter at retirement; skip it
+- **Overindulge:** clearing more Stress than you have; pick one: attract trouble · brag (+2 Heat) · vanish · cut off
+- **Status:** how a faction feels about you, −3 to +3; a firm can't go below −2
 
 **If they →**
 - seized, and someone indulges vice → a flash of something warm in a closed fist, a child laughing. No effect

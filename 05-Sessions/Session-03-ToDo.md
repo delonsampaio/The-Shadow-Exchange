@@ -19,3 +19,6 @@ Prep file: `Session-03-Prep.md` ("Tea and Consequences"). Written before card mo
 - [x] Gemini check of the cards, fixes applied (2026-12-08; `docs/review/Gemini-S3-Cards-Triage-2026-12-08.md`).
 - [ ] A copy of `map-city-s03` without the Eastern Pier pin, only if they never came up at the pier.
 - [ ] Update the cards' "Carried in from Session 2" block after "end session".
+
+## Later
+- [ ] When Session 4 is written (Apex sweeps the job first; Stalls Holdings exposed on paper): add a re-brief card at the moment the real job changes (`Session-Writing-Rules.md` §5c).- [ ] Read the twists in Sessions 2, 3 and 4 against the "keep twists simple" rule (`Session-Writing-Rules.md` §5c) and simplify any that need more than one sentence. A session with no twist is fine.

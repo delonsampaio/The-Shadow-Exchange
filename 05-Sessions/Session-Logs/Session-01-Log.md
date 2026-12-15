@@ -60,6 +60,11 @@ Back at the shop, Downtime: Owen healed his ribs and part of his leg, Thatch hea
 - **The collar-at-Workshop payoff is dead** (the collar went to the Ministry). Aldric's first contact falls back to the Scanner Station repair by S11.
 - **Open:** Twice-Born may learn about Merton (standing −1 if so). Gerald hides from Thorne on purpose.
 
+## Lessons for the next preps
+- **The job was unclear (GM, 2026-12-14):** the contract named a bulldog, so the table took Gerald as the job; then Merton and his collar turned out to be the real problem, and it did not flow. Fixed with a rule in `Session-Writing-Rules.md` §5c: a re-brief card whenever the real problem is not what the contract names.
+- **Sitting 1 dragged** from waiting and reading dialogue; card mode fixed it (sitting 2 ran fast).
+- **Downtime and XP** run one step at a time; the cards now carry "what a word means" lines.
+
 ## Open threads for the players
 Whether Merton knows what they did · what a second creature would be · the woman at the window · who "Harrow & Sons" really want · how Thorne knew Owen's name (only if a player ever asks).
 

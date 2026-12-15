@@ -50,7 +50,7 @@ purpose: "Every secret: who knows, first clue, three or more clue routes, reveal
 
 | S | Clues carried | ★ |
 |---|---|---|
-| 4 | Stalls = Apex (#5); Wall of the Missing + HE WENT BACK (#16); the word "Architect" (#9); V&L photo + Harlan's story (#7); AM fragments (#15; gated lines only); **Audit clock first visible (#28)** | ★ #5 · ⚑ **five threads in one session** — plant #16 and #9 as silence, keep the reveal to Stalls |
+| 4 | Stalls = Apex (#5); Wall of the Missing + HE WENT BACK (#16); the word "Architect" (#9); V&L photo + Harlan's story (#7); AM fragments (#15; gated lines only); **Audit clock first visible (#28)** | ★ #5 · ⚑ **five threads in one session** — plant #16 and #9 as silence, keep the reveal to Stalls. **GM 2026-12-14: only ★ #5 is the S4 reveal. Everything else on this row is optional texture (no reveal, played only if the table goes there) and may slip to a later session; the Audit clock may stay hidden.** |
 | 5 | Episode: Emmerich second attempt (#2, if warned); lacquered box / master key | — |
 | 6 | Reyes's visit (#21); John Doe's Architect memory (#9); Decay live; Ministry split | — |
 | 7 | Stalls confronted in person (#5); Kress's letterhead (#6); Valerie Crane's countersignature; lease appraisal (#13) | ★ #6 (name) |

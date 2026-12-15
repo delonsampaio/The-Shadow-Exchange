@@ -53,6 +53,14 @@ Sessions 0–3 predate this and are still scripted: the Co-GM turns them into ca
 - **Cost of a tutorial action.** If a mechanic is taught as a practice run, say plainly whether it is free tonight or what it costs.
 - **Table canon:** anything the table invents is logged on the dashboard straight away (`gag`, `pcinfo`, `npc_add`).
 
+## 5c. One job at a time: say what the job is now *(GM, 2026-12-14, after Session 1)*
+In Session 1 the contract named a bulldog, so the table took the dog as the job; then Merton and his collar turned out to be the real problem, and the players lost the thread ("Gerald was the mission, then Merton was the issue").
+- **State the job in one line when the table first reads it**, and keep it as the TV contract card.
+- **If what the contract names is not the real problem** (a decoy, a front, a second target), the beat where that comes out needs a short **re-brief card**: 🔒 *"On paper the job was X. Now it's Y. What do you do?"* with one line on what changes (the pay, who is in danger, what happens to X). Put the new line on the TV as a `note` card ("The job now: …") and clear the old one.
+- **Never let one scene serve two jobs.** Gerald and Merton are two decisions; the prep says which comes first and the card for each says which job it is.
+- **Keep twists simple, and not every session needs one (GM, 2026-12-14):** at most one twist per session, often none; a straightforward job is fine. When there is one, a player must be able to repeat it in one sentence ("the dog isn't the problem, the watchman is"). No stacked reveals, no twist that needs the table to remember three facts. Hidden layers (Thorne, Apex, the Omen) stay as quiet clues the players do not have to understand yet.
+- **Test before calling a prep done:** read the first and last beat only. Can a player say what they are there to do, and does it still match after the twist?
+
 ## 6. Sound, picture, TV
 - **Music:** every file is a scene song and **loops** until the next scene's song replaces it, unless the cue says `once` (it plays one time). Never write a sting, SFX or voice cue (dropped, 2026-11-24). Don't write beats that need silence unless it is a deliberate dramatic beat — say so on the Run Sheet.
 - **Comic banners and gags** only in 🟢 beats — never in 🔴/🔵, an Anchor choice, a Merton plea, or the Subway's first visit.

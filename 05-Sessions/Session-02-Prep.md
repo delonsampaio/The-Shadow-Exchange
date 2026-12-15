@@ -263,7 +263,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 ## The Door Chase 🎭 (🟢 FULL SCOOBY — ~15 min)
 
 **[MUSIC CUE: music-caper-chase.mp3]** ✅ *(inline — fire as the crew leaves the building; no "go" pause. If anyone died: `music-approach` instead, and skip the banner.)*
-**[PLAYER SCREEN: banner "RUH-ROH?"]**
+**[PLAYER SCREEN: banner "RUH-ROH?"]** *(dropped, GM 2026-12-07: skip it; the read-aloud carries the joke)*
 **[IMAGE CUE: npc-drennick-foss.png]** ✅ *(required here: it clears the thimble from the TV)*
 
 > 🔊 **READ ALOUD:**

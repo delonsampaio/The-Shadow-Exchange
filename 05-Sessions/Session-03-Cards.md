@@ -377,7 +377,7 @@ The trouble itself can't be resisted; harm or Heat inside it can. Never Demonic 
 **Ways out**
 - **Gerald trouble:** lose 1 Rep · discipline him · take it from whoever he wronged
 - **Friend picked up** (a player names who; never a protected character): pay 1 Coin, or fortune roll (2 dice): 1–3 +2 Heat · 4–5 they take Level 2 harm · 6 they say nothing
-- **Rivals** (Harrow, Castellan Tier 1 · Meridian Group 2): pay 1 Rep or 1 Coin per Tier, or stand up to them: −1 status
+- **Rivals** (Harrow, Castellan Tier 1 · Meridian Group 2): pay 1 Rep or 1 Coin per Tier, or stand up to them: −1 status (showing paperwork counts; Harrow & Sons is already at the −2 floor, so it costs nothing more)
 - **Questioning:** pay 2 Coin, or fortune roll (2 dice): 1–3 +2 Heat · 4–5 +1 Heat · 6 nothing
 - **Interrogation:** pay 3 Coin, or Level 2 harm and +3 Heat (each can be resisted)
 - **Reprisals** (Apex Tier 4 · Ministry 5): pay 1 Rep and 1 Coin per Tier, let it happen, or fight back
@@ -391,12 +391,21 @@ The trouble itself can't be resisted; harm or Heat inside it can. Never Demonic 
 ## `g13a` · Downtime activities
 🔒 **TWO EACH** — extras 1 Coin or 1 Rep (only 1 each if at war)
 - **Vice:** roll your lowest attribute, clear Stress equal to the highest die (Owen 1 die · Johnny 2 · Thatch 2). Clear more than you had → overindulge: attract trouble · brag (+2 Heat) · vanish a few weeks · get cut off
-- **Recover:** healer rolls onto a 4-part clock (1–3: 1 · 4–5: 2 · 6: 3 · crit: 5); full = every harm down one level, extra ticks carry over. Jolly Fen can treat (2 dice). No healer: 1 Stress, 2 dice keep the lowest. New harm wipes the clock
+- **Recover:** healer rolls onto a 4-part clock (1–3: 1 · 4–5: 2 · 6: 3 · crit: 5); full = every harm down one level, extra ticks carry over. **Thatch (Physicker):** 3 dice; healing himself costs 2 Stress. Jolly Fen can treat (2 dice). No healer: 1 Stress, 2 dice keep the lowest. New harm wipes the clock
 - **Reduce Heat:** action roll; clears 1 / 2 / 3 / crit 5
 - **Long-Term Project:** marks 1 / 2 / 3 / crit 5
 - **Train:** 1 XP on an attribute or playbook track, not the firm's (2 on the playbook track), once per track
 - **Acquire Asset:** as tonight, but now it uses an activity
 - A friend or contact helping: +1 die. After any roll, 1 Coin raises the result one step
+
+**If they ask what a word means** (one line each)
+- **Heat:** the attention a job draws; at 9 you become Wanted and Heat resets
+- **Wanted:** the authorities know your names. Each level adds a die to the trouble roll after a job (at 0 you roll 2 and keep the lowest). Only a conviction of someone tied to the crew lowers it
+- **Rep:** the firm's name in the city, not any one PC's. 2 for a finished job; it builds toward upgrades
+- **Coin:** each PC carries up to 4; the shop vault holds 8; extra is spent or shared before the next job. It buys a third activity, one step on a roll, Acquire Asset quality, and some Entanglement ways out
+- **Stash:** personal savings that only matter at retirement; skip it
+- **Overindulge:** clearing more Stress than you have; pick one: attract trouble · brag (+2 Heat) · vanish · cut off
+- **Status:** how a faction feels about you, −3 to +3; a firm can't go below −2
 
 ---
 

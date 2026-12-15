@@ -25,10 +25,10 @@ Google's Gemini API terms (checked 2026-11-24): Google claims no ownership of ge
 | music-theater-loop | The Fairground Grand | S1 | — | — | |
 | music-s01-mertons-locker | The Locker | S1 | — | — | |
 | music-s01-true-form-reveal | Night Shift | S1 | — | outcome | the cover shows the collar in his hands |
-| music-s01-merton-fight | Lights Out | S1 | — | never | the cover shows two men brawling and the collar on the floor, not the stage Surge |
+| music-s01-merton-fight | Lights Out | S1 | — | — | new cover 2026-12-14: an empty stage with one work-light (the original, held, showed a brawl) |
 | music-aftermath | Afterwards | S1 | — | — | |
-| music-s01-the-choice | The Choice | S1 | — | outcome | the cover shows the collar beside a jar |
-| music-s01-elias-thorne | The Stage Door | S1 | — | never | the cover doubles him in a reflection, which hints at his secret |
+| music-s01-the-choice | The Choice | S1 | — | — | new cover 2026-12-14: the collar on a clipboard (the original showed the Gland jar; kept as cover-s01-the-choice-held.png) |
+| music-s01-elias-thorne | The Stage Door | S1 | — | — | new cover 2026-12-14: a closed stage door in the rain (the original, held, doubled him in a reflection) |
 | music-approach | On the Move | S2 | — | — | |
 | music-caper-chase | Run | S2 | — | — | |
 | music-s02-the-railing | The Railing | S2 | — | — | |

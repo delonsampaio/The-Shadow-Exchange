@@ -38,7 +38,7 @@ Season changes of flavour: S1→S2 the crew moves from small-time hunters to und
 ## 2. Pacing map (Sessions 4–30)
 | S | Slot | Arc | What happens |
 |---|---|---|---|
-| 4 | Spine | Mid-Arc 1 | *The Bounty That Wasn't* — Harlan's diner debut, Wall of the Missing, first Biological + Spoilage; Stalls Holdings exposed **on paper only** (Stalls goes to ground); "ASK THE ARCHITECT BEFORE YOU SIGN" from the S0 red line (one Study roll) |
+| 4 | Spine | Mid-Arc 1 | *The Bounty That Wasn't* — **kept simple (GM 2026-12-14):** a straight job where Apex got there first; meet Harlan at his diner; one paper clue that Stalls Holdings is tied to Apex (the session's one reveal; Stalls goes to ground); first Biological + Spoilage. Only if the table goes there, as texture with no reveal: the Wall of the Missing and the red-ink line ("ASK THE ARCHITECT BEFORE YOU SIGN", one Study roll) |
 | 5 | **PC spotlight #1** (PC A) · 🔴 hunt | Mid-Arc 1 | A genuinely scary hunt keyed to PC A's Friend/Rival and Table Promise: Empty Apartment / Night Porter / Bestiary #1 *The Wall of Eyes* / Mini-Arc A |
 | 6 | Spine | Mid-Arc 1 | *The John Doe* — Reyes visits; Decay goes live (1/6); a red herring Ministry suspect (Lionel Sparrowe or Fitch Ambrose) looks guiltier than Thorne |
 | 7 | Climax | Mid-Arc 1 | *The Shell Game* — Stalls met in person (the tantrum); his binder: Kress's letterhead and **Valerie Crane's** countersignature; choice |
