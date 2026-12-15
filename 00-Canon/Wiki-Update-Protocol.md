@@ -125,6 +125,18 @@ Home (`docs/index.md`) is the site's front door. **Since Session 0 (GM, 2026-11-
 ### 5. Build check (mandatory)
 Run `mkdocs build --strict` and fix every error before reporting.
 
+### 5b. Wiki completeness list *(GM, 2026-12-14: "the end of session didn't do everything")*
+Before reporting, tick every line, or name it as **waiting on the GM**. Say each one in the report.
+- [ ] Recap (`Session-NN-Recap.md`), nav, `Session-Recaps/index.md`, Home (hero button, three cards)
+- [ ] Anchor Ledger row **and its Anchor card picture** (§3f)
+- [ ] Known Contacts: a text entry **and a portrait for every NPC met on screen** (§3b). First look in `11-Visuals/_Saved-Images/wiki-*.png`: most already exist; resize to a 900 px JPG, no corner logo
+- [ ] The Vault (Coin and kept items), The Hunter's Journal (each creature faced), The Factions (each new faction), Our Lair and Around the Shop (if they changed; Zoltar's card)
+- [ ] **Maps:** the newest city map shown at the table (`sips -Z 1600`), plus the "Last updated after Session N" line
+- [ ] **Soundtrack:** run `wiki_soundtrack.py` with the tracks from the Live Ledger's `music` lines, in the order they played; check each cover hold against the ending
+- [ ] **Recap banner** (§3e)
+- [ ] `mkdocs build --strict` and the spoiler sweep
+Pictures that need Gemini are named in the report as one question to the GM (about $0.07 to $0.13 each); do not skip them silently.
+
 ### 6. Report to the GM
 `GM ONLY — WIKI UPDATED: [files changed]. Spoiler check: passed/flagged X.`
 

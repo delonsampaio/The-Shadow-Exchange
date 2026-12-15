@@ -5,6 +5,8 @@ status: Draft
 
 # Session 1 — The Standard Job
 
+![](assets/recap-s01.jpg){ .figure }
+
 *What the crew experienced. Second person, present tense.*
 
 ---
