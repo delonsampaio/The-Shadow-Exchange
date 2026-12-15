@@ -55,7 +55,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 >
 > **Remember:**
 > * Gerald is yours, hands and all. His hands came from the collar leaking Resonance, and they won't go away.
-> * Merton believes his collar is being mended. You know it isn't.
+> * Merton thought his collar was going to be mended. You knew it wasn't, and without it he won't last the night.
 > * The firm has 2 Rep and 3 Coin. Harrow & Sons asked after your licence, and you showed it. They didn't like that.
 > * Elias Thorne is the Ministry's liaison on your file. A courier looked in through the stage-door window as you left, and nobody followed her.
 

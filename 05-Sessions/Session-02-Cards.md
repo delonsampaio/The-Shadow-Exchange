@@ -23,7 +23,7 @@ purpose: "Card-mode run of Session-02-Prep.md. Rules in Session-Boot §3a. Run s
 🔊 **READ ALOUD:** "Last time, a Ministry order sent you to a theater basement for a bulldog with human hands. You found Gerald, and under him Merton, a night watchman who is also a Barghest. His collar was failing. You brought him through the worst of his night. You told him you knew where it could be mended, and then you handed the collar and his file to the Ministry. You kept the dog."
 **Remember:** (read each)
 - "Gerald is yours, hands and all. His hands came from the collar leaking Resonance, and they won't go away."
-- "Merton believes his collar is being mended. You know it isn't."
+- "Merton thought his collar was going to be mended. You knew it wasn't, and without it he won't last the night."
 - "The firm has 2 Rep and 3 Coin. Harrow & Sons asked after your licence, and you showed it. They didn't like that."
 - "Elias Thorne is the Ministry's liaison on your file. A courier looked in through the stage-door window as you left, and nobody followed her."
 
