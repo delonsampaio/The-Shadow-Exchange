@@ -12,7 +12,7 @@ last_updated: 2026-11-16
 **Standing training wheels (Sessions 0–3; fade after):**
 1. **Say Position & Effect out loud before every roll.** (Always.)
 2. **Say "You have N dice because…"** before every roll.
-3. **Offer the menu, never the open question.** When a player is stuck: *"You could (a) sneak, (b) talk, (c) wait. Which feels like your character?"*
+3. **Ask openly; keep a 3-option menu on the card for when the table is stuck** (Boot §3a). When a player is stuck: *"You could (a) sneak, (b) talk, (c) wait. Which feels like your character?"*
 4. **Offer Resistance after every consequence.** *"You can resist that — want to?"*
 5. **Offer a Flashback twice in the first hour** of Sessions 1–2.
 6. **Never make a player feel wrong.** A "bad" choice is a *story*, not a mistake.
@@ -33,6 +33,8 @@ last_updated: 2026-11-16
 > **If the table already "gets" a mechanic early, skip ahead. If they don't, repeat it — do not add a new one.**
 
 ---
+
+> **The `SAY` / `ASK` / `⏸` scripts below are source material (GM, 2026-12-14).** At the table, distil each into one plain `★` line on the GM's `🔒` card; do not output them as scripts (Boot §3a).
 
 ## The Cards — say it, show it, check it
 
@@ -138,7 +140,7 @@ Each: **SAY** (≤30 s, D&D bridge) · **SHOW** (example) · **CHECK** (a questi
 - **Announce the mechanic by name once**, say it once in plain words, then use it.
 - **After the roll, name the result in plain words** ("You rolled a 5 — you do it, but…").
 - **Log taught mechanics** on the dashboard (**Mechanics Taught** panel) so the GM and Co-GM know what's been introduced.
-- **If a player seems lost:** pause, offer the 3-option menu, and say *"No wrong answer — pick the one that feels like your character."*
+- **If a player seems lost:** pause, offer the 3-option menu,.
 - **If a mechanic confuses the table twice:** *simplify* (e.g., narrate the cost) and **repeat the card** next session.
 
 ---

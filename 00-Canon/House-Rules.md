@@ -14,9 +14,9 @@ This page ranks **second** in the priority order, right after `Session-Boot.md` 
 |---|---|---|
 | Crew start | **Weak hold, 0 Coin** | Strong hold, 2 Coin |
 | Lair Coin storage | **8 Coin**: the old bank vault counts as one Vault upgrade box (the second box, 16 Coin, is a normal upgrade) (GM decision 2026-11-28) | 4 Coin; Vault upgrade 8, then 16 |
-| Coin carried | Each PC may carry up to **4 Coin** (SRD); the vault holds 8; extra is spent, shared or stashed before the next score (GM, 2026-12-14) | same |
+| Coin carried | Each PC may carry up to **4 Coin** (SRD); the vault holds 8; extra is spent, shared or stashed before the next score (check it at the end of Downtime). The dashboard `coin` is the firm's total; the PC and vault split is kept in the ledger; the players' Vault page shows the vault's share (N of 8) and who carries the rest (GM, 2026-12-14) | same |
 | Gerald | Counts as the crew's **cohort** (a "house rule" in the same sense) | n/a |
-| Rivals (Entanglement) | An in-fiction answer such as showing the paperwork counts as "standing up to them" (−1 status); a firm already at the −2 floor loses nothing more (GM, 2026-12-14) | SRD: lose 1 status |
+| Rivals (Entanglement) | An in-fiction answer such as showing the paperwork counts as "standing up to them" (−1 status); a firm already at −2 loses nothing more from the Rivals entanglement, while a war (Show of Force) can still take it to −3 (GM, 2026-12-14) | SRD: lose 1 status |
 | Resistance | The Co-GM **offers it after every consequence through Session 3** ("You can resist that: want to?"); after that the players call for it themselves | player's choice |
 | Twice-Born Favor | Earned by protecting Twice-Born; **max 3 held**; spend on Safe Harbor, Rare Items or Lore | n/a |
 | Double Bookkeeping | Crew ability: fudge Ministry paperwork to skim an Anchor, Relic or Biological | n/a |
@@ -37,9 +37,9 @@ Players roll every action and resistance roll. **The GM never rolls against the 
 
 ## C. Table procedure
 1. **Ten-minute envelope.** The contract card is on the TV within ten minutes of the start.
-2. **Two-minute decision clock.** After five minutes of planning the Co-GM offers three options; at minute eight the GM reads: "Two minutes, then we go with whatever's on top."
+2. **Two-minute decision clock.** The planning card already holds three options. After five minutes of planning the GM offers them (the GM watches the minutes); at minute eight the GM reads: "Two minutes, then we go with whatever's on top."
 3. **Every PC rolls in the key scene.** Point the next complication at whoever has rolled least.
-4. **At most one big reveal per session, and often none** (GM, 2026-12-14). A second reveal becomes the next session's cold open.
+4. **At most one big reveal per session, and often none** (GM, 2026-12-14). A second reveal moves to the next session's opening scene (never into the Cold Open recap).
 5. **Cover-up first.** When a consequence is needed and nobody wants harm, use exposure (a witness, a phone, a form) before injury.
 6. **Rules lookups take 60 seconds.** Otherwise the GM rules, the Co-GM logs it, and it is checked against the SRD afterwards.
 7. **Hard stop at the agreed time.** If the evening is ending, stop at a safe stop and run the Pause (item 9). Never fast-forward. Never run more than 15 minutes over without the table agreeing.
@@ -54,8 +54,8 @@ Players roll every action and resistance roll. **The GM never rolls against the 
 - **Anchor Cover Rule:** every disguised entity keeps its human cover only while its Anchor is intact and present; see `10-Generators/Three-Layer-Monster.md` and the Anchor line in each Bestiary entry.
 - **Load and Kit:** Load is taught in S1 paired with Flashback (`01-Crew/Hunter-Kit.md`); anything a PC uses was shown, packed or a Flashback.
 - Protected NPCs bend, they don't break: the fiction stops the table, narrated as a consequence, never as a refusal.
-- Menace Rule: no joke or gag banner while a real threat is on screen; monsters get no punchlines (the joke belongs to a person).
-- The GM never acts anything out; they read labelled lines.
+- Menace Rule: no joke or gag while a real threat is on screen; monsters get no punchlines (the joke belongs to a person).
+- The GM never acts anything out; they read the `READ ALOUD` descriptions and run the `🔒` cards in their own words (card mode, Boot §3a).
 
 ## D2. Content
 Anything goes: gore, graphic violence, cursing, horror and grief are all fine for this table (private, adult, 20+ years of TTRPG experience). The only hard line: **nothing racist, and nothing that mocks a culture or a religion.** Monsters stay scary (Menace Rule). Do not add content warnings or soften scenes unless the GM asks.

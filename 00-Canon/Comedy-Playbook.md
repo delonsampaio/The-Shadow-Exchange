@@ -9,7 +9,7 @@ last_updated: 2026-12-07
 
 > **No TV pop-up banners (GM, 2026-12-07).** Wherever this file or an older prep says "banner", skip it: the joke is in the read-aloud.
 
-**The tone promise:** a monster-of-the-week show. Real dread, real grief, and — between them — **obviously, openly funny** scenes. The players should never have to wonder "was that a joke?" If a beat is funny, **make it obvious in the text**: a clearly funny read-aloud line, a TV banner, a visual gag. The GM reads it; **the GM never acts anything out** (the only exception is reading an NPC's quoted line in the way the label says). Subtle comedy that only works if the GM stops and waits is the wrong tool for this table.
+**The tone promise:** a monster-of-the-week show. Real dread, real grief, and — between them — **obviously, openly funny** scenes. The players should never have to wonder "was that a joke?" If a beat is funny, **make it obvious in the text**: a clearly funny read-aloud line or a visual gag. The GM reads it; **the GM never acts anything out** (the GM runs NPC talk from the 🔒 card in their own words, Boot §3a). Subtle comedy that only works if the GM stops and waits is the wrong tool for this table.
 
 > This playbook **replaces** the old "deadpan, one beat, never slapstick" rule. Where `CoGM-Core-Instructions.md`, `Tone-and-Style.md`, or any session file disagrees, this file wins.
 
@@ -116,7 +116,7 @@ If a joke lands during a 🔴 beat by accident, let it breathe, then say the tru
 
 The monsters are meant to be **scary**. The comedy lives in the *people* (the crew's cover stories, the Ministry's forms, Greta, Drennick & Foss, the cat), never in the threat itself.
 
-- **A real threat stays a real threat while it is on screen.** Do not undercut it with a joke, a gag banner or a comic sting while the crew is in danger. Describe what it *does* (the cost, the harm, the Stress), not a cartoon.
+- **A real threat stays a real threat while it is on screen.** Do not undercut it with a joke or a gag while the crew is in danger. Describe what it *does* (the cost, the harm, the Stress), not a cartoon.
 - **Only a deliberate "Ruh-Roh" may look scary and turn out harmless** (Gerald, Mabel's four-second haunt). Mark it 🟢 on the Run Sheet. If it is not marked, it is not a fake-out — it is dangerous.
 - **Keep a dread budget.** Roughly a third of monsters in a season should be genuinely frightening (🔴/🔵), a third mixed (scary, then sad or strange), and a third comic. Merton's Surge, the Docks black site, the Echo, the Mimic and the Omen are the scary ones; never promote them to jokes.
 - **Scary first.** Default to the Tone-and-Style dread (wrongness, silence, scale and consequence); gore and violence are allowed when they serve the scene (GM, 2026-11-20). A monster can frighten and still be tragic (the Three-Layer rule).

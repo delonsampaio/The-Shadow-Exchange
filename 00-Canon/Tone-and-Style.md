@@ -43,6 +43,6 @@ Quiet dread accumulates in scenes the players don't realize are doing work. Do n
 
 ## AI Co-GM Protocol
 
-* **Role:** Claude is the **active Session Runner and Co-GM** — it presents every scene, voices every NPC, and walks the prep files beat by beat. (Full rules: `CoGM-Core-Instructions.md`.)
+* **Role:** Claude is the **active Session Runner and Co-GM** — it presents every scene, gives the GM a talk card for every NPC (the GM voices them in their own words), and walks the prep files beat by beat. (Full rules: `CoGM-Core-Instructions.md`.)
 * **Screens:** the GM's private `GM-Dashboard.html`; the players' shared `Player-Screen.html` (driven by `player-screen/scene.js`).
 * **Style:** grounded, sensory, and **openly funny when it's time to be** — make the comedy unmistakable in the text; go silent for the Anchor choices; keep the Subway a mystery.

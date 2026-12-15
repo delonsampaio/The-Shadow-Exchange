@@ -115,8 +115,8 @@ At the **end of every session**, review the four XP triggers. Mark 1 XP for each
 ### The four crew XP triggers
 
 **1. Campaign-specific trigger (Hunters — Shadow Exchange):**
-*"Complete a score that protects the cover-up, or take meaningful action to protect a Twice-Born from extraction or exposure."*
-Mark XP if the crew finished a job and the public cover story held. Also mark XP if they made a significant choice to protect a Twice-Born — warned them, shielded them, returned their Anchor, helped them disappear.
+*"Do what this firm is for: an Anchor, Relic or Biological job. Protecting a Twice-Born counts too."*
+Mark XP if the crew worked an Anchor, Relic or Biological job. Also mark XP if they made a significant choice to protect a Twice-Born — warned them, shielded them, returned their Anchor, helped them disappear.
 
 **2. Contend with challenges above your current station.**
 Mark XP if the crew tangled with a higher-Tier faction, a more dangerous opponent than expected, or a situation that genuinely outclassed them and they dealt with it anyway.
