@@ -49,11 +49,11 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 > ⏸ **PAUSE — GM reads the cold open aloud to the table before continuing.**
 
 > **[AI FILLS IN AFTER SESSION 2]**
-> *Cover: the Emmerich job — what the crew chose about the thimble, the first walk into the Subway, what PTOLEMY charged them for. End on the bookshop clock running four minutes slow.*
+> *Cover: the Emmerich job — what the crew chose about the thimble, the first walk into the Subway, what PTOLEMY charged them for (only if they went down the stairs in Session 2). End on the bookshop clock running four minutes slow.*
 
 > 🔊 **READ ALOUD (continued, the bullets are read too):** **Remember:**
 > * **[AI FILLS IN]** — thimble disposition and Twice-Born standing (Enmity, Favor, or Ambivalence)
-> * **[AI FILLS IN]** — what PTOLEMY charged each PC, and the shop clock running four minutes slow *(mention a Thorne detail ONLY if a player explicitly caught and questioned it in Session 2)*
+> * **[AI FILLS IN]** — what PTOLEMY charged each PC (only if they went down the stairs in Session 2), and the shop clock running four minutes slow *(mention a Thorne detail ONLY if a player explicitly caught and questioned it in Session 2)*
 
 ---
 
@@ -100,7 +100,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 - 🔊 **The turnstile exit (roll a d6):** "The turnstile lets you out somewhere different each time." *(Best result: "…your own front door.")*
 - 🎭 **Cosma's coat:** 🔊 "Cosma produces a 1987 transit schedule from a pocket." 🗣 **SAY** *(Cosma — warm, certain)*: *"For exactly this."* 🔊 "It does not come up. Later, a second pocket produces something that does."
 - 🎭 **The Conductor:** 🗣 **SAY** *(a flat, tired tannoy)*: *"Passenger [PC name]: your train is delayed."*
-- 🎭 **Dev's café:** 🔊 "A tiny espresso bar under an archway: Dev behind the counter, handing a flat white to a woman in a grey coat. She takes it in both hands. She has no mouth."
+- 🎭 **Dev's café:** 🔊 "A tiny espresso bar under an archway: a man in a green apron behind the counter, handing a flat white to a woman in a grey coat. She takes it in both hands. She has no mouth."
 - 🎭 **Officer Bram:** 🔊 "A gargoyle on a pillar, in a hat slightly too small for it, notebook out." 🗣 **SAY** *(Bram — solemn, at length)*: *"Loitering with intent. I have views."*
 - 🎭 **PTOLEMY's second charge (the funny ones now):** 🗣 **SAY** *(PTOLEMY, through the clasps — flat and patient; one per PC)*: *"The ledger charges you: the name of your first pet — and the pet's opinion of you."* · *"…the exact sound you make when you laugh at something you shouldn't."* · *"…the weight of your grudges, in pounds."* · *"…a promise to return a borrowed umbrella to someone you haven't met."*
 - 🔒 **One thing that *costs*:** a rumor, a Favor, or PTOLEMY's second charge. **Reminder:** the Broker is still **not** a deal — one nod, nothing more.
@@ -117,7 +117,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 > 🔊 **READ ALOUD:**
 > "The envelope this time is delivered by a man in a new coat that doesn't fit him. He works for a property developer named Renwick Stalls. He hands you a business card with two phone numbers on it, and neither one is Mr. Stalls'. Inside the envelope is a Ministry Haunting Removal Authorization, Form 88-D, already signed."
 
-🖼 **[PLAYER SCREEN: card style `contract`, title "FORM 88-D — HAUNTING REMOVAL AUTHORIZATION", lines: "PROPERTY: late-Victorian townhouse, residential district" · "SUBJECT: M. ASHBY, 14 CALLOWAY ST" · "LAST RECORDED HABITATION: 1991" · "ANCHOR ITEM: ONE (1) KNITTING NEEDLE, SILVER, WORN IN SUBJECT'S HAIR" · "PAYOUT: STANDARD EXTRACTION RATE" · "PLUS: PROPERTY DEVELOPMENT BONUS IF CLEARED BEFORE END OF MONTH (+2 COIN)"]**
+🖼 **[PLAYER SCREEN: card style `contract`, title "FORM 88-D — HAUNTING REMOVAL AUTHORIZATION", lines: "PROPERTY: late-Victorian townhouse, residential district" · "SUBJECT: M. ASHBY, 14 CALLOWAY ST" · "LAST RECORDED HABITATION: 1991" · "ANCHOR ITEM: ONE (1) KNITTING NEEDLE, SILVER, WORN IN SUBJECT'S HAIR" · "PAYOUT: 4 COIN" · "PLUS: PROPERTY DEVELOPMENT BONUS IF CLEARED BEFORE END OF MONTH (+2 COIN)"]**
 
 > 🎭 **COMEDY BEAT — Greta Is Already Here (🟢):**
 > 🔊 **READ ALOUD:** "Greta Fenn is already in the building. She's in the reading chair with the shop's half-knitted sweater in her lap, knitting it. She has been waiting."
