@@ -16,9 +16,9 @@ purpose: "Card-mode run of Session-03-Prep.md. Rules in Session-Boot §3a. Run s
 **Secret:** Stalls = Apex. Plant it, never explain it.
 
 **Carried in from Session 2** (fill after "end session"):
-- Emmerich and the thimble · Twice-Born standing and Favor (has anyone learned about Merton?)
+- Emmerich and the thimble: seized by force, talked round (a 6, or a 4–5 with the promise to finish the star-button uniform: a favor owed, logged in the Anchor Ledger), warned and left alone, or killed · Twice-Born standing and Favor (the partial earns 0 Favor; has anyone learned about Merton?)
 - Did they go down the stairs and come out at the pier? (changes `g5` and `g15`)
-- Who owes PTOLEMY · did they keep Pack Rats · Gerald · harm, Stress, Heat, Coin, Rep
+- Who agreed to or refused PTOLEMY's charge in Session 2 (an agreed charge is a small favor it may call in on a later visit; it never takes Coin; a refused one means it will not deal with that PC until settled; see `03-NPCs/Active/PTOLEMY.md`) · did they keep Pack Rats · Gerald · harm, Stress, Heat, Coin, Rep
 - Which Thorne tells were caught
 
 ---
@@ -47,7 +47,7 @@ purpose: "Card-mode run of Session-03-Prep.md. Rules in Session-Boot §3a. Run s
 - **Announcement, exactly:** "Passenger [name]: your train is delayed."
 - **The café:** 🔊 "A tiny coffee bar sits under an arch. The man behind it hands a coffee to a woman in a grey coat. She takes it in both hands. She has no mouth." 🔒 He is Dev; no name until he gives it
 - **Officer Bram:** 🔊 "A stone gargoyle sits on a pillar with a notebook and a hat that's too small." **Exactly:** "Loitering with intent. I have views."
-- **PTOLEMY's second charge, exactly,** one each: "The ledger charges you: the name of your first pet, and the pet's opinion of you." · "…the exact sound you make when you laugh at something you shouldn't." · "…the weight of your grudges, in pounds." · "…a promise to return a borrowed umbrella to someone you haven't met."
+- **PTOLEMY's second charge** *(same rules as Session 2 `g9`: each is asked for one more thing, and says agree, refuse or argue; nothing is collected tonight unless you decide this visit is when the first favor is called in)* **, exactly,** one each: "The ledger charges you: the name of your first pet, and the pet's opinion of you." · "…the exact sound you make when you laugh at something you shouldn't." · "…the weight of your grudges, in pounds." · "…a promise to return a borrowed umbrella to someone you haven't met."
 
 **If they →**
 - try to board a train → 🔊 "The red platform is empty. The departure board ticks."

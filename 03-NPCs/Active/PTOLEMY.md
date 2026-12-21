@@ -35,6 +35,8 @@ Almost certainly is its own anchor — the luggage *is* PTOLEMY. The implication
 
 PTOLEMY keeps a ledger. The crew should feel vaguely indebted to PTOLEMY at all times — the ledger exists, it is accurate, and it will eventually come due.
 
+**Collection rule (GM, 2026-12-20):** A paid charge becomes a **small favor PTOLEMY can call in on a later Subway visit** (an errand, a kept promise, or a fact it takes), never tonight. A declined charge costs nothing now, but PTOLEMY will not deal with that PC until it is settled. **It never takes Coin.** *(GM, 2026-12-20.)* Writing a PC into the ledger is what lets PTOLEMY deal with them (the Appraiser's Gamble).
+
 ## Comic Beats
 
 - PTOLEMY charges for information everyone already knows. The clasp pattern is unambiguous about this.

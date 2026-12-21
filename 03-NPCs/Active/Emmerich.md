@@ -39,6 +39,8 @@ His daughter died in 1847. The sign stayed up because taking it down would mean 
 
 **[Item: Silver Thimble]** — Given by his daughter before her death in 1847. Small. Warm. Warmer than it should be.
 - **Seizure Fallout:** He knows immediately. He will sit down where he is and wait. He will not flee. He will not fight.
+- **Holding on (GM, 2026-12-20):** when anyone reaches for it, he closes his right hand over the thimble. He does not fight, but he does not give it either; he can be talked round (see `Session-02-Cards.md` g5) or it can be taken by force.
+- **The cover slipping (GM, 2026-12-20):** the moment it leaves his hand, threads lift from his sleeve and cuffs like grass in a draught, the vest holds, his hands go very still. One grey thread stays on the coat of whoever holds the thimble until it leaves their hands. The unravelling over 1d6 hours follows.
 - **Destruction Consequence:** Immediate unraveling. The shop's paperwork goes blank. Photos of the interior from the past fifty years show an empty room.
 
 ---

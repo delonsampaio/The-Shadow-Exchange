@@ -2,7 +2,7 @@
 entity_type: Core_Canon
 authority_level: high
 purpose: "How to WRITE a Session-0N-Prep.md so the Co-GM can run it and the GM can read it live without guessing. Read before drafting or editing any session prep."
-last_updated: 2026-12-07
+last_updated: 2026-12-20
 ---
 
 # Session Writing Rules
@@ -38,6 +38,20 @@ Sessions 0–3 predate this and are still scripted: the Co-GM turns them into ca
 5. **Exit:** what comes next.
 - Quote a line only when the exact wording matters. Never ask the GM to act, gesture or make sounds.
 - `🎭 COMEDY BEAT` and `🔵 MYSTERY BEAT` mark the tone; `🔒` is for the GM's eyes.
+
+## 4b. Clear to the players, like a published campaign book *(GM, 2026-12-20, after the Session 2 mock; applies to every session)*
+Players should be able to understand a scene the way they would from a D&D or Pathfinder adventure: the box text describes, and the plain facts they need to act on are stated plainly. Mystery is for what they are **not** meant to know; it is never a reason to leave them unsure what is being asked, offered or priced.
+- **Test every read-aloud:** after hearing it, could a player say in one sentence **what is being asked, what they get, what it costs, and what happens if they refuse?** If not, rewrite it.
+- **Say what it is.** The first time a term or an offer appears (a "charge", a "favor", a "ledger"), say what it means in plain words, either **inside the read-aloud** or **in one plain line straight after the flavor text** (a `🗣 SAY` the GM can speak). Do not rely on the atmosphere to carry it.
+- **One word per idea.** Do not use "pay", "owe" and "agree" for the same thing; pick one and keep it.
+- **State the options and their price.** What each choice gets, what it costs, what refusing does. A choice the players cannot compare is not a choice.
+- **Keep the fog where it belongs.** What the Subway is, why they were chosen, the Omen and every GM-private fact stay unexplained (Session-Boot §4 rule 6); everything they must *do* something about is explained.
+- **Make the turn clear (GM, 2026-12-20).** In any scene where the players decide or roll, the card says in one plain line **what is happening now, whether the table must decide, roll or answer, and what hangs on it** (for example: "Emmerich has the thimble on his hand. You must decide what to do with him and it. Nothing is rolled yet."). The GM says that line before asking. If the table is not being asked for anything, say so ("nothing to decide; this is the descent").
+- **Spoken lines read like a published adventure's read-aloud dialogue (GM, 2026-12-20).** Full, plain sentences that say what the character means: who they are, what they offer or want, what a thing is. Keep the character's voice (warm, dry, flat) but not riddles or half-sayings for anything the players need. A line the players might ask "what does that mean?" about gets rewritten. Example: not "Everyone's stomach does something on the stairs", but "The stairs make everyone feel sick when they first come down. The candy helps." Deliberate non-answers stay (PTOLEMY, "I don't know why") but must say plainly that the character is not answering.
+- **Introduce an NPC before they speak (GM, 2026-12-20; from the adventure research).** The read-aloud or the card gives name, role and one visual detail, or the NPC says who they are in their first line.
+- **Prices and terms in plain numbers, the first time an offer appears** (Coin, Rep, Heat, what is owed and when), so the players can weigh it.
+- **If they ask, the card answers.** For any offer or rule a scene introduces, the card lists the likely questions and the answers (`If they →`), so the GM never has to improvise a rule.
+Worked example: Session 2, PTOLEMY's charges (`Session-02-Cards.md` g9).
 
 ## 5. Table questions
 1. Put a question on the card when its subject **appears in the fiction**, not before.
