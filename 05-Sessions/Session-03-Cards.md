@@ -57,7 +57,7 @@ purpose: "Card-mode run of Session-03-Prep.md. Rules in Session-Boot §3a. Run s
 - try to board a train → 🔊 "The red platform is empty. The departure board ticks."
 - go to the workshop or job board → as Session 2 `g11` (the repairman is never named)
 - find the man in the back booth → one nod, no deal
-- ask for help or news → give one rumour, or a Favor spend; it costs something
+- ask for help or news → say the price plainly: a rumour costs 1 Coin; real lore (a fact about the Twice-Born, the Ministry or a rare item) costs 1 Twice-Born Favor. Nobody has to pay. Never take both
 
 **Exit:** 🔊 "The turnstile lets you out somewhere different every time." Roll 1 die: 1 a pier · 2 a laundromat at 3 am · 3 a cemetery gate · 4 behind a closed theater · 5 a bus shelter (the bus doesn't stop) · 6 their own front door. On 1–5: 🔊 "It takes forty minutes through the damp streets to walk back to Curios & Chronicles." Then cue `location-curios-exterior.png` caption "Curios & Chronicles".
 
@@ -329,7 +329,7 @@ A **crit** on Study or Attune opens the Thomas option: 🔊 "A funeral card is t
 | Choice | Cost | Pays | What follows |
 |---|---|---|---|
 | **Take the needle** | she fades over a few minutes and doesn't fight | 4 Coin (+2 before month end), Rep +2 | Form 88-D done; jars they found can be taken |
-| **Leave her** | she stays; she sees them to the door | 2 Coin, Rep +2 | Stalls rings with 17 questions (+1 Heat) |
+| **Leave her** | she stays; she sees them to the door | 2 Coin, Rep +2 🔒 *(why 2: the Ministry pays half for a file that closes unfinished)* | Stalls rings with 17 questions (+1 Heat) |
 | **Tell her about Thomas** | no Ministry pay; the needle stays | 0 Coin, Rep +2 | **Twice-Born +1 and +1 Favor** (if standing is below 0, from the thimble or Merton: +1 standing only); the jars are theirs |
 
 - Ask about Thomas without the proof → Study, Risky / Standard, to piece it together from the jars (+1 die if she mentioned him or they studied the 1952 photo): **6** they piece together that Thomas died in 1991, and the Thomas option opens · **4–5** the same, but raised voices carry: Detection +1 · **1–3** not enough to be sure †

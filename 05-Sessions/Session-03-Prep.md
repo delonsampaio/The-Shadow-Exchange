@@ -11,7 +11,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 
 > **At the table, run from `05-Sessions/Session-03-Cards.md`** (card mode). This file keeps the run sheet, safe stops, background and the Cold Open; where they differ, the cards win.
 
-> **Tone for tonight:** the funniest session in the arc — 🟢 FULL SCOOBY (Mabel's fake-out haunt, Agnes and the tureen, the Grief Jar hum) pivoting to 🔴 ZERO at "I know." **Laugh, then land.** See `00-Canon/Comedy-Playbook.md`.
+> **Tone for tonight:** the funniest session in the arc — 🟢 FULL SCOOBY (Mabel's fake-out haunt, Agnes and the tureen, the Grief Jar hum) pivoting to 🔴 ZERO at "Why are you here?" (Mabel's "I know." is the landing) **Laugh, then land.** See `00-Canon/Comedy-Playbook.md`.
 > **Runtime ~3 h (one or two sittings; nothing is cut).** Free play may open with a *Subway visit* (~15 min) if the crew goes looking for Line 0 (Aldric, the Job Board, a Broker nod; also Dev's café).
 
 ---
@@ -61,7 +61,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 
 ### Session 2 Fallout Checklist
 *AI: Review the recap or Campaign-Current-State.md before starting this scene.*
-* [ ] **Emmerich Check:** If the crew **seized the [Item: Silver Thimble]**, check whether Emmerich unraveled. If he did, **[Faction: The Twice-Born]** has noted it. Cosma Linden does not appear this session but has sent a message — a single folded card under the bookshop door: *"We noted the choice. We always do."*
+* [ ] **Emmerich Check (cards `g0` win):** **seized by force or killed** → the Twice-Born have noted it: a folded card under the shop door, *"We noted the choice. We always do."* Cosma does not appear tonight. **Talked round** (standing 0, 0 Favor) → no card; Cosma is quiet and polite; if the star-button uniform was promised it is owed in the Anchor Ledger. **Warned and left alone** → no card; normal Cosma.
 * [ ] **Audit Check (🔒 GM ONLY):** if the Audit clock has ticked, change nothing on screen and say nothing; Greta visits only with her follow-up question about the square footage from her last visit. **Form 44-C (Ongoing Premises Review, three signatures) waits for S4.**
 * [ ] **Omen Check:** The bookshop clock has been running four minutes slow every morning since Session 2. If any PC noticed it, they have been tracking it. It has not corrected.
 
@@ -103,7 +103,7 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 - 🎭 **Dev's café:** 🔊 "A tiny espresso bar under an archway: a man in a green apron behind the counter, handing a flat white to a woman in a grey coat. She takes it in both hands. She has no mouth."
 - 🎭 **Officer Bram:** 🔊 "A gargoyle on a pillar, in a hat slightly too small for it, notebook out." 🗣 **SAY** *(Bram — solemn, at length)*: *"Loitering with intent. I have views."*
 - 🎭 **PTOLEMY's second charge (the funny ones now):** 🗣 **SAY** *(PTOLEMY, through the clasps — flat and patient; one per PC)*: *"The ledger charges you: the name of your first pet — and the pet's opinion of you."* · *"…the exact sound you make when you laugh at something you shouldn't."* · *"…the weight of your grudges, in pounds."* · *"…a promise to return a borrowed umbrella to someone you haven't met."*
-- 🔒 **One thing that *costs*:** a rumor, a Favor, or PTOLEMY's second charge. **Reminder:** the Broker is still **not** a deal — one nod, nothing more.
+- 🔒 **One thing that *costs*:** a rumor (1 Coin), lore (1 Twice-Born Favor), or PTOLEMY's second charge. **Reminder:** the Broker is still **not** a deal — one nod, nothing more.
 
 ---
 
@@ -468,5 +468,5 @@ mechanical_focus: "TEACH: Acquire Assets, Push Yourself. REINFORCE everything pr
 * **Mrs. Ashby's Voice:** She is not a monster. Not a horror. Not a punchline. She is a woman who has been in her house for forty years and has gotten very good at waiting. The comedy comes from her complete lack of interest in being removed.
 * **The Grief Jars:** Do not open them without player agency or a dice result. When they open, describe the memory tenderly. The comedy is in the label. The content is not.
 * **Agnes Pell:** She arrives once. She is a real person who has no idea what she walked into — not a punchline. The soup is good.
-* **Moral Weight:** Option B is the emotional core. If the crew pursues it, give it the same gravity as Merton's locker. The comedy clears when she says *"I know."*
+* **Moral Weight:** Option B is the emotional core. If the crew pursues it, give it the same gravity as Merton's locker. The comedy clears at "Why are you here?" and stays off until they are back at the shop.
 * **Scribe Protocol:** Record the needle's disposition and whether Thomas was mentioned to update **[Ledger: Anchor Ledger]** and **[Tracker: Crew Inventory]**.
