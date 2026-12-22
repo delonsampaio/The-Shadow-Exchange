@@ -269,7 +269,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 ## The Door Chase (🟡 serious chase, no jokes — ~15 min; GM 2026-12-21)
 
-**[MUSIC CUE: music-tense-chase.mp3]** ✅ *(inline — fire as the crew leaves the building; no "go" pause. GM 2026-12-21: the chase is serious; new tense track made 2026-12-21, GM to listen and approve.)*
+**[MUSIC CUE: music-tense-chase.mp3]** ✅ *(inline — fire as the crew leaves the building; no "go" pause. GM 2026-12-21: the chase is serious; new tense track made 2026-12-21, GM approved.)*
 **[PLAYER SCREEN: banner "RUH-ROH?"]** *(dropped, GM 2026-12-07: skip it; the read-aloud carries the joke)*
 **[IMAGE CUE: npc-drennick-foss.png]** ✅ *(required here: it clears the thimble from the TV)*
 

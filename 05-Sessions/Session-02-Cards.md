@@ -201,7 +201,7 @@ Ask openly. Options stay private unless they are stuck.
 ---
 
 ## `g6` · The door chase
-`[MUSIC CUE: music-tense-chase.mp3]` *(inline, as they leave; GM 2026-12-21: the chase is serious now; new tense track, GM to listen and approve)* · `[IMAGE CUE: npc-drennick-foss.png]` caption "Apex Aegis"
+`[MUSIC CUE: music-tense-chase.mp3]` *(inline, as they leave; GM 2026-12-21: the chase is serious now; new tense track, GM approved 2026-12-21)* · `[IMAGE CUE: npc-drennick-foss.png]` caption "Apex Aegis"
 🔊 **READ ALOUD** *(leaving the shop; GM 2026-12-20)*: "The stairs down are narrow. At the bottom, the street door is propped open." *(Carrying the thimble: add "It is warm in your hand the whole way down.")*
 🔊 **READ ALOUD:** "Outside the door wait two Apex Aegis Peacekeepers in dark coats and earpieces: a tall, calm man with a clipboard and a handheld scanner, and a shorter, harder one beside him. The scanner is chirping. They look up at the door as you step out."
 
