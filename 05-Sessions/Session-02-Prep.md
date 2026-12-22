@@ -11,7 +11,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 > 🃏 **Run this session from [`Session-02-Cards.md`](Session-02-Cards.md)** (card mode). This file holds the run sheet, background and Cold Open; where talk, action or choices differ, the cards win.
 
-> **Tone for tonight:** 🟡 banter on the way in, 🔴 ZERO at the Emmerich choice, 🟢 FULL SCOOBY for the Door Chase — then the mood **drops**: **🔵 MYSTERY** for the entrance, the descent and the hall. **No jokes inside the Subway tonight.** A railing that appears where there is none is not a gag; it is the first thing in the campaign that *shouldn't be possible.* Let the laughter from the chase die on the stairs. Humor returns on the pier and at the shop. See `00-Canon/Comedy-Playbook.md` (Mystery overrides Comedy here).
+> **Tone for tonight:** 🟡 banter on the way in, 🔴 ZERO at the Emmerich choice, 🟡 a tense, serious chase for the Door Chase (no jokes; GM 2026-12-21) — then the mood **drops**: **🔵 MYSTERY** for the entrance, the descent and the hall. **No jokes inside the Subway tonight.** A railing that appears where there is none is not a gag; it is the first thing in the campaign that *shouldn't be possible.* Let the laughter from the chase die on the stairs. Humor returns on the pier and at the shop. See `00-Canon/Comedy-Playbook.md` (Mystery overrides Comedy here).
 > **Runtime ~3 h (about 3 h 15 with everything; it may take two nights).** Nothing is cut: the safe stops are listed in the Run Sheet. The *entrance, the hall, PTOLEMY's charge and Cosma* are the debut; Aldric, the Job Board and the Broker are played too (they can be a second-night opening).
 
 ---
@@ -29,7 +29,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 | 3 | Thorne on the street | inline | — | `location-meridian-street` ✅, caption "The Meridian" | — | *(Tell 3)* |
 | 4 | Emmerich's shop | "go" | — | `location-meridian-street` ✅ *(stays through the observation)* → `npc-emmerich` ✅ *(after the child leaves)* | The cologne → then silence | Position & Effect *(reinforce)*, Flashback |
 | 5 | The Choice | "go" | `music-s01-the-choice` *(**once**: a 2-min one-shot; silence holds the decision after it)* | `npc-emmerich` ✅ *(the thimble on his hand)* → `item-silver-thimble` ✅ *(only once it is off his hand)* | 🔴 none | Anchor weight |
-| 6 | **Door Chase** | inline | `music-caper-chase` ✅ | `npc-drennick-foss` ✅ *(required: it clears the thimble from the TV)* | 🟢 Drennick & Foss | **Group Action**, **Assist**, Detection |
+| 6 | **Door Chase** | inline | `music-tense-chase` ✅ | `npc-drennick-foss` ✅ *(required: it clears the thimble from the TV)* | 🟡 Drennick & Foss (serious) | **Group Action**, **Assist**, Detection |
 | 7 | The entrance | "go" | `music-s02-the-railing` ✅ | `location-subway-entrance` ✅ | 🔵 none | Flashback to escape |
 | 8 | Descent + Hall | "go" | `music-subway-loop` | `location-subway-main-hall` → `map-subway-schematic` ✅ *(optional, at the wrong transit map)* | 🔵 none — uncanny crowd | Etiquette |
 | 9 | PTOLEMY's charge | inline | — | `npc-ptolemy` ✅, caption "The luggage" | 🔵 uncanny-specific charges | Ledger/favor |
@@ -72,7 +72,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
   > 🔊 **READ ALOUD:** "Someone notices it before anyone says a word: the whole building has been vibrating all night. No one is sure when it started. Consequence the cat has relocated to the opposite end of the building."
 * [ ] **Medical Check:** If anyone took Harm, suggest a Downtime scene with a back-alley physicker.
 * [ ] **Crew ability swap (promised in Session 0):** before the envelope, 🗣 **SAY** *"Last session's crew ability: keep it, or swap it for another one from the list? This is the one free swap."* ❓ **ASK THE TABLE:** *"Keep or swap?"* ⏸ **REACTION STOP.**
-* [ ] **Session 1 carry-overs** (🔒 GM ONLY): **Gerald kept:** ask whether he stays at the shop or comes along (in the Meridian his hands draw eyes; when Thorne appears on the street he hides behind the nearest PC's legs). **Gerald handed to the Ministry:** Greta asks in Downtime, *"Quick follow-up on 47-B: which hand was dominant?"* **Merton mended:** the crew already has **+1 Twice-Born Favor** (say the total at the Favor lesson); Aldric's workshop is where a permanent fix would come from (see Aldric below). **Filed nothing in S1:** Greta's Form 47-B is still overdue (her Downtime line). Any S1 Long-Term Project or Recover clock carries on in Downtime.
+* [ ] **Session 1 carry-overs** (🔒 GM ONLY): **Gerald kept:** he is always with Owen (GM 2026-12-21), in his boots and dog jacket on jobs (in the Meridian his hands would draw eyes without them; when Thorne appears on the street he hides behind the nearest PC's legs). **Gerald handed to the Ministry:** Greta asks in Downtime, *"Quick follow-up on 47-B: which hand was dominant?"* **Merton mended:** the crew already has **+1 Twice-Born Favor** (say the total at the Favor lesson); Aldric's workshop is where a permanent fix would come from (see Aldric below). **Filed nothing in S1:** Greta's Form 47-B is still overdue (her Downtime line). Any S1 Long-Term Project or Recover clock carries on in Downtime.
 
 ### GM / AI Core Directives
 * **Teach Group Action (and Assist):** If they act together, do not roll individually. Everyone involved rolls the same action; the best die counts for the whole team; the leader takes **1 Stress per teammate whose best die was 1–3.** *(Assist: a teammate spends 1 Stress to give another +1d.)*
@@ -117,8 +117,8 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > 🔒 **GM ONLY:** there is no mention of what happens to Emmerich after the thimble is removed — the Ministry does not annotate that. The routing slip carries a smudged liaison stamp that looks like an **E.** Nobody will think anything of it for four sessions.
 
 > 🎭 **COMEDY BEAT (🟡):**
-> 🔊 **READ ALOUD:** "Consequence has dragged **the red REJECTED — ILLEGIBLE stamp Greta left on your counter last week** across the counter and pressed her own **paw print** onto the Ministry receipt."
-> 🗣 **SAY:** *"Whoever signs for the envelope has to explain to Greta why the firm's managing partner is a cat."*
+> 🔊 **READ ALOUD:** "A Ministry delivery receipt is clipped to the envelope: sign and keep on file. Consequence has dragged **the red REJECTED — ILLEGIBLE stamp Greta left on your counter last week** across the counter and pressed her own **paw print** on the signature line."
+> 🗣 **SAY:** *"Greta reads every receipt in this shop. Someone has to sign under that paw print, and explain to her why the firm's managing partner is a cat."*
 > ❓ **ASK THE TABLE:** *"Who signs?"* ⏸ **REACTION STOP.**
 
 ❓ **ASK THE PLAYER WHO OPENED IT:** *"What does your character's face do when they reach the line that says 'ANCHOR ITEM RETRIEVAL — ONE SILVER THIMBLE'?"* ⏸ **REACTION STOP.**
@@ -145,15 +145,15 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 **[IMAGE CUE: location-meridian-street.png]** ✅ *(on arrival in the Meridian; keep it through the observation; clear the contract card, `card:null`)*
 
-**[IMAGE CUE: none]** *(TV: keep `location-meridian-street`, caption "The Meridian" (GM 2026-12-20: the picture has no Thorne in it). `npc-elias-thorne.png` is the S1 backstage shot with a clipboard; here he carries two paper cups outside a café. An image of him with coffee is an optional TODO.)*
+**[IMAGE CUE: npc-thorne-street.png]** ✅ *(new 2026-12-21: when he steps out of the café, caption "Elias Thorne"; back to `location-meridian-street`, "The Meridian", when the talk ends. `npc-elias-thorne.png` is the S1 backstage shot with a clipboard.)*
 
 > 🔊 **READ ALOUD:**
 > "The van stops on a side street, and you walk the last stretch along an older cobbled lane, toward the address in your envelope. A man in a charcoal field coat steps out of a coffee shop with a paper cup in each hand. He holds one out to the nearest of you."
 >
 > 🗣 **SAY** *(Thorne — warm, easy, a beat too well-calibrated)*: *"Elias Thorne — we met at the theater. I was in the neighborhood."*
-> 🔒 *If Gerald came along:* 🔊 *"Gerald goes behind the nearest pair of legs and stays there."* (Never explain it.)
+> 🔒 *Gerald is always with Owen:* 🔊 *"Gerald goes behind the nearest pair of legs and stays there."* (Never explain it.)
 >
-> 🔊 **READ ALOUD:** "He looks past you, up at the gold letters on a second-floor window: EMMERICH & DAUGHTER, the address in your envelope. Then he looks back at you."
+> 🔊 **READ ALOUD:** "He looks past you, up at the gold letters on the sign across the lane: EMMERICH & DAUGHTER, the address in your envelope. Then he looks back at you."
 >
 > ❓ **ASK THE TABLE:** *"What do you do?"* ⏸ **REACTION STOP — next part depends on:** whether anyone mentions his pause at the window or the coffee.
 >
@@ -267,19 +267,19 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 ---
 
-## The Door Chase 🎭 (🟢 FULL SCOOBY — ~15 min)
+## The Door Chase (🟡 serious chase, no jokes — ~15 min; GM 2026-12-21)
 
-**[MUSIC CUE: music-caper-chase.mp3]** ✅ *(inline — fire as the crew leaves the building; no "go" pause. If anyone died: `music-approach` instead, and skip the banner.)*
+**[MUSIC CUE: music-tense-chase.mp3]** ✅ *(inline — fire as the crew leaves the building; no "go" pause. GM 2026-12-21: the chase is serious; new tense track made 2026-12-21, GM to listen and approve.)*
 **[PLAYER SCREEN: banner "RUH-ROH?"]** *(dropped, GM 2026-12-07: skip it; the read-aloud carries the joke)*
 **[IMAGE CUE: npc-drennick-foss.png]** ✅ *(required here: it clears the thimble from the TV)*
 
 > 🔊 **READ ALOUD** *(leaving the shop; GM 2026-12-20)*: "The stairs down are narrow. At the bottom, the street door is propped open." *(Carrying the thimble: add "It is warm in your hand the whole way down.")*
 
 > 🔊 **READ ALOUD:**
-> "Outside the door wait two Apex Aegis Peacekeepers in dark coats and earpieces: a tall, deadpan man holding a clipboard, and a shorter, angrier one jabbing a pen at it. They are in the middle of an argument, and they finish it before they notice you."
+> "Outside the door wait two Apex Aegis Peacekeepers in dark coats and earpieces: a tall, calm man with a clipboard and a handheld scanner, and a shorter, harder one beside him. The scanner is chirping. They look up at the door as you step out."
 >
-> 🗣 **SAY** *(Drennick — tall, calm, deadpan)*: *"—and I'm saying it's a vegetable, Foss. It's not a threat."*
-> 🗣 **SAY** *(Foss — short, intense, reading it like a charge)*: *"It has a **texture.**"*
+> 🗣 **SAY** *(Drennick — tall, calm, flat)*: *"The reading is strong. Second floor, and now this door."*
+> 🗣 **SAY** *(Foss — short, intense, official)*: *"Then it's them."*
 > 🗣 **SAY** *(Drennick — one flat word)*: *"Noted."*
 >
 > 🔊 **READ ALOUD:** "The shorter one lifts his comms unit and reads from a clipboard in the voice of a form."
@@ -289,26 +289,26 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 >
 > ❓ **ASK THE TABLE:** *"What do you do?"* *(Stall help, once: talk to them · bluff · bolt.)* ⏸ **REACTION STOP — next part depends on:** whether they talk to the Peacekeepers or run.
 > 🔒 **GM ONLY — IF THEY FIGHT DRENNICK & FOSS (allowed; added 2026-11-21):** they are competent. **Skirmish is Desperate / Limited** (body armour under the coats); their blows are **Level 2 harm**. Resistance is always offered. **A kill:** **+2 Heat**, **Apex standing −2**, (Heat may reach 9, so Wanted +1); Apex sends **Cleaners** later (see the Arc trigger). **No beet jokes once weapons are out (Menace Rule):** they go cold and professional until the fight ends. Offer the chase or the compliance interview once as the other doors.
-> → **If they stand and talk:** the Peacekeepers want a **compliance interview** (clipboard, signatures). 🗣 **SAY** *(Foss — official)*: *"Right. Get the paperwork."* It stays funny and slow. 🗣 **SAY** *(Foss — official)*: *"Name of the firm?"* · *"Reason for the extraction?"* · *"Is the cat licensed?"* ❓ **ASK THE TABLE:** *"Who signs?"* ⏸ **REACTION STOP.** *(Teach Group Action here: everyone signs together, rolling Consort, **Risky / Standard**; the best die counts. **6:** Foss ticks a box and steps back · **4–5:** Detection +1, and Foss says he'll be in touch · **1–3:** Detection +2, and he radios the scanner van. Assist is taught at the first solo roll that follows, here or in the Subway.)* 🔒 **Bridge to the Subway:** when the interview ends, a second Apex scanner van turns into the street and Foss says *"Hold on —"*; ❓ **ASK THE TABLE:** *"Where do you duck?"* ⏸ **REACTION STOP** *(any alley works; the railing waits at the end of it; no chase needed)*.
+> → **If they stand and talk:** the Peacekeepers want a **compliance interview** (clipboard, signatures). 🗣 **SAY** *(Foss — official)*: *"Right. Get the paperwork."* It stays slow and official. 🗣 **SAY** *(Foss — official)*: *"Name of the firm?"* · *"Reason for the extraction?"* · *"Is the animal licensed?"* ❓ **ASK THE TABLE:** *"Who signs?"* ⏸ **REACTION STOP.** *(Teach Group Action here: everyone signs together, rolling Consort, **Risky / Standard**; the best die counts. **6:** Foss ticks a box and steps back · **4–5:** Detection +1, and Foss says he'll be in touch · **1–3:** Detection +2, and he radios the scanner van. Assist is taught at the first solo roll that follows, here or in the Subway.)* 🔒 **Bridge to the Subway:** when the interview ends, a second Apex scanner van turns into the street and Foss says *"Hold on —"*; ❓ **ASK THE TABLE:** *"Where do you duck?"* ⏸ **REACTION STOP** *(any alley works; the railing waits at the end of it; no chase needed)*.
 > → **If they run:** 🗣 **SAY** *(Foss — mid-argument, to Drennick)*: *"Right. Get them."* The chase begins — see below.
 
-> 🔒 **GM ONLY — DRENNICK & FOSS:** they are **competent**, and they always **finish the thought** before giving chase. Drennick (tall, calm) defends the beet; Foss (short, intense) hates it. Running turns a compliance interview into a chase.
+> 🔒 **GM ONLY — DRENNICK & FOSS:** they are **competent**, and they always **finish the thought** before giving chase. Drennick (tall, calm) and Foss (short, intense) are cold and official tonight; the beet argument is dropped (GM 2026-12-21). Running turns a compliance interview into a chase.
 
 ### Running the chase *(only if they run)*
 🗣 **SAY** *(teach Group Action — about 30 seconds)*: *"When all of you do the same thing together, one of you leads, and everyone involved rolls. The best die counts for the whole team. The leader pays 1 Stress for each teammate whose best die was a 1 to 3."*
 🗣 **SAY** *(Detection, one line, the first time it shows tonight)*: *"Detection again: four segments. Fill it and Foss is waiting at the dead end."*
-**Group Action (Prowl — everyone involved rolls; the best die counts):** the Meridian becomes a **hallway of doors** (**Risky / Standard**; up to **three** group rolls, one per "door"). **Only the group's best die sets Detection: 6 = no tick, 4–5 = +1, 1–3 = +2** (individual 1–3s cost the leader 1 Stress each, per the SRD, not Detection); **4 Detection = Foss is waiting at the mouth of the dead end** (see Subway Beat 1 — a very *Scooby* near-capture: cartoonish, then genuinely worrying).
+**Group Action (Prowl — everyone involved rolls; the best die counts):** the Meridian becomes a run of doors, gates and passages (**Risky / Standard**; up to **three** group rolls, one per "door"). **Only the group's best die sets Detection: 6 = no tick, 4–5 = +1, 1–3 = +2** (individual 1–3s cost the leader 1 Stress each, per the SRD, not Detection); **4 Detection = Foss is waiting at the mouth of the dead end** (see Subway Beat 1 — a tense near-capture).
 
-> 🎭 **THE GAGS — pick one per beat, read it straight:**
-> - 🔊 "The boutique's changing-room door opens onto a florist. The florist is not surprised."
-> - 🔊 "A revolving door goes round once too many times. You come out where you went in."
-> - 🔊 "A mannequin display falls over. All of the mannequins are wearing Foss's coat."
-> - 🔊 "A wedding cake rolls down the pavement. Nobody ever finds out where it came from."
-> - 🔊 "You pass the same shop door three times. It is the same shop door."
-> - 🔊 "Foss, running, is wearing a wig. Nobody knows why. He doesn't either."
-> - ❓ **"We should split up":** ❓ **ASK THE TABLE:** *"Who says 'we should split up'?"* ⏸ — then the table decides, in character, whether they actually split up *(no roll — it's a joke)*.
+> 🔊 **THE OBSTACLES — pick one per door, read it straight (no jokes; GM 2026-12-21):**
+> - "You push through a crowd on the pavement, shoulder to shoulder. Behind you a whistle blows."
+> - "A scanner gate drops across the passage ahead. Its light turns from green to red."
+> - "You duck into a service passage between two shops. The chain across it is new."
+> - "A grey Apex van swings across the end of the street. Its side door is already sliding open."
+> - "You turn a corner and come out on the same street, two shops down. Foss is on the radio, describing your coats."
+> - "Both Peacekeepers have stopped talking. They aren't hurrying. They are closing the street."
+> - ❓ **"We should split up":** if someone says it, the table decides whether they split (no roll).
 
-> 🎭 **Cover Story Roulette (reprise):** 🗣 **SAY** *(a Peacekeeper — shouting)*: *"Ministry-licensed?"* ❓ **ASK THE TABLE:** *"What cover story do you shout back?"* ⏸ *(Reward the funniest; the Session 1 credential comes back immediately.)*
+> 🔊 **Cover story:** 🗣 **SAY** *(a Peacekeeper — shouting)*: *"Ministry-licensed?"* ❓ **ASK THE TABLE:** *"What cover story do you shout back?"* ⏸ *(A good one gives +1 die on the next roll; the Session 1 credential comes back immediately.)*
 
 > 🎭 **Teach Assist here, on one PC's own roll (never inside the group roll):** after the second group roll, a revolving door traps the trailing PC: call one solo Finesse or Wreck roll, **Risky / Standard**, and teach Assist before they roll: 🗣 **SAY** *"One teammate can spend 1 Stress to give you +1 die on your own roll, and they share the consequence."* ❓ **ASK THE TABLE:** *"Does anyone want to spend 1 Stress to help?"* ⏸ **REACTION STOP.** → **If yes:** ❓ **ASK THAT PLAYER:** *"How do you help?"* ⏸ *(e.g. "I hold the revolving door for you.")*
 
@@ -366,7 +366,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 >
 > "The stairs go down much further than they should. Nothing under this city goes down more than one floor, and you are on step thirty-seven.
 >
-> At step fourteen the traffic and the wind stop, all at once, like a door closing. From there on there is only your breathing. The iron railing is cold, solid and completely dry. The air gets heavier the lower you go, and it tastes faintly of metal.
+> At step fourteen the traffic and the wind stop, all at once, like a door closing. Your stomach drops, like a lift that starts too fast, and it keeps dropping the whole way down. From there on there is only your breathing. The iron railing is cold, solid and completely dry. The air gets heavier the lower you go, and it tastes faintly of metal.
 >
 > The light changes on the way down, from orange street light to white fluorescent to a soft green that comes from nowhere you can see, like the inside of a fish tank.
 >
@@ -394,7 +394,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 >
 > Nobody looks at you yet. This place has rules you don't know, and breaking one would be noticed.
 >
-> In the far corner, a piece of old leather luggage with brass clasps moves. It has no eyes. The clasps click in a slow pattern. It is looking at you. It was looking before you came down the stairs. It has been waiting."
+> In the far corner, a piece of old leather luggage with brass clasps moves. It has no eyes, but the whole case has turned to face you, the way a person turns to look. The clasps click in a slow pattern, like someone counting. It turned to face you before you came down the stairs. It has been waiting."
 
 > 🔒 **GM ONLY — PURPOSE:** the fresh pencil line is the Omen / Line 0 plant (the red Decay ink comes later, S6) (a route that is being drawn now). Never explain it; the crew may study it later.
 
@@ -405,9 +405,9 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > 🔵 **MYSTERY BEAT — PTOLEMY's Charges** *(uncanny, never a joke on the first visit — its funny charges begin in Session 3)*
 > **[IMAGE CUE: npc-ptolemy.png]** ✅ *(before the first charge; caption "The luggage")*
 >
-> 🔊 **READ ALOUD:** "The brass clasps on the top case tap against the leather: one tap, then two fast, then one. Slow and patient, and you understand every word."
-> 🔊 **READ ALOUD** *(straight after the first, before any charge; GM 2026-12-20, the players must know what they are paying for)*: "It says: this hall keeps a ledger, and you are in it now. Each of you will be asked for one thing. It isn't Coin. It's something private about you, or a favor. If you agree, you owe it, and the ledger will ask for it later, not tonight. In return, it will deal with you: it will look at what you bring and tell you what it is. If you refuse, it writes that down, and it will not deal with you. If you argue, nothing changes now, and the next price goes up."
-> 🔒 **GM ONLY:** the price is for **being written into the ledger**, and what the players get is that PTOLEMY will deal with them (the Appraiser's Gamble, later). Nobody is thrown out for refusing. Never say who allowed them down, or why (Mystery).
+> 🔊 **READ ALOUD:** "The luggage is a battered leather case with brass clasps. The clasps tap against the leather in a slow pattern: one tap, then two fast, then one. You do not know how, but you understand it, as if it were speaking aloud."
+> 🔊 **READ ALOUD** *(straight after the first, before any charge; GM 2026-12-20, the players must know what they are paying for)*: "The clasps tap again, and the words come to you plainly: 'I am PTOLEMY. This hall keeps a ledger, and your names are in it now. The ledger will ask each of you for one thing. It is never Coin. It is something small and private, or a favor. If you agree, you owe it, and the ledger will ask for it on a later visit, not tonight. In return, the ledger will deal with you: it will look at what you bring and tell you what it is. If you refuse, the ledger writes that down and will not deal with you. If you argue, nothing changes tonight, but the next price goes up.'" †
+> 🔒 **GM ONLY:** the price is for **being written into the ledger**, and what the players get is that PTOLEMY will deal with them (the Appraiser's Gamble: Session 3's second Subway visit, if they bring a grief jar or another strange object from the Ashby house; nothing to identify tonight). Nobody is thrown out for refusing. Never say who allowed them down, or why (Mystery).
 >
 > 🗣 **SAY** *(PTOLEMY, through the clasps — flat and patient; read each as a line from a ledger, one per PC; pick from these six)*:
 > 1. *"The ledger charges you: the exact weight of your Heirloom, in grams. It already knows."* *(🔒 GM: skip this charge for a PC whose Heirloom is Pattern 4, The Weight.)*
@@ -446,7 +446,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 >
 > → **Unless Emmerich was killed** *(then skip to the Favor lesson, unless a PC walks over to her table)*:
 > 🔊 **READ ALOUD:** "A woman in a coat with too many pockets gets up from a folding table near the luggage and walks over. She doesn't seem surprised. She looks like she has welcomed a lot of people who looked just the way you do right now. She takes a hard candy from a pocket and holds it out to the nearest of you."
-> 🗣 **SAY** *(Cosma — warm, matter-of-fact)*: *"Here, take this. It's a long way down, and the air gets heavy. The candy helps."*
+> 🗣 **SAY** *(Cosma — warm, matter-of-fact)*: *"Here, take this. It's a long way down, and the air gets heavy. The candy helps."* (If they eat it or ask what it does: *"It's just candy. Burnt sugar and mint. The air down here sits heavy on the chest, and something sweet on the tongue makes it easier to ignore."* No rule tonight; the candy matters later.)
 > 🔊 **READ ALOUD:** "She pulls a chair from somewhere. There are more chairs than there should be."
 > 🗣 **SAY** *(Cosma — calm, unhurried)*: *"My name is Cosma. Sit down, if you like."*
 >
@@ -459,7 +459,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 >
 > 🔒 **GM ONLY — mystery rule (overrides everything above):** Cosma keeps her unprompted opening to two sentences (the candy, her name). She gives the three answers **only when the players ask**, then stops. She is not withholding — she does not know. That is what should unsettle them.
 
-> 🗣 **SAY** *(teach Twice-Born Favor, **always read**; +1 Favor if the crew warned Emmerich and walked away or otherwise protected him; if they took the thimble, even after warning him, 0 (transactional): say so and add "for next time: they notice either way"; **if Merton was mended in Session 1, the crew already holds 1 Favor: say the total now**)*: *"The Twice-Born are people like Emmerich: they live a human life on top of something older. Protecting one earns a **Favor**, up to three. You can spend them for safe harbor, rare gear or lore. They also notice what you do."*
+> 🗣 **SAY** *(teach Twice-Born Favor, **always read**; +1 Favor if the crew warned Emmerich and walked away or otherwise protected him; if they took the thimble, even after warning him, 0 (transactional), or took it by force (Seize), 0 and standing dropped: say so and add "for next time: they notice either way"; **if Merton was mended in Session 1, the crew already holds 1 Favor: say the total now**)*: *"We look like ordinary people. A tailor, a clerk, a woman with too many pockets. But we are much older than we look, and something old sits under the ordinary life. Help one of us stay safe, and we owe you a Favor. You can hold three. Spend one on a safe place to hide, rare gear, or knowledge of the old things. We notice what you do."*
 
 **[IMAGE CUE: npc-aldric-voss.png]** ✅ *(optional — show only if a PC goes to the workshop doorway; he reads as a repairman; caption "The Workshop": **never name Aldric Voss or confirm the AM-voice link before S9**)*
 
@@ -468,7 +468,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > 🔒 **GM ONLY — ALDRIC (DO NOT FORCE):** he does not approach. Use the lines below only if a PC goes to the workshop doorway. He is deciding whether they're worth complete sentences; tonight he gives one. File: `03-NPCs/Twice-Born/Aldric-Voss.md`.
 
 > 🗣 **SAY** *(Aldric — flat, wary, half a sentence)*: *"Don't touch the equipment."*
-> → **If they stay and ask something:** 🗣 **SAY** *(Aldric — short)*: *"What kind?"*
+> → **If they stay and ask something:** 🗣 **SAY** *(Aldric — short)*: *"What kind?"* (it asks them to name the thing: electronics, wiring, clockwork, small machines → "I can. Not tonight. Come back when I know you."; weapons, armor, anything alive or cursed → "Not my line."; handed an item → "Not tonight. Bring it back when I know you.")
 > → **If Merton's collar was mended in Session 1 and they mention it:** 🗣 **SAY** *(Aldric — a full sentence, for once)*: *"Leather mends. It doesn't hold. Bring it down some time."* *(the hook for a permanent fix)*
 > → **If they ask about the AM broadcasts:** 🗣 **SAY** *(Aldric — a full sentence, reluctantly)*: *"Lot of people listen to the radio."* *(then silence; the confession waits for S9+ (the Radio Signal or a Workshop visit))* ⏸ **REACTION STOP.**
 
@@ -487,7 +487,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 ### Subway Beat 5 — The Broker *(player-driven: one nod, nothing more)* and the Exit
 
 **[IMAGE CUE: npc-crossroads-broker.png]** ✅ *(show when the Broker is described — then do not develop further)*
-> 🔊 **READ ALOUD** *(only if the crew notices the back booth)*: "Past the workshop and the covered stall, the hall runs out at the back wall. In the last booth sits a man in a grey suit and a narrow tie, dressed like it's 1987. He glances up when anyone looks at him. He nods at just one of you."
+> 🔊 **READ ALOUD** *(only if the crew notices the back booth)*: "Past the workshop and the covered stall, the hall runs out into a row of old high-backed booths, like the seats of a train dining car. Most are empty. In the last booth, at a table with a leather case on it, sits a man in a grey suit and a narrow tie, dressed like it's 1987. When you look his way, he looks up. He nods at just one of you."
 > 🗣 **SAY** *(the Broker — calm, in no hurry; only if the crew approaches)*: *"Not tonight. I'm not going anywhere."* — **that is all he says tonight.**
 > 🔒 **GM ONLY:** he is planting a location. The Broker is not a first-visit resource; **do not play this out further.** The deal comes later.
 
@@ -499,11 +499,11 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 
 > 🔊 **READ ALOUD (The Exit):**
 >
-> "Cosma points you back to the stairs. The climb is long, and the green light turns white, then orange. You come out into the evening, miles from where you started, on a pier over the water. The city skyline is behind you, and the air smells like low tide and diesel. At your back is a brick wall with a faded ad for cigarettes nobody has sold since 1973. No railing. No sign. From this side, there never was one.
+> "Cosma points you back to the stairs. The climb is long, and the green light turns white, then orange. You come out into the evening, miles from where you started, on a pier over the water. The city skyline stands across the water, dark against the sunset, and the air smells like low tide and diesel. At your back is a brick wall with a faded ad for cigarettes nobody has sold since 1973. No railing. No sign. From this side, there never was one.
 >
 > You don't know where the entrance is now. It knows where you are. Somewhere underground, a piece of luggage has your names in its ledger. The entry is already correct.
 >
-> The city looks the same as it did this morning. It isn't: out on the water a harbour bell rings, and a moment later the same bell rings again from inland, behind the brick wall."
+> Out on the water, a harbour bell rings. A moment later the same bell rings again, muffled, from inside the brick wall."
 
 > 🔒 **GM ONLY — WHAT THE CREW NOW KNOWS:**
 >
@@ -531,7 +531,7 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 > 🔊 **READ ALOUD:**
 > "It's late when you get back. The shop is dark except for the lamp over the counter, which someone left on. It's raining again, quieter than this morning. The scanner station hums in the back.
 >
-> Consequence has moved to the top of the filing cabinet. She is asleep. Tonight doesn't seem to bother her. She has been in this business longer than any of you."
+> Consequence is asleep [where the player said she is: default, on top of the filing cabinet]. She has slept through plenty of late returns in this shop, and she is not going to wake for yours. Gerald shakes the rain out of his dog jacket and flops down by the radiator."
 → **If they took the thimble (not in a containment jar):** 🔊 **READ ALOUD:** *"Wherever you put the thimble, it is still warmer than it should be."*
 → **If they left it with Emmerich:** 🔊 **READ ALOUD:** *"The counter is empty: no receipt to file, nothing to log."*
 
@@ -569,12 +569,12 @@ mechanical_focus: "TEACH: Group Action, Assist, Twice-Born Favor. REINFORCE: Res
 **[MUSIC CUE: music-greta-waltz.mp3]** ✅ *(optional — when she enters)* · **[IMAGE CUE: npc-greta-fenn.png]** ✅ *(fire after her first line, not before)*
 
 > 🔊 **READ ALOUD:** "The shop door opens, and Greta Fenn comes in shaking the rain off a clipboard."
-> → **If they seized the thimble:** 🗣 **SAY** *(Greta — dry, brisk)*: *"I need Form 22-A. That is the form for taking an Anchor from someone who can walk around. Two signatures, please."* ⏸ **REACTION STOP.**
-> → **If Emmerich was killed:** 🗣 **SAY** *(Greta — flat, crossing out one word)*: *"I need Form 22-A, amended. The subject was listed as able to walk, and now he is not, so I am crossing that out. Two signatures, please."* ⏸ **REACTION STOP.**
-> → **If they warned him:** 🗣 **SAY** *(Greta — dry)*: *"I need Form 31, for a job that was not finished. You did not take the item, so I need two signatures and a line saying why."* ⏸ **REACTION STOP.**
+> → **If they seized the thimble:** 🗣 **SAY** *(Greta — dry, brisk)*: *"I need Form 22-A. That is the form for taking an Anchor from a living person. One signature, please."* ⏸ **REACTION STOP.**
+> → **If Emmerich was killed:** 🗣 **SAY** *(Greta — flat, crossing out one word)*: *"I need Form 22-A, amended. The subject was listed as living, and now he is not, so I am crossing that out. One signature, please."* ⏸ **REACTION STOP.**
+> → **If they warned him:** 🗣 **SAY** *(Greta — dry)*: *"I need Form 31, for a job that was not finished. You did not take the item, so I need one signature and a line saying why."* ⏸ **REACTION STOP.**
 > → **Add-on, Session 1 carry-overs:** *(filed nothing in S1)* 🗣 **SAY** *(Greta)*: *"And Form 47-B, from the theater. Still overdue."* · *(Gerald went to the Ministry)* 🗣 **SAY** *(Greta)*: *"Quick follow-up on 47-B: which hand was dominant?"*
-> → **If they took it but warned him (the partial):** 🗣 **SAY** *(Greta — dry)*: *"I need Form 22-A with an attachment. You took the item, but you also warned the owner first, and the Ministry wants that explained. Two signatures, and one or two sentences on why you warned him."* ⏸ **REACTION STOP.**
-> → **Add-on, if the scanners pinged (any branch where the van was called):** 🔊 **READ ALOUD** *"She puts seven forms on the counter."* ⏸ **REACTION STOP.** 🗣 **SAY** *(Greta — a mild expression of professional disappointment)*: *"Between the scanners and the Peacekeepers' report, that is seven forms. I brought all seven."*
+> → **If they took it but warned him (the partial):** 🗣 **SAY** *(Greta — dry)*: *"I need Form 22-A with an attachment. You took the item, but you also warned the owner first, and the Ministry wants that explained. One signature, and a sentence on why you warned him."* ⏸ **REACTION STOP.**
+> → **Add-on, if the scanners pinged:** 🗣 **SAY** *(Greta)*: *"And the Peacekeepers' report is attached. I will file it."* (No extra forms, no extra signatures; GM 2026-12-21.)
 > 🔒 **GM ONLY:** she always has the right form, and she is always slightly put-upon about having to use it.
 
 ### The Evening Call — Thorne's Tell 4

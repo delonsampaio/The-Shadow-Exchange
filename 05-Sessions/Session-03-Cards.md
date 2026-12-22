@@ -57,7 +57,9 @@ purpose: "Card-mode run of Session-03-Prep.md. Rules in Session-Boot §3a. Run s
 - try to board a train → 🔊 "The red platform is empty. The departure board ticks."
 - go to the workshop or job board → as Session 2 `g11` (the repairman is never named)
 - find the man in the back booth → one nod, no deal
+- bring PTOLEMY something strange → they have nothing to bring yet. The Appraiser's Gamble is a Downtime activity after the Ashby house (`g13a`) †
 - ask for help or news → say the price plainly: a rumour costs 1 Coin; real lore (a fact about the Twice-Born, the Ministry or a rare item) costs 1 Twice-Born Favor. Nobody has to pay. Never take both
+- **anything else they say to Cosma, Bram or Dev** → one short in-character line that gives nothing new (Bram: "Move along, it isn't against the rules yet."; Dev: "What can I get you?"; Cosma answers only what is asked and says "I don't know" if she doesn't) †
 
 **Exit:** 🔊 "The turnstile lets you out somewhere different every time." Roll 1 die: 1 a pier · 2 a laundromat at 3 am · 3 a cemetery gate · 4 behind a closed theater · 5 a bus shelter (the bus doesn't stop) · 6 their own front door. On 1–5: 🔊 "It takes forty minutes through the damp streets to walk back to Curios & Chronicles." Then cue `location-curios-exterior.png` caption "Curios & Chronicles".
 
@@ -89,6 +91,7 @@ TV `card:null`
 - read the dates closely (no roll) → the sale contract is dated **before** the haunting complaint
 - ask "Who is Stalls Holdings?" → "It's on the form." She doesn't know more †
 - refuse to initial → she waits, knitting; still no → she leaves the pages on the counter and the job goes ahead †
+- **anything else they ask** → she answers in one dry sentence and goes back to the pages †
 
 ★ **Then, in your words:** Stalls will meet them this afternoon if they want the pitch. His money is for emptying the house; the Ministry's form still wants the needle handed in.
 ★ **Table decision, say it plainly:** "Do you take ten minutes to hear Stalls's pitch first, or go straight to getting ready for the house?"
@@ -114,6 +117,7 @@ TV `card:null`
 - ask whose numbers are on the card → "An answering service. And legal." †
 - ask about Mrs. Ashby → he has never been past the front hall †
 - ask for more money → he can't; it's all "structured" †
+- **anything else they ask** → he answers fast and cheerfully with nothing new, and offers more coffee †
 
 **Exit:** 🔊 "You leave Stalls with his two cups and walk back to the bookshop to get ready." `[IMAGE CUE: location-curios-exterior.png]` caption "Curios & Chronicles" → `g4`
 
@@ -174,7 +178,7 @@ Then **"go"** on arrival.
 
 **If they →**
 - ask the neighbour across the street → she isn't surprised, and says so
-- bring Gerald → in his boots and jacket nobody stares; without them: Detection +1 †
+- Gerald comes (always with Owen) → in his boots and jacket nobody stares; without them: Detection +1 †
 - attack on sight → `g11F`
 
 🔒 **Detection:** four segments; show it at the first tick; full = Drennick and Foss knock (`gx`).
@@ -210,6 +214,7 @@ When they step inside (or after a beat, if they wait at the door) → `g8`.
 - ask how long she has lived here → "Forty years." Which forty she doesn't say †
 - snatch the needle from her hair → Finesse · Desperate / Limited · 1 XP; if they get it, that is taking it by force (`g11F`) †
 - attack → `g11F`, no more comedy
+- **anything else they ask** → she answers in one plain, brisk sentence about the house, the tea or manners; never about Thomas; then she waits †
 
 ---
 
@@ -310,6 +315,7 @@ A **crit** on Study or Attune opens the Thomas option: 🔊 "A funeral card is t
 - ask where she got the story → a weekly penny-dreadful; she lends them an issue †
 - (Gerald is there) → she takes him for a character in the serial †
 - threaten or hurt her → `g11F`
+- **anything else they ask** → she answers cheerfully about the soup, Thursdays or the serial and offers more soup †
 
 ★ **To end it:** Mabel, **exactly:** "Agnes. Not a good time." Agnes: "You look peaky." 🔊 "In the doorway light, Mabel does look pale. Agnes leaves, and promises to be back next Thursday."
 **Exit:** stop the comic music, let it go quiet → the choice.
@@ -369,7 +375,8 @@ TV `image:null`, caption "Apex Aegis"
 - talk → Consort or Sway · Risky / Standard · 6 they leave · 4–5 they leave, "we'll be in touch" · 1–3 they call it in, +1 Heat †
 - show the signed Form 88-D → the talk roll is **Controlled**; they have never heard of Stalls Holdings †
 - fight → Skirmish Desperate / Limited (armour) · 1 XP · their blows Level 2 harm (resist: Prowess) · a kill: +2 Heat, Apex −2, Cleaners later
-- stall → Drennick brings the beet back up
+- stall → Drennick and Foss start their beet argument ("It's a vegetable." "It has a texture."; the players have not heard it before)
+- **anything else they say or ask** → they write it down and ask the next question; nothing new †
 
 ---
 
@@ -424,6 +431,7 @@ The trouble itself can't be resisted; harm or Heat inside it can. Never Demonic 
 - **Long-Term Project:** marks 1 / 2 / 3 / crit 5
 - **Train:** 1 XP on an attribute or playbook track, not the firm's (2 on the playbook track), once per track
 - **Acquire Asset:** as tonight, but now it uses an activity
+- **Appraiser's Gamble** *(only if they kept a jar; a PC who paid or settled PTOLEMY's charge goes down; it uses an activity)* †: ★ "You take the jar to PTOLEMY, and it will tell you what it is. Roll Study or Consort, Risky / Standard." **6** it reads the jar without opening it: what it holds and whose memory it is, that Mabel put it away so she would not feel it, and one more fact (the GM's choice: relevant, never comfortable) · **4–5** the same, but the jar hums in the carrier's pocket and they feel the memory once · **1–3** the jar cracks and the memory is gone. **What it gives them:** a safe, known jar (keep it: +1 die on Consort or Attune with a ghost, as above), the answer to what the jar is, on a 6 a story fact, and **a read jar sells for 6 Coin instead of 4** (collectors pay for a jar with a known history) † It cannot help the choice at `g11`, which is already done
 - A friend or contact helping: +1 die. After a downtime roll (not Vice), 1 Coin raises the result one step
 
 **If they ask what a word means** (one line each)
@@ -468,6 +476,7 @@ TV `image:null`, caption "The bookshop"
 - let it pass → "Good night, then." `tell 5 planted`
 - ask how he knows → "It was in the Meridian report." (for the tunnels line: "Every old harbour map shows them." †) `tell 5 caught`
 - ask about Stalls Holdings → "Doesn't ring a bell. Developers come and go." †
+- **anything else they ask** → smooth and warm, nothing new: "I'll look into it. Get some rest." He never names Merton or a collar †
 
 🔊 "The line clicks off."
 

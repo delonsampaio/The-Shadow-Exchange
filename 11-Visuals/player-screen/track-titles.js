@@ -27,6 +27,7 @@ window.TRACK_TITLES = {
  "music-score": "The Job",
  "music-subway-loop": "Beneath the City",
  "music-supernatural": "Something Wrong",
+ "music-tense-chase": "Pursuit",
  "music-tense-talk": "Careful Words",
  "music-theater-loop": "The Fairground Grand",
  "music-vocal-bookshop-radio": "Shop Radio",

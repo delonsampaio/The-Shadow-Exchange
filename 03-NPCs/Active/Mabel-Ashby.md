@@ -32,7 +32,7 @@ She stayed because Thomas was still alive, and she was not going to leave him ra
 
 ## The Grief Jars
 
-A cabinet in the kitchen contains mason jars sealed with wax. Each holds a compressed memory — not her memories, Thomas's. He did not know what they were. She does.
+A cabinet in the kitchen contains mason jars sealed with wax. Each holds a compressed memory of her life with Thomas: her own memories of him, which she put away so she would not have to feel them (GM 2026-12-21: the cards say "Mabel's memories"; the earlier line "not hers, Thomas's" is retired). Thomas never knew about the jars. She does.
 
 Notable jars:
 - *Thomas's birthday, the good one:* He didn't like the cake. She knew he didn't like the cake. He ate three pieces anyway.

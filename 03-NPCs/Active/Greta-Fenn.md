@@ -29,7 +29,7 @@ available: Session 1 downtime (first in-person visit — two years of forms by m
 ## Comic Beats
 
 - **Form numbers for everything.** A Barghest in a basement is "Form 47-B, Non-Standard Biological Event, Commercial Classification." A Twice-Born witness is "Form 12, Civilian Resonance Exposure — Voluntary vs. Involuntary Classification pending." She reads them aloud without irony.
-- **Never surprised.** The crew produces something impossible in front of her. She says: *"That's a 91-C. I'll need two signatures."*
+- **Never surprised.** The crew produces something impossible in front of her. She says: *"That's a 91-C. I'll need one signature."* **Restraint (GM, 2026-12-21):** one form and one signature per visit, said plainly, with one sigh. The joke is her manner, never a pile of forms.
 - **The wrong question.** She asks follow-up questions that are technically relevant but wildly mundane given the circumstances. *"And the approximate square footage of the space where the incident occurred?"*
 - **The PTOLEMY situation.** She and PTOLEMY have a professional relationship. She disapproves of its filing system. It has charged her for the opinion. She paid it. She filed a form about the transaction.
 

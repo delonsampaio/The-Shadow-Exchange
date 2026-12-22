@@ -335,6 +335,17 @@ Structure: Seamless loop — no clear beginning or end, no melodic resolution, j
 
 ---
 
+**The Tense Chase** — the Meridian Door Chase (Session 2, serious version, 2026-12-21) *(loop, ~92 s)*
+Save as: `music-tense-chase.mp3`
+```
+[Instrumental] Genre: tense modern thriller chase score, serious and urgent, no comedy at all. BPM: 132. Key: D minor, driving and dark.
+Instrumentation: Lead — pulsing low cello and double-bass ostinato in short repeated notes, tense staccato strings in 16ths above it. Support — heavy taiko-style war drums and a deep floor tom on every beat, a distorted muted-electric-guitar pedal note, sparse brass stabs, a high shimmering violin tremolo that rises on the second half.
+Production: Dry, close, cinematic, dense low end; no cartoon sounds, no whistles, no woodblocks, no surf guitar, no spy-caper style.
+Structure: Built to LOOP: no intro, no outro, no stinger, no fade. 0:00 to 0:30 steady driving pulse. 0:30 to 0:55 strings climb, brass stabs enter. 0:55 to 1:20 full intensity, last bar drops back to the opening ostinato at the same tempo and key.
+```
+
+---
+
 **The Caper Chase** — the Meridian Door Chase (Session 2), any Scooby chase *(loop, ~75–90 s)*
 Save as: `music-caper-chase.mp3`
 ```

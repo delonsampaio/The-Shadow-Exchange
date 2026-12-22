@@ -8,7 +8,7 @@ purpose: "Card-mode run of Session-02-Prep.md. Rules in Session-Boot §3a. Run s
 
 # Session 2: cards
 
-**Tone:** banter in · no jokes at the choice · full chase comedy · **no jokes at all inside the Subway** · humour returns on the pier.
+**Tone:** banter in · no jokes at the choice · a tense, serious chase (no jokes; GM 2026-12-21) · **no jokes at all inside the Subway** · humour returns on the pier.
 **Teach tonight:** Group Action, Assist, Twice-Born Favor.
 **Safe stops:** after the choice's passage (before leaving the building) · after the Favor lesson · after the exit. **Never at the railing.**
 **If they attack anyone:** `Lethal-Path-Quick-Table.md`.
@@ -39,10 +39,11 @@ purpose: "Card-mode run of Session-02-Prep.md. Rules in Session-Boot §3a. Run s
 🔊 **READ ALOUD:** "A second Ministry envelope arrives. It's damp, with the Ministry seal on the flap, and it's dropped on the counter without a word. By the time the bell over the door stops ringing, the courier is gone."
 Who opens it? Then:
 🔊 **READ ALOUD:** "Inside is a grainy surveillance photo of a shop window on a second floor, marked up in red."
+`[IMAGE CUE: location-emmerichs-shop.png]` caption "Ministry surveillance photo" (this is the photo; the contract card follows on "go") †
 `[PLAYER SCREEN: card style contract, title "MINISTRY — PEST CONTROL ORDER"]` "ANCHOR ITEM RETRIEVAL" · "SUBJECT: EMMERICH (no first name on file)" · "LOCATION: THE MERIDIAN, SECOND FLOOR" · "ITEM: ONE SILVER THIMBLE, PRESUMED ANCHOR CLASS" · "PAYS: 4 COIN ON DELIVERY" · "PRIORITY: STANDARD" · "DO NOT DISTURB CIVILIAN ROUTINE."
 
-🎭 **READ ALOUD:** "Greta left a red ink pad by the till when she came by. Consequence has stepped in it and pressed a neat **paw print** onto the Ministry receipt."
-★ **Say it exactly:** "Whoever signs for the envelope has to explain to Greta why the firm's managing partner is a cat." Who signs?
+🎭 **READ ALOUD:** "A Ministry delivery receipt is clipped to the envelope. It says: sign and keep on file. Greta left a red ink pad by the till when she came by, and Consequence has already stepped in it and pressed a neat **paw print** on the signature line."
+★ **Say it exactly:** "Greta reads every receipt in this shop. Someone has to sign under that paw print, and explain to her why the firm's managing partner is a cat." Who signs? (No roll. The courier is gone; this is only the firm's own copy †)
 
 🔒 **THE JOB**
 - Ask the opener: what does your face do at "ONE SILVER THIMBLE"?
@@ -62,19 +63,19 @@ Who opens it? Then:
 `[MUSIC CUE: music-approach.mp3]` · `[IMAGE CUE: map-city-s02.png]` "Old City → The Meridian"
 **Clear the contract card now** (`card:null`) so the map shows.
 🔊 **READ ALOUD** *(the trip; GM 2026-12-20: nobody teleports)*: "The rain follows the van across the Old City. The streets get wider and cleaner, and then the shop windows start. The Meridian is lit up like a showroom, with a camera on every corner."
-★ **Table decision, say it plainly:** "Nothing to decide yet. You plan when you can see the target. If you set something up earlier that would help, you can flash back to it."
+★ **Table decision, say it plainly:** "Nothing to decide yet. You plan when you can see the target. If you set something up earlier that would help, you can flash back to it: say what you did, and it costs 0 to 2 Stress (usually 0 for something simple)."
 🔒 Offer a Flashback. A callback to their cover (Bug'n You) is welcome. The Meridian has the city's heaviest Apex scanners: anything openly strange ticks Detection faster. `g3` on arrival.
 
 ---
 
 ## `g3` · Thorne on the street
-`[IMAGE CUE: location-meridian-street.png]` caption "The Meridian" *(GM 2026-12-20: the picture has no Thorne in it, so the caption names the place)*
+`[IMAGE CUE: location-meridian-street.png]` caption "The Meridian" until he steps out; then `[IMAGE CUE: npc-thorne-street.png]` caption "Elias Thorne" (new 2026-12-21: two coffees, the EMMERICH & DAUGHTER sign across the lane), and back to `location-meridian-street.png` "The Meridian" when the talk ends
 🔊 **READ ALOUD:** "The van stops on a side street, and you walk the last stretch along an older cobbled lane, toward the address in your envelope. A man in a charcoal field coat steps out of a coffee shop with a paper cup in each hand. He holds one out to the nearest of you."
 
 🔒 **THORNE** — warm, easy, a beat too well-calibrated
 ★ **Say it exactly:** "Elias Thorne — we met at the theater. I was in the neighborhood."
-★ Gerald along → 🔊 "Gerald goes behind the nearest pair of legs and stays there." Never explain.
-★ **Then read:** 🔊 "He looks past you, up at the gold letters on a second-floor window: EMMERICH & DAUGHTER, the address in your envelope. Then he looks back at you."
+★ **Gerald (always with Owen)** → 🔊 "Gerald goes behind the nearest pair of legs and stays there." Never explain.
+★ **Then read:** 🔊 "He looks past you, up at the gold letters on the sign across the lane: EMMERICH & DAUGHTER, the address in your envelope. Then he looks back at you."
 ★ 🔒 **Tell 3:** he holds that look half a second too long. Nothing in his cover story connects him to the Meridian.
 
 **If they →**
@@ -85,6 +86,7 @@ Who opens it? Then:
 - ask why Gerald hid → he laughs it off †
 - ask about the **E** stamp on the envelope → "Requisitions stamps everything twice. Half their pads are smudged." †
 - 🔒 Never let him name Merton or a collar: he only ever knew the bulldog (asked about a second creature near the theater: "Nothing crossed my desk."). Gerald is too busy hiding to bark at his lies †
+- **anything else they ask** → he answers warmly with something half true and plain (his job, the weather, the neighborhood), says nothing about Emmerich, the Subway, a second creature, or Apex plans, and is pleasantly firm: "I'd tell you if it mattered." Pressed three times: he checks his watch, says "I have somewhere to be," and leaves early †
 - keep the coffee for later → note who has the cup (Emmerich or someone like him could learn from it)
 
 ★ Let them react first (the coffee, the look at the window). Then:
@@ -101,7 +103,7 @@ TV caption "The Meridian" (street picture; `location-emmerichs-shop.png` optiona
 🔊 **READ ALOUD:** "It's late afternoon on a weekday, and the street lamps are coming on. The shopping district is loud and crowded, with small Resonance signals everywhere, so many that no single one stands out. Emmerich's shop is on the second floor. Gold letters on the window say **EMMERICH & DAUGHTER**. The '& DAUGHTER' has been there a long time. Nobody ever took it down."
 
 🎭 **READ ALOUD** *(before the observation)*: "Across the street, a shop clerk sees the three of you hanging around in your coats and takes you for secret shoppers. He is thrilled. He holds up a bottle of perfume labelled **MIDNIGHT IN BRUSSELS.**"
-🔒 **If they →** let him spray → +1 die to blend in, and every Meridian NPC remarks how expensive they smell · refuse → he takes it personally; nothing else
+🔒 **If they →** let him spray → ★ **tell the players:** "Whoever got sprayed has +1 die on any roll to blend in or pass as a shopper tonight." Every Meridian NPC remarks how expensive that person smells † · refuse → he takes it personally; nothing else
 🔊 "The clerk wanders off."
 
 **Stop joking here.**
@@ -134,19 +136,21 @@ He is a tailor. He has always been a tailor. The silver thimble is on his hand."
 
 🔒 **EMMERICH** — gentle, unhurried; he does not fight
 ★ **Say it exactly:** "You're not here for a coat."
-★ **Table decision, say it plainly** *(GM, 2026-12-20)*: "Emmerich knows you are not here to buy a coat, and the street outside is watching. Whoever answers him rolls now. The roll decides how much attention the street gives you."
+🔒 **Why he knows (no roll, whatever the plan):** a Twice-Born can tell what a visitor came for (the thimble); he cannot tell who sent them or what comes next. It is who he is, not a failed cover. He says it kindly, not as an accusation. The roll below is about Apex's scanners and cameras on the street, not about whether he sees through them †
+★ **Table decision, say it plainly** *(GM, 2026-12-20)*: "Emmerich can tell what you came for. That isn't a failed roll; it's who he is. The Meridian has Apex scanners and cameras on every corner; they can't see through the window, but they pick up anything Resonant. Detection is the clock for how close they are to noticing you. Whoever answers him rolls now. The roll decides how close the scanners come to noticing you."
 *(Engagement critical: they are already past the first obstacle. Skip this roll: Emmerich steps away from the window, Detection 0.)*
 **Roll** (whoever speaks; Sway, Consort, Finesse or Command) at the engagement Position and the plan's Effect
 - **6** he steps away from the window and gives them time; Detection 0, Apex arrives late (+1 die on their first roll against Apex, to one PC of their choice †)
-- **4–5** he stays quiet, the street watches: Detection +1
-- **1–3** a scanner chirps outside: Detection +2
+- **4–5** he stays quiet, but a scanner on the street picks up a faint Resonant reading: Detection +1
+- **1–3** a scanner chirps outside, loud: Detection +2
 - Desperate roll → 1 XP · offer Resistance on every consequence (it lowers a Detection tick, or avoids the thread of dread)
 - First Detection tick → clock on TV: four segments, full means they're caught out
 - say "Ministry" to his face, or touch his sewing kit → he goes very still; he does not raise his voice
 - threaten, mock or linger → 🔒 without anyone noticing, he stitches a thread of dread into one coat: shadows seem to follow that character until it's removed. Not lethal
 - ask "Where's your daughter?" → he straightens something on the worktable: **exactly:** "The sign is accurate." (she died in 1847; don't explain)
 - ask what happens if they take the thimble → he doesn't say; he looks at his hand †
-- **Gerald along** (boots, jacket) → the child just sees a funny dog in boots (Owen stops any booted "handshake"); Emmerich glances at the boots and says quietly: "Someone else's thread bled onto him." He never says Barghest †
+- **anything else they ask or say** → he answers briefly and gently about his trade, the street or the child (buttons, thread, the weather). He never says what he is, who sent them or what comes next; if it is about the thimble, he looks at his hand †
+- **Gerald (always with Owen)** (boots, jacket) → the child just sees a funny dog in boots (Owen stops any booted "handshake"); Emmerich glances at the boots and says quietly: "Someone else's thread bled onto him." He never says Barghest †
 - ask the mother and child to step out → "Come back Thursday for the buttons." They go †
 - hand him the coffee cup Thorne gave them → 🔊 "His fingers touch the paper cup, and he goes pale." **Exactly:** "Three lives in one sleeve. Two of them displaced." He means the man who held the cup. No name until he is hidden safely
 
@@ -157,7 +161,8 @@ He is a tailor. He has always been a tailor. The silver thimble is on his hand."
 
 🔒 **THE THIMBLE** — say the job in one line: "On paper you came for a thimble. It's Emmerich's Anchor, and taking it unravels him. The job now is what you do with him and it."
 ★ **Cost first:** it is on his hand; if it comes off, he is gone within hours.
-★ **Table decision, say it plainly** *(GM, 2026-12-20)*: "Emmerich has the thimble on his hand, and he is not going to give it up lightly. You decide what to do with him and it. Nothing is rolled until you say what you do. The Ministry order pays 4 Coin on delivery. If you warn him first and still take it, the Ministry pays 2."
+★ **Table decision, say it plainly** *(GM, 2026-12-20)*: "Emmerich has the thimble on his hand, and he is not going to give it up lightly. You decide what to do with him and it. Nothing is rolled until you say what you do. The Ministry order pays 4 Coin on delivery. He already knows you came for the thimble, but he does not know who sent you or what happens next. To "warn" him means to tell him that: the Ministry sent you, they will come for it either way, and how long he has before they do. It is a courtesy, not a threat. If you warn him first and still take it, the Ministry pays 2, because the order says do not disturb him, and warning him counts as tipping off the target. The Ministry had a camera on that window (that's where the photo came from), so they will know."
+🔒 **How the Ministry knows** *(2026-12-21)*: the same surveillance that took the photo watched the shop, and Greta's Form 22-A asks about it later. Lying about it isn't a roll tonight; if someone tries, Greta's form is where it comes out †
 Ask openly. Options stay private unless they are stuck.
 
 | Choice | Pays | What follows |
@@ -196,15 +201,15 @@ Ask openly. Options stay private unless they are stuck.
 ---
 
 ## `g6` · The door chase
-`[MUSIC CUE: music-caper-chase.mp3]` *(inline, as they leave)* · `[IMAGE CUE: npc-drennick-foss.png]` caption "Apex Aegis"
-**If anyone died:** `music-approach` instead.
+`[MUSIC CUE: music-tense-chase.mp3]` *(inline, as they leave; GM 2026-12-21: the chase is serious now; new tense track, GM to listen and approve)* · `[IMAGE CUE: npc-drennick-foss.png]` caption "Apex Aegis"
 🔊 **READ ALOUD** *(leaving the shop; GM 2026-12-20)*: "The stairs down are narrow. At the bottom, the street door is propped open." *(Carrying the thimble: add "It is warm in your hand the whole way down.")*
-🔊 **READ ALOUD:** "Outside the door wait two Apex Aegis Peacekeepers in dark coats and earpieces: a tall, deadpan man holding a clipboard, and a shorter, angrier one jabbing a pen at it. They are in the middle of an argument, and they finish it before they notice you."
+🔊 **READ ALOUD:** "Outside the door wait two Apex Aegis Peacekeepers in dark coats and earpieces: a tall, calm man with a clipboard and a handheld scanner, and a shorter, harder one beside him. The scanner is chirping. They look up at the door as you step out."
 
-🔒 **DRENNICK** (tall, calm, deadpan; defends beets) · **FOSS** (short, intense; hates them) — competent, and they always finish the thought
-★ **Exactly:** Drennick: "—and I'm saying it's a vegetable, Foss. It's not a threat." · Foss: "It has a **texture.**" · Drennick: "Noted."
+🔒 **Why Apex is here, even at a low Detection** *(2026-12-21)*: Detection measured how close the scanners got to catching the crew *inside*. Taking an Anchor off its owner is a separate, loud Resonance spike that every scanner on the block reads, so a patrol is dispatched whatever the clock said. Detection only decides how ready they are: 0–1, the two are still reading the scanner and have only just looked up (the card as written); 2–3, they are already looking up at the door; if the clock filled, they are inside the stairwell †
+🔒 **DRENNICK** (tall, calm, flat) · **FOSS** (short, intense, official) — competent and cold; no jokes tonight
+★ **Exactly:** Drennick: "The reading is strong. Second floor, and now this door." · Foss: "Then it's them." · Drennick: "Noted."
 ★ 🔊 "The shorter one takes the clipboard, lifts his comms unit, and reads from it in a flat, official voice."
-- Carrying the thimble (the scanner caught it the moment it left his hand, even if jarred now) → Foss, **exactly:** "Unlicensed extraction detected on the second floor, Meridian block. I'm flagging **Curios & Chronicles** for a compliance review. Priority: standard." In plain terms, for you: Apex has reported the firm for taking something, and a review is coming.
+- Carrying the thimble (the scanner caught it the moment it left his hand, even if jarred now) → Foss, **exactly:** "Unlicensed extraction detected on the second floor, Meridian block. I'm flagging **Curios & Chronicles** for a compliance review. Priority: standard." In plain terms, for you: Apex has reported the firm for taking something, and a review is coming. **Why "unlicensed" when the Ministry sent you:** the Meridian is Apex's territory, and Apex requires its own permit for anything taken from it; the Ministry's order doesn't count with them. The two don't recognise each other's paper †
 - Warned and carrying nothing → Foss, **exactly:** "That's the bookshop. The ones from the theater **thing.**"
 
 ★ **Table decision, say it plainly** *(GM, 2026-12-20)*: "Two Apex Peacekeepers have stopped you at the street door. Nobody has drawn a weapon. You decide now: stand and talk to them, bluff them, run, or fight. Fighting is Desperate and brings heavy Heat. Nothing is rolled until you say what you do."
@@ -213,10 +218,12 @@ Ask openly. Options stay private unless they are stuck.
 - stand and talk → compliance interview (below)
 - run → "Right. Get them." and the chase (below)
 - fight → Skirmish Desperate / Limited (armour under the coats) · Desperate = 1 XP · their blows Level 2, resist with Prowess · a kill: +2 Heat, Apex −2, Cleaners later · no beet jokes once weapons are out · offer once: talk or run · however it goes, the second van turns in and they duck down an alley → `g7`
+- show the Ministry order → Foss, **exactly:** "Ministry paper. This block needs Apex's. Noted." It doesn't stop the review, but it gives +1 die on the interview roll (they're honest and it shows). Never let it name who at the Ministry sent them †
 - try a cover story → they fully engage and have follow-up questions; Foss: "Drennick, is that real?" "…Noted." Run it as the interview below (Sway or Consort) †
 
 ### Interview
-Foss: "Right. Get the paperwork." · "Name of the firm?" · "Reason for the extraction?" · "Is the cat licensed?"
+Foss: "Right. Get the paperwork." · "Name of the firm?" · "Reason for the extraction?" · "Is the animal licensed?"
+**Anything else they say or ask** → Foss writes it down and repeats the next question; he does not argue, and tells them nothing new †
 ★ **Teach Group Action:** everyone signs together, everyone rolls, best die counts; the leader takes 1 Stress per teammate whose best was 1–3.
 ★ **Table decision, say it plainly:** "Everyone rolls Consort together, a Group Action: one of you leads, and the best die counts. A bad result ticks the Detection clock."
 **Roll:** Consort · Risky / Standard · **6** Foss ticks a box and steps back · **4–5** Detection +1, "I'll be in touch" · **1–3** Detection +2, he radios the van
@@ -228,26 +235,27 @@ Foss: "Right. Get the paperwork." · "Name of the firm?" · "Reason for the extr
 ★ **Table decision, say it plainly:** "You run. Up to three Group Prowl rolls, one per set of doors. Detection ticks on a bad result, and if it fills, Foss is waiting at the dead end."
 **Roll:** group Prowl (Owen 1d; Johnny and Thatch 0d, so 2d keep lowest; name one PC as leader before rolling; nobody Assists a group roll they are in) · Risky / Standard · up to three, one per "door" · best die: **6** no tick · **4–5** Detection +1 · **1–3** +2
 
-**One gag per door** (🔊 read straight):
-- "The boutique's changing-room door opens onto a florist. The florist is not surprised."
-- "A revolving door goes round once too many times. You come out where you went in."
-- "A mannequin display falls over. All of the mannequins are wearing Foss's coat."
-- "A wedding cake rolls down the pavement. Nobody ever finds out where it came from."
-- "You pass the same shop door three times. It is the same shop door."
-- "Foss, running, is wearing a wig. Nobody knows why. He doesn't either."
-- Ask who says "we should split up"; they decide, no roll.
-- A Peacekeeper shouts "Ministry-licensed?" What cover do they shout back?
+**One obstacle per door** (🔊 read straight, no jokes; GM 2026-12-21):
+- "You push through a crowd on the pavement, shoulder to shoulder. Behind you a whistle blows."
+- "A scanner gate drops across the passage ahead. Its light turns from green to red."
+- "You duck into a service passage between two shops. The chain across it is new."
+- "A grey Apex van swings across the end of the street. Its side door is already sliding open."
+- "You turn a corner and come out on the same street, two shops down. Foss is on the radio, describing your coats."
+- "Both Peacekeepers have stopped talking. They aren't hurrying. They are closing the street."
+- ★ **Other actions (GM 2026-12-21):** Prowl is the default, but a group roll can use any action that fits what they describe. Say it plainly: "Prowl is slipping away. If you'd rather do it another way, say how." Suggestions †: **Finesse** (dodge through the crowd) · **Skirmish** (shove through: Desperate) · **Command** (shout a path clear) · **Sway** (bluff the Peacekeepers) · **Wreck** (break the chain) · **Tinker** (jam the scanner gate). All of them roll the same action together; the Position and Effect stay Risky / Standard unless the plan is clearly better or worse. Results as above
+- If someone says "we should split up": they may; the table decides, no roll.
+- A Peacekeeper shouts "Ministry-licensed?" What cover do they shout back? A good one gives +1 die on the next roll †
 
-★ **After the second door, teach Assist** on one player's own roll: a revolving door traps the trailing one (Finesse or Wreck · Risky / Standard). One teammate only may spend 1 Stress for +1 die, and shares the consequence (on a 1–3: Detection +1 and Level 1 harm); how do they help?
+★ **After the second door, teach Assist** on one player's own roll: a scanner gate drops on the trailing one (Finesse or Wreck · Risky / Standard). One teammate only may spend 1 Stress for +1 die, and shares the consequence (on a 1–3: Detection +1 and Level 1 harm); how do they help?
 **6** clear · **4–5** clear, Detection +1 · **1–3** pinned: Detection +1 and Level 1 harm (resist: Prowess) †
-**Gerald along** (boots, jacket): Foss, in the Interview: "And the dog in the boots: service animal, or staff?" (Form 47-B(ii) covers it) · in the chase he shoulders doors open in his boots and can't close them; on a 1–3 a boot snags on a handle and a hand shows (Detection +1) unless someone grabs it †
+**Gerald (always with Owen)** (boots, jacket): Foss, in the Interview: "And the dog in the boots: service animal, or staff?" (Form 47-B(ii) covers it) · in the chase he shoulders doors open in his boots and can't close them; on a 1–3 a boot snags on a handle and a hand shows (Detection +1) unless someone grabs it †
 
 **Exit:** the route dead-ends in an alley. At Detection 4, offer the Flashback now (see g7), before Foss appears. If nobody flashes back, Foss is there, **exactly:** "Not this way."
 
 ---
 
 ## `g7` · The railing — no jokes from here
-★ **Flashback** (0–2 Stress; the player pays it, usually no roll): only useful if Detection reached 4, to hold Foss back before he reaches the alley (a rope someone left, a door jammed earlier, a cart across the passage). If it works: Detection −1, and Foss is not at the alley mouth. Otherwise skip it.
+★ **Flashback** (0–2 Stress; the player pays it, usually no roll): only useful if Detection reached 4, to hold Foss back before he reaches the alley (a rope someone left, a door jammed earlier, a cart across the passage). If it works: Detection −1, and the van and Foss are not at the alley mouth ahead (a trap like spikes stops the van, not two men on foot: the Peacekeepers are still behind them, running). Otherwise skip it.
 `[IMAGE CUE: location-subway-entrance.png]` caption "Line 0" · `[MUSIC CUE: music-s02-the-railing.mp3]` · clear clocks
 
 🔊 **READ ALOUD:** "The alley ends at a brick wall. At least, it should. At the far end there's a green iron railing, waist high, with stairs going down: a subway entrance, in a city that has never had a subway. White tiles above it read **LINE 0 — ETHEREAL EXPRESS**. They look like they've been there since the 1920s.
@@ -272,12 +280,13 @@ The railing is still there, close enough to touch. You did nothing to find it. I
 ---
 
 ## `g8a` · The stairs
-**Gerald along →** he trots down at their heels, very quiet; the hall ignores him †
+**Gerald (always with Owen) →** he trots down at their heels, very quiet; the hall ignores him †
 Chase branch, past the fourth step: Drennick, **exactly:** "They're — where'd they go?" · Foss: "That alley doesn't go anywhere."
 🔊 **READ ALOUD:** "The stairs go down much further than they should. Nothing under this city goes down more than one floor, and you are on step thirty-seven.
-At step fourteen the traffic and the wind stop, all at once, like a door closing. From there on there is only your breathing. The iron railing is cold, solid and completely dry. The air gets heavier the lower you go, and it tastes faintly of metal.
+At step fourteen the traffic and the wind stop, all at once, like a door closing. Your stomach drops, like a lift that starts too fast, and it keeps dropping the whole way down. From there on there is only your breathing. The iron railing is cold, solid and completely dry. The air gets heavier the lower you go, and it tastes faintly of metal.
 The light changes on the way down, from orange street light to white fluorescent to a soft green that comes from nowhere you can see, like the inside of a fish tank.
 At the bottom, there is no telling how deep you are. It should be impossible."
+★ **Ask the table** *(GM 2026-12-21; the stomach drop in the read-aloud is a deliberate one-time exception to "never narrate what a player feels": it is their first time down, and it pays off later)*: "The traffic just stopped. What does your character do or feel?" Let each answer in a line; no roll. If nobody speaks: Gerald presses against Owen's leg and does not make a sound †
 
 ---
 
@@ -288,10 +297,11 @@ A transit map hangs on the north wall. None of the lines match this city, or any
 There are people here. Some of them aren't.
 Someone in a business suit reads the classified ads on a bench, with their shoes on backwards. A woman in a yellow coat laughs with a friend who has too many fingers. A teenager in a school uniform sleeps against a pillar, and the teenager's shadow points the wrong way.
 Nobody looks at you yet. This place has rules you don't know, and breaking one would be noticed.
-In the far corner, a piece of old leather luggage with brass clasps moves. It has no eyes. The clasps click in a slow pattern. It is looking at you. It was looking before you came down the stairs. It has been waiting."
+In the far corner, a piece of old leather luggage with brass clasps moves. It has no eyes, but the whole case has turned to face you, the way a person turns to look. The clasps click in a slow pattern, like someone counting. It turned to face you before you came down the stairs. It has been waiting."
 
 🔒 **THE HALL**
 - Study the map → `[IMAGE CUE: map-subway-schematic.png]` caption "The transit map"; the pencil line is never explained (🔒 the Line 0 / Omen plant; no red ink until Session 6)
+  🔊 **READ ALOUD** *(GM 2026-12-21: the card had a picture and no words)*: "Up close, the map is a tangle of coloured lines with station names in a script you almost read. Every line ends in a circle that has been scratched out. One line is drawn in faint pencil, newer than the rest. It starts at the stairs you came down and runs off the edge." **If they ask** what the pencil line is, where it goes, who drew it, or where a station is: 🔊 "The pencil line has no name. Nothing on the map says where it goes." Never explain it †
 - Smell: woodsmoke and a metal tang
 
 **If they →**
@@ -305,12 +315,12 @@ In the far corner, a piece of old leather luggage with brass clasps moves. It ha
 ---
 
 ## `g9` · PTOLEMY
-`[IMAGE CUE: npc-ptolemy.png]` caption "The luggage" (its name is not known yet)
-🔊 **READ ALOUD:** "The brass clasps on the top case tap against the leather: one tap, then two fast, then one. Slow and patient, and you understand every word."
+`[IMAGE CUE: npc-ptolemy.png]` caption "The luggage"; change it to "PTOLEMY" once it gives its name in the next read-aloud
+🔊 **READ ALOUD:** "The luggage is a battered leather case with brass clasps. The clasps tap against the leather in a slow pattern: one tap, then two fast, then one. You do not know how, but you understand it, as if it were speaking aloud."
 
-🔒 **PTOLEMY** (TOL-uh-mee) — flat, patient, a ledger. No jokes tonight. It is a fee for being observed, not an entrance fee. Gerald is not charged †
-🔊 **READ ALOUD** *(straight after the first, before any charge; GM 2026-12-20: the players must know what they are paying for)*: "It says: this hall keeps a ledger, and you are in it now. Each of you will be asked for one thing. It isn't Coin. It's something private about you, or a favor. If you agree, you owe it, and the ledger will ask for it later, not tonight. In return, it will deal with you: it will look at what you bring and tell you what it is. If you refuse, it writes that down, and it will not deal with you. If you argue, nothing changes now, and the next price goes up." †
-🔒 The price is for **being written into the ledger**, and what the players get is that PTOLEMY will deal with them (the Appraiser's Gamble, later). Nobody is thrown out for refusing. Do not say who allowed them down, or why (Mystery).
+🔒 **PTOLEMY** (TOL-uh-mee, like the Greek astronomer; the P is silent) — flat, patient, a ledger. No jokes tonight. It is a fee for being observed, not an entrance fee. Gerald is not charged †
+🔊 **READ ALOUD** *(straight after the first, before any charge; GM 2026-12-20: the players must know what they are paying for)*: "The clasps tap again, and the words come to you plainly: 'I am PTOLEMY. This hall keeps a ledger, and your names are in it now. The ledger will ask each of you for one thing. It is never Coin. It is something small and private, or a favor. If you agree, you owe it, and the ledger will ask for it on a later visit, not tonight. In return, the ledger will deal with you: it will look at what you bring and tell you what it is. If you refuse, the ledger writes that down and will not deal with you. If you argue, nothing changes tonight, but the next price goes up.'" †
+🔒 The price is for **being written into the ledger**, and what the players get is that PTOLEMY will deal with them (the Appraiser's Gamble: Session 3's second Subway visit, if they bring a grief jar or another strange object from the Ashby house; nothing to identify tonight). Nobody is thrown out for refusing. Do not say who allowed them down, or why (Mystery).
 🔒 Skip charge 1 for anyone whose Heirloom is The Weight
 ★ **Exactly,** one per character, pick from:
 1. "The ledger charges you: the exact weight of your Heirloom, in grams. It already knows."
@@ -333,6 +343,8 @@ In the far corner, a piece of old leather luggage with brass clasps moves. It ha
 - ask "When do you collect, and how?" → "When the ledger needs it." Later, as a small favor (an errand, a kept promise or a fact); not tonight †
 - ask "What does dealing with me mean?" → it will look at what you bring and tell you what it is (the Appraiser's Gamble, later); nothing else tonight †
 - offer Coin → "No." The price is not Coin †
+- ask what a monster, an Anchor or a place is, with nothing to show → it names a small price first (one more charge, like the first; nothing collected tonight). Once they agree, it answers in one plain sentence: what the thing is and one fact about it. It never says who allowed them down, what the Subway is or what the Omen is: 🔊 "The ledger does not hold that." †
+- show a photo or a drawing of an object → it will look; it names what the thing is, but not whose it was or what has happened to it; for that it needs the real object. ★ **Tell the players:** "With a photo, PTOLEMY can tell you what the thing is. For whose it was and what has happened to it, bring the thing itself." †
 - ask "Is this a toll to be here?" → one clasp, for "No" †
 
 🔒 Type who owes what: `ptol owen 2 paid`
@@ -355,6 +367,8 @@ In the far corner, a piece of old leather luggage with brass clasps moves. It ha
 🔒 **COSMA** — warm, unhurried, honest. She answers only what is asked, then stops. She is not hiding things; she does not know.
 
 **If they →**
+- take the candy, eat it, or ask what it does → **exactly:** "It's just candy. Burnt sugar and mint. The air down here sits heavy on the chest, and something sweet on the tongue makes it easier to ignore." 🔒 No rule tonight: no bonus, no cost. Do not say more (the candy matters later). ★ **Tell the players:** "The candy is only candy. No bonus." †
+- refuse the candy → she nods and puts it back: "Suit yourself. The offer stands." Nothing changes †
 - ask who is down here → **exactly:** "The Ministry's paperwork has a lot of names for us. Down here we say Twice-Born: people. Some have been people longer than anyone in this room has been alive. They aren't hiding from you. They're hiding from Apex, and from the parts of the Ministry that would rather they didn't exist."
 - ask "Why can we see this?" → **exactly:** "Everyone asks that first. I don't know why. I've watched this place do this for sixty years, and I still can't tell you. What I do know is that it can stop being there. One day you could walk to the stairs and find only a brick wall."
 - ask about the luggage → **exactly:** "The luggage in the corner is PTOLEMY. Not a man — just the luggage. If you agreed to its price, keep your word when it calls it in. If any of you refused, settle it next time. It's very fair about it, and what you owe it adds up."
@@ -362,26 +376,32 @@ In the far corner, a piece of old leather luggage with brass clasps moves. It ha
 - tell her the truth about Merton → she is quiet a long moment, then: "I see." 🔒 Twice-Born −1; less warmth tonight †
 - lie or soften it ("his collar's being mended") → she takes it at its word; 🔒 it can still come out later (−1 then) †
 - tell her about Emmerich, or ask to hide him down here → she knows him: he'll come down when he's ready, and he won't leave a child's uniform half-finished †
+- **anything else they ask** → she answers only what is asked, in a sentence or two, and honestly. If she does not know she says so: "I don't know. I never have." She does not invent lore †
 
-★ **Teach Favor (always):** the Twice-Born live a human life over something older; protecting one earns a Favor, up to three; spend it on safe harbour, rare gear or lore; they notice what you do. Warned him and walked away (or otherwise protected him): **+1**, say the total. Took the thimble, even after warning him first: **0**, say so, and add: for next time, they notice either way. *(GM, 2026-12-20: the partial is "transactional", 0.)*
+★ **Teach Favor (always):** say it plainly, as Cosma: "We look like ordinary people. A tailor, a clerk, a woman with too many pockets. But we are much older than we look, and something old sits under the ordinary life. Help one of us stay safe, and we owe you a Favor. You can hold three. Spend one on a safe place to hide, rare gear, or knowledge of the old things." †; protecting one earns a Favor, up to three; spend it on safe harbour, rare gear or lore; they notice what you do. Warned him and walked away (or otherwise protected him): **+1**, say the total. Took the thimble, even after warning him first: **0**, say so, and add: for next time, they notice either way. Took it by force (Seize): **0**, say so plainly, and add that Twice-Born standing dropped and they notice that too † *(GM, 2026-12-20: the partial is "transactional", 0.)*
 
 *(Safe stop here.)*
 
 ---
 
 ## `g11` · Workshop, board, back booth (only what they go to)
-🔊 "Past the folding table, the hall has more in it. A corkboard hangs from a pillar, with paper pinned to it. A little further along, a doorway spills yellow light where something is being repaired. After that comes a covered stall, and at the very back, a dim booth. It is a short walk from one to the next."
-🔒 There is no second job down here tonight; they ducked in to lose Apex. Look around if they want, then back up the stairs (`g12`). ★ Say it plainly: "You are clear of Apex, and there is no second job tonight. Look around if you like, or tell Cosma when you are ready to leave."
+🔊 "Past the folding table, the hall has more in it. A corkboard hangs from a pillar, with paper pinned to it. A little further along, a doorway spills yellow light where something is being repaired. After that comes a covered stall, and at the very back, a row of old booths. It is a short walk from one to the next."
+🔒 There is no second job down here tonight; they ducked in to lose Apex. Look around if they want, then back up the stairs (`g12`). ★ Say it plainly: "You are clear of Apex, and there is no second job tonight. Look around if you like, or head for the stairs when you are ready. Cosma will point the way. She does not decide whether you can leave."
 
 **Workshop** → `[IMAGE CUE: npc-aldric-voss.png]` "The Workshop" · 🔒 never name him or link him to the radio voice before Session 9
 🔊 **READ ALOUD** *(when they walk over; GM 2026-12-20: the move needs a description)*: "On the far side of the hall, a doorway spills warm yellow light across the tiles. Inside is a long workbench covered in circuit boards, loose wire and tools. An older man sits at it with a hot soldering iron. He glances toward the doorway without putting the iron down."
 🔒 **THE REPAIRMAN** — flat, wary, half sentences; never approaches them
 - they reach the doorway → **exactly:** "Don't touch the equipment."
 - ask what he does, or what this room is → **exactly:** "Repairs. Custom work, once I know you. Need something fixed, or just looking?"
-- ask if he can fix or make something → "What kind?"
+- ask if he can fix or make something → "What kind?" That only asks them to name the thing. Then:
+  - radios, wiring, electronics, clockwork, small machines → "I can. Not tonight. Come back when I know you." 🔒 No work taken tonight †
+  - weapons, armor, anything alive or cursed → "Not my line." †
+  - hands him something now → he does not take it: "Not tonight. Bring it back when I know you." †
+  - the old leather collar → "Depends whose." (below)
 - ask about the radio broadcasts → "Lot of people listen to the radio." Then silence
 - ask his name → "Need something fixed, or just looking?"
 - ask if he could mend an old leather collar → "Depends whose." Nothing more †
+- **anything else they say or ask** → "Need something fixed, or just looking?" Nothing more †
 
 **Job board** (only if they look)
 🔊 "Three notes are pinned to the board, handwritten requests and warnings, none of them on Ministry paper.
@@ -393,20 +413,22 @@ The third reads: 'Someone has been asking about Line 0 above ground. Not Ministr
 - reach for the envelope → 🔊 "The luggage's clasps click once." Not tonight
 - try for the sextant note → its wax seal will not lift
 - 🔒 the third is a warning, not a job (the Understudied mapping entrances; they don't know that)
+- ask what "Line 0" is, or whether the note means this place → **exactly,** as Cosma: "That's the name on the old map, and the one we use for down here. Someone above ground has been asking about it. We don't know who, and we don't like it." 🔒 It is the Subway's name (the TV caption has shown it since the railing). Nothing more: not what the Subway is, not who is asking †
 
-**Back booth** (only if they notice) → `[IMAGE CUE: npc-crossroads-broker.png]` caption "The back booth" · 🔒 never name him
-🔊 "Past the workshop and the covered stall, the hall runs out at the back wall. In the last booth sits a man in a grey suit and a narrow tie, dressed like it's 1987. He glances up when anyone looks at him. He nods at just one of you."
+**Back booth** (only if they notice) → `[IMAGE CUE: npc-crossroads-broker.png]` caption "The back booths" · 🔒 never name him
+🔊 "Past the workshop and the covered stall, the hall runs out into a row of old high-backed booths, like the seats of a train dining car. Most are empty. In the last booth, at a table with a leather case on it, sits a man in a grey suit and a narrow tie, dressed like it's 1987. When you look his way, he looks up. He nods at just one of you."
 - approach → **exactly:** "Not tonight. I'm not going anywhere." Nothing else
+- ask about the leather case on his table, or the other shapes in the far booths → he does not answer and does not move the case †
 
-**Exit:** when they are ready, Cosma points them back to the stairs → `g12`
+**Exit:** when they say they are ready, they walk to the stairs; Cosma only points the way, she does not open or close anything. If they ask whether they can leave, or come back: yes; the stairs are there tonight → `g12` †
 
 ---
 
 ## `g12` · The way out
 `[MUSIC CUE: music-aftermath.mp3]` · `[IMAGE CUE: location-pier-exit.png]` caption "The pier"
-🔊 **READ ALOUD:** "Cosma points you back to the stairs. The climb is long, and the green light turns white, then orange. You come out into the evening, miles from where you started, on a pier over the water. The city skyline is behind you, and the air smells like low tide and diesel. At your back is a brick wall with a faded ad for cigarettes nobody has sold since 1973. No railing. No sign. From this side, there never was one.
+🔊 **READ ALOUD:** "Cosma points you back to the stairs. The climb is long, and the green light turns white, then orange. You come out into the evening, miles from where you started, on a pier over the water. The city skyline stands across the water, dark against the sunset, and the air smells like low tide and diesel. At your back is a brick wall with a faded ad for cigarettes nobody has sold since 1973. No railing. No sign. From this side, there never was one.
 You don't know where the entrance is now. It knows where you are. Somewhere underground, a piece of luggage has your names in its ledger. The entry is already correct.
-The city looks the same as it did this morning. It isn't: out on the water a harbour bell rings, and a moment later the same bell rings again from inland, behind the brick wall."
+Out on the water, a harbour bell rings. A moment later the same bell rings again, muffled, from inside the brick wall."
 🔒 **"The entry is already correct" stays as written** (GM, 2026-12-20: a deliberate plant, PTOLEMY's ledger had their names before they came). If asked what it means, say only: "Your names are in the luggage's ledger" (or "PTOLEMY's ledger", if Cosma has named it). Nothing more.
 🔒 Asked where they are: "the eastern pier" (the Docks; the drains under it are Resonance-active). The van is still in the Meridian: they fetch it later (unless they fought Apex: +1 Heat, or a Prowl roll) † *(Safe stop here.)*
 
@@ -414,8 +436,9 @@ The city looks the same as it did this morning. It isn't: out on the water a har
 
 ## `g13a` · Home and downtime
 `[IMAGE CUE: location-curios-exterior.png]` caption "Curios & Chronicles" · `[MUSIC CUE: music-bookshop-loop.mp3]`
+★ **Before the read-aloud, ask one player (your own words, out of the story):** "Where is Consequence the cat right now?" (Standing rule, `Zoltar-and-Consequence.md`: she is always on the most inconvenient thing. Use their answer. If they have nothing, say: on top of the filing cabinet.) Nothing is rolled.
 🔊 **READ ALOUD:** "It takes over an hour in the rain to get back across town and fetch the van. It's late when you get back. The shop is dark except for the lamp over the counter, which someone left on. It's raining again, quieter than this morning. The scanner station hums in the back.
-Consequence has moved to the top of the filing cabinet. She is asleep. Tonight doesn't seem to bother her. She has been in this business longer than any of you."
+Consequence is asleep [where the player said she is: default, on top of the filing cabinet]. She has slept through plenty of late returns in this shop, and she is not going to wake for yours. Gerald shakes the rain out of his dog jacket and flops down by the radiator."
 - took the thimble (no jar) → 🔊 "Wherever you put the thimble, it is still warmer than it should be."
 - left it → 🔊 "The counter is empty: no receipt to file, nothing to log."
 
@@ -475,15 +498,16 @@ The trouble itself can't be resisted; harm or Heat inside it can. Never name the
 ## `g13b` · Greta
 `[MUSIC CUE: music-greta-waltz.mp3]` *(optional)* · `[IMAGE CUE: npc-greta-fenn.png]` caption "Greta Fenn" after her first line
 🔊 "The shop door opens, and Greta Fenn comes in shaking the rain off a clipboard."
-★ **Exactly,** by outcome:
-- seized: "I need Form 22-A. That is the form for taking an Anchor from someone who can walk around. Two signatures, please."
-- killed: "I need Form 22-A, amended. The subject was listed as able to walk, and now he is not, so I am crossing that out. Two signatures, please."
-- warned: "I need Form 31, for a job that was not finished. You did not take the item, so I need two signatures and a line saying why."
-- partial: "I need Form 22-A with an attachment. You took the item, but you also warned the owner first, and the Ministry wants that explained. Two signatures, and one or two sentences on why you warned him."
+★ **Table decision (your own words):** "Greta needs one of you to sign one form so the job is closed. Pick who signs. Nothing is rolled." *(GM 2026-12-21: one form, one signature, no pile of paperwork.)*
+★ **Exactly,** by outcome (she is brisk and a little put-upon; the joke is her sighing, not the number of forms):
+- seized: "I need Form 22-A. That is the form for taking an Anchor from a living person. One signature, please."
+- killed: "I need Form 22-A, amended. The subject was listed as living, and now he is not, so I am crossing that out. One signature, please."
+- warned: "I need Form 31, for a job that was not finished. You did not take the item, so I need one signature and a line saying why."
+- partial: "I need Form 22-A. You took the item, but you also warned the owner first, and the Ministry wants that written down. One signature, and a sentence on why you warned him."
+★ **Tell the players:** "Signing confirms the job. The Ministry's pay clears when it is signed."
+- add, if the scanners pinged or the van was called: she glances at the scanner and sighs once: "And the Peacekeepers' report is attached. I will file it." (No extra forms, no extra signatures.) †
 
-- add, if the scanners pinged or the van was called (they took the thimble, ran, fought, or rolled 1–3): 🔊 "She puts seven forms on the counter." Then: "Between the scanners and the Peacekeepers' report, that is seven forms. I brought all seven."
-
-**If they →** refuse to sign → she waits, sitting down † · ask what happens to Emmerich → "The form doesn't ask what happens to him, so I don't know." † · mention the **E** stamp → she reads it, pauses, makes a note, says nothing †
+**If they →** anything else they ask → she answers in one dry sentence and goes back to the form † · refuse to sign → she waits, sitting down † · ask what happens to Emmerich → "The form doesn't ask what happens to him, so I don't know." † · mention the **E** stamp → she reads it, pauses, makes a note, says nothing †
 
 ---
 
@@ -496,13 +520,14 @@ The trouble itself can't be resisted; harm or Heat inside it can. Never name the
 ★ **Exactly:** "Thanks again for dropping by my office last Tuesday. You seemed rattled."
 - they say they were never there → "Of course — my mistake. It's been a long week." `tell 4 caught`
 - they let it pass → "Get some rest." `tell 4 planted`
+- they ask what he meant, or call back / try the Ministry switchboard → "Just a long week. Get some rest." / the line rings and nobody picks up †
 - they ask about the stamp, or why he was outside the shop → smooth: "Requisitions stamps everything twice, half their pads are smudged. And the coffee over there is good." † 🔒 Never let him name Merton or a collar
 🔊 "The line clicks off."
 
 ---
 
 ## `g14` · Close
-★ One quiet moment each before sleep: what do they do with it? Nothing is rolled; let it be brief.
+★ **Table decision (your own words):** "The night is over. Tell me one thing your character does before sleep: a habit, a worry, a memory. Nothing is rolled, and it can be one sentence." Go around the table once; let it be brief.
 🔊 **READ ALOUD:** "On the back wall, the bookshop clock reads four minutes slow. It was correct this morning."
 🔒 Omen +1 (secret). Right again by midnight, four slow again by morning. Checked against the Scanner Station: the Station agrees; it is not the clock that is wrong. Their own watches disagree with each other.
 

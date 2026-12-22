@@ -19,8 +19,8 @@ role: recurring antagonists / running gag / Scooby-villain duo
 | **Secret** | Wanted to be a chef | **Is right about the beets** |
 
 ## The Running Beet Argument *(escalate each appearance)*
-1. **S2 (Meridian):** "It's the canteen's *Thursday* beet. It's *braised.*" "It's *wet.*"
-2. **S3 (Ashby):** Mid-argument; they arrive finishing a sentence about *the aftertaste.*
+1. **S2 (Meridian):** *dropped (GM 2026-12-21): the chase follows Emmerich unravelling, so they are cold and official; no beet talk. The argument starts in S3.*
+2. **S3 (Ashby):** First time the argument is heard: mid-argument; they arrive finishing a sentence about *the aftertaste.* (The players have not heard it before, so one plain line is enough: Foss: "It has a texture.")
 3. **S4+:** Foss brings a **thermos of beet soup** to a stakeout out of spite.
 4. **S12 (The Squeeze, the buyout offer):** Foss, at the worst moment: *"For the record — I was right."* (He is.)
 5. **S22 (*Badge Check on Tannery Row*):** They cooperate with the crew *against an Apex Cleaner team* — because the team knocked Foss's beet soup into the gutter. (Pay it off. The crew is gobsmacked.)

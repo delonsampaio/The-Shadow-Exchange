@@ -23,7 +23,7 @@ Legend: ☐ to do · ✅ done
 ### Open
 | ☐ | File | Notes |
 |---|---|---|
-| ☐ | `npc-elias-thorne-street.png`, `location-emmerichs-shop-day.png` | optional extras from Sessions 1 and 2 |
+| ☐ | `location-emmerichs-shop-day.png` | optional extra (Session 2). `npc-thorne-street.png` (Thorne with two coffees, made 2026-12-21) is done |
 | ☐ | wiki portraits for the Broker, Ptolemy's luggage, Merton's true form | wait until the crew has seen them |
 | ☐ | **Before Session 4:** `map-region-s04.png` (prompt in `Living-Map.md`, label "Harlan's Diner") and `map-city-s04.png` (add the S4 pins to `docs/tools/map_pins.py` once the S4 prep names the place) | batch 6 review, 2026-11-28 |
 | ☐ | **Before Session 4:** re-render at 2K (they were saved at 1K, soft on the 75-inch TV) `location-harlans-diner.png` (also: no customers in the windows) and `location-wall-of-the-missing.png`; later, before each first appears: `npc-senna-calder`, `npc-madame-quill`, `npc-wim-lost-and-found` (attach the 1K image as the face reference) | batch 6 review |

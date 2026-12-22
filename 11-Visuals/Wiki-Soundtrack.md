@@ -31,6 +31,7 @@ Google's Gemini API terms (checked 2026-11-24): Google claims no ownership of ge
 | music-s01-elias-thorne | The Stage Door | S1 | — | — | new cover 2026-12-14: a closed stage door in the rain (the original, held, doubled him in a reflection) |
 | music-approach | On the Move | S2 | — | — | |
 | music-caper-chase | Run | S2 | — | — | |
+| music-tense-chase | Pursuit | S2 | — | — | |
 | music-s02-the-railing | The Railing | S2 | — | — | |
 | music-subway-loop | Beneath the City | S2 | — | — | publish only after the crew has been there |
 | music-greta-waltz | Greta's Waltz | S2 | — | — | |
